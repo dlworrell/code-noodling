@@ -2,7 +2,7 @@
 
 ## At a glance
 
-Unofficial results; ballots are still being counted. 76 contests, latest source update 2026-11-19T02:58:13+00:00. No forecasts are published for this report; the margins below are counts, not predictions.
+Unofficial results; ballots are still being counted. 76 contests, latest source update 2026-11-23T21:01:34+00:00. No forecasts are published for this report; the margins below are counts, not predictions.
 
 ### Closest races in the current count
 
@@ -19,7 +19,7 @@ The closest decision in each contest (the winner, or the last advancing spot in 
 | House District 25 in first choices (ranked-choice tabulation not modeled) | Johnson, DeLena M. | Bowles, Michael | 259 | 3.1% |
 | House District 34 in first choices (ranked-choice tabulation not modeled) | Cottle, Joy E. "Joy Beth" | Tomaszewski, Harmony | 264 | 3.5% |
 | House District 30 in first choices (ranked-choice tabulation not modeled) | McCabe, Kevin J. | Massie, Doug | 327 | 4.0% |
-| U.S. Senator in first choices (ranked-choice tabulation not modeled) | Peltola, Mary | Sullivan, Dan S. | 12,521 | 4.4% |
+| U.S. Senator in first choices (ranked-choice tabulation not modeled) | Peltola, Mary | Sullivan, Dan S. | 12,561 | 4.4% |
 
 ### Why forecasts are withheld
 
@@ -43,20 +43,20 @@ These files cover only part of a contest (for example one county's share of a st
 
 | Choice | Votes | Share |
 |---|---|---|
-| Peltola, Mary | 144,486 | 50.3% |
-| Sullivan, Dan S. | 131,965 | 45.9% |
-| Heikes, Gerald L. | 6,105 | 2.1% |
-| Sullivan, Daniel J. Jr. | 4,765 | 1.7% |
+| Peltola, Mary | 144,583 | 50.3% |
+| Sullivan, Dan S. | 132,022 | 45.9% |
+| Heikes, Gerald L. | 6,107 | 2.1% |
+| Sullivan, Daniel J. Jr. | 4,767 | 1.7% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 290,323. Valid votes: 287,321. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 290,483. Valid votes: 287,479. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -68,7 +68,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +1,651.
+Margin history: 2026-11-23T12:01 +1,687.
 
 ### U.S. Senator (Aleutians East Borough, Alaska portion)
 
@@ -167,8 +167,8 @@ Margin history: 2026-11-17T18:10 +524.
 
 | Choice | Votes | Share |
 |---|---|---|
-| Peltola, Mary | 2,402 | 76.8% |
-| Sullivan, Dan S. | 516 | 16.5% |
+| Peltola, Mary | 2,403 | 76.8% |
+| Sullivan, Dan S. | 517 | 16.5% |
 | Heikes, Gerald L. | 142 | 4.5% |
 | Sullivan, Daniel J. Jr. | 67 | 2.1% |
 
@@ -176,23 +176,23 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Source: Bethel Census Area, Alaska (bethel-census-area), snapshot 2026-11-17T18:10. Ballots with contest: 3,186. Valid votes: 3,127. Scope: This contest spans Aleutians East, Aleutians West, Anchorage, Bethel, Bristol Bay, Chugach, Copper River, Denali, Dillingham, Fairbanks North Star, Haines, Hoonah-Angoon, Juneau, Kenai Peninsula, Ketchikan Gateway, Kodiak Island, Kusilvak, Lake and Peninsula, Matanuska-Susitna, Nome, North Slope, Northwest Arctic, Petersburg, Prince of Wales-Hyder, Sitka, Skagway, Southeast Fairbanks, Wrangell, Yakutat, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Bethel Census Area, Alaska (bethel-census-area), snapshot 2026-11-23T12:01. Ballots with contest: 3,188. Valid votes: 3,129. Scope: This contest spans Aleutians East, Aleutians West, Anchorage, Bethel, Bristol Bay, Chugach, Copper River, Denali, Dillingham, Fairbanks North Star, Haines, Hoonah-Angoon, Juneau, Kenai Peninsula, Ketchikan Gateway, Kodiak Island, Kusilvak, Lake and Peninsula, Matanuska-Susitna, Nome, North Slope, Northwest Arctic, Petersburg, Prince of Wales-Hyder, Sitka, Skagway, Southeast Fairbanks, Wrangell, Yakutat, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-18T03:10:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
 Event: raw_first_ranking_diagnostic. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-Peltola, Mary has 76.81% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
+Peltola, Mary has 76.80% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
 Evidence rubric basis: Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Margin history: 2026-11-17T18:10 +1,677.
+Margin history: 2026-11-23T12:01 +1,677.
 
 ### U.S. Senator (Bristol Bay Borough, Alaska portion)
 
@@ -659,7 +659,7 @@ Margin history: 2026-11-17T18:10 +8,763.
 
 | Choice | Votes | Share |
 |---|---|---|
-| Peltola, Mary | 1,537 | 70.0% |
+| Peltola, Mary | 1,540 | 70.1% |
 | Sullivan, Dan S. | 483 | 22.0% |
 | Heikes, Gerald L. | 115 | 5.2% |
 | Sullivan, Daniel J. Jr. | 60 | 2.7% |
@@ -668,23 +668,23 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Source: Nome Census Area, Alaska (nome-census-area), snapshot 2026-11-17T18:10. Ballots with contest: 2,236. Valid votes: 2,195. Scope: This contest spans Aleutians East, Aleutians West, Anchorage, Bethel, Bristol Bay, Chugach, Copper River, Denali, Dillingham, Fairbanks North Star, Haines, Hoonah-Angoon, Juneau, Kenai Peninsula, Ketchikan Gateway, Kodiak Island, Kusilvak, Lake and Peninsula, Matanuska-Susitna, Nome, North Slope, Northwest Arctic, Petersburg, Prince of Wales-Hyder, Sitka, Skagway, Southeast Fairbanks, Wrangell, Yakutat, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Nome Census Area, Alaska (nome-census-area), snapshot 2026-11-23T12:01. Ballots with contest: 2,239. Valid votes: 2,198. Scope: This contest spans Aleutians East, Aleutians West, Anchorage, Bethel, Bristol Bay, Chugach, Copper River, Denali, Dillingham, Fairbanks North Star, Haines, Hoonah-Angoon, Juneau, Kenai Peninsula, Ketchikan Gateway, Kodiak Island, Kusilvak, Lake and Peninsula, Matanuska-Susitna, Nome, North Slope, Northwest Arctic, Petersburg, Prince of Wales-Hyder, Sitka, Skagway, Southeast Fairbanks, Wrangell, Yakutat, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-18T03:10:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
 Event: raw_first_ranking_diagnostic. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-Peltola, Mary has 70.02% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
+Peltola, Mary has 70.06% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
 Evidence rubric basis: Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Margin history: 2026-11-17T18:10 +879.
+Margin history: 2026-11-23T12:01 +882.
 
 ### U.S. Senator (North Slope Borough, Alaska portion)
 
@@ -994,20 +994,20 @@ Margin history: 2026-11-14T15:46 +474.
 
 | Choice | Votes | Share |
 |---|---|---|
-| Begich, Nick | 136,337 | 47.6% |
-| Hill, Bill | 119,826 | 41.8% |
-| Hafner, Eric | 22,715 | 7.9% |
-| McDermott, James C. "Jim" | 7,543 | 2.6% |
+| Begich, Nick | 136,402 | 47.6% |
+| Hill, Bill | 119,899 | 41.8% |
+| Hafner, Eric | 22,734 | 7.9% |
+| McDermott, James C. "Jim" | 7,544 | 2.6% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 290,323. Valid votes: 286,421. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 290,483. Valid votes: 286,579. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -1019,7 +1019,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 -13,747.
+Margin history: 2026-11-23T12:01 -13,775.
 
 ### U.S. Representative (Aleutians East Borough, Alaska portion)
 
@@ -1119,7 +1119,7 @@ Margin history: 2026-11-17T18:10 -3,246.
 | Choice | Votes | Share |
 |---|---|---|
 | Hill, Bill | 1,623 | 53.1% |
-| Begich, Nick | 911 | 29.8% |
+| Begich, Nick | 913 | 29.9% |
 | Hafner, Eric | 400 | 13.1% |
 | McDermott, James C. "Jim" | 120 | 3.9% |
 
@@ -1127,23 +1127,23 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Source: Bethel Census Area, Alaska (bethel-census-area), snapshot 2026-11-17T18:10. Ballots with contest: 3,186. Valid votes: 3,054. Scope: This contest spans Aleutians East, Aleutians West, Anchorage, Bethel, Bristol Bay, Chugach, Copper River, Denali, Dillingham, Fairbanks North Star, Haines, Hoonah-Angoon, Juneau, Kenai Peninsula, Ketchikan Gateway, Kodiak Island, Kusilvak, Lake and Peninsula, Matanuska-Susitna, Nome, North Slope, Northwest Arctic, Petersburg, Prince of Wales-Hyder, Sitka, Skagway, Southeast Fairbanks, Wrangell, Yakutat, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Bethel Census Area, Alaska (bethel-census-area), snapshot 2026-11-23T12:01. Ballots with contest: 3,188. Valid votes: 3,056. Scope: This contest spans Aleutians East, Aleutians West, Anchorage, Bethel, Bristol Bay, Chugach, Copper River, Denali, Dillingham, Fairbanks North Star, Haines, Hoonah-Angoon, Juneau, Kenai Peninsula, Ketchikan Gateway, Kodiak Island, Kusilvak, Lake and Peninsula, Matanuska-Susitna, Nome, North Slope, Northwest Arctic, Petersburg, Prince of Wales-Hyder, Sitka, Skagway, Southeast Fairbanks, Wrangell, Yakutat, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-18T03:10:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
 Event: raw_first_ranking_diagnostic. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-Hill, Bill has 53.14% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
+Hill, Bill has 53.11% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
 Evidence rubric basis: Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Margin history: 2026-11-17T18:10 +192.
+Margin history: 2026-11-23T12:01 +190.
 
 ### U.S. Representative (Bristol Bay Borough, Alaska portion)
 
@@ -1610,8 +1610,8 @@ Margin history: 2026-11-17T18:10 +9,208.
 
 | Choice | Votes | Share |
 |---|---|---|
-| Hill, Bill | 1,085 | 50.5% |
-| Begich, Nick | 742 | 34.6% |
+| Hill, Bill | 1,088 | 50.6% |
+| Begich, Nick | 742 | 34.5% |
 | Hafner, Eric | 249 | 11.6% |
 | McDermott, James C. "Jim" | 71 | 3.3% |
 
@@ -1619,23 +1619,23 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Source: Nome Census Area, Alaska (nome-census-area), snapshot 2026-11-17T18:10. Ballots with contest: 2,236. Valid votes: 2,147. Scope: This contest spans Aleutians East, Aleutians West, Anchorage, Bethel, Bristol Bay, Chugach, Copper River, Denali, Dillingham, Fairbanks North Star, Haines, Hoonah-Angoon, Juneau, Kenai Peninsula, Ketchikan Gateway, Kodiak Island, Kusilvak, Lake and Peninsula, Matanuska-Susitna, Nome, North Slope, Northwest Arctic, Petersburg, Prince of Wales-Hyder, Sitka, Skagway, Southeast Fairbanks, Wrangell, Yakutat, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Nome Census Area, Alaska (nome-census-area), snapshot 2026-11-23T12:01. Ballots with contest: 2,239. Valid votes: 2,150. Scope: This contest spans Aleutians East, Aleutians West, Anchorage, Bethel, Bristol Bay, Chugach, Copper River, Denali, Dillingham, Fairbanks North Star, Haines, Hoonah-Angoon, Juneau, Kenai Peninsula, Ketchikan Gateway, Kodiak Island, Kusilvak, Lake and Peninsula, Matanuska-Susitna, Nome, North Slope, Northwest Arctic, Petersburg, Prince of Wales-Hyder, Sitka, Skagway, Southeast Fairbanks, Wrangell, Yakutat, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-18T03:10:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
 Event: raw_first_ranking_diagnostic. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-Hill, Bill has 50.54% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
+Hill, Bill has 50.60% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
 Evidence rubric basis: Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Margin history: 2026-11-17T18:10 +23.
+Margin history: 2026-11-23T12:01 +26.
 
 ### U.S. Representative (North Slope Borough, Alaska portion)
 
@@ -1945,20 +1945,20 @@ Margin history: 2026-11-14T15:46 +162.
 
 | Choice | Votes | Share |
 |---|---|---|
-| Kreiss-Tomkins/Johnson | 145,449 | 51.2% |
-| Wilson/Shower | 79,336 | 27.9% |
-| Bronson/Church | 38,767 | 13.7% |
-| Taylor/English | 20,368 | 7.2% |
+| Kreiss-Tomkins/Johnson | 145,546 | 51.2% |
+| Wilson/Shower | 79,363 | 27.9% |
+| Bronson/Church | 38,785 | 13.7% |
+| Taylor/English | 20,383 | 7.2% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 290,057. Valid votes: 283,920. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 290,217. Valid votes: 284,077. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -1970,7 +1970,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +6,978.
+Margin history: 2026-11-23T12:01 +7,015.
 
 ### Governor / Lieutenant Governor (Aleutians East Borough, Alaska portion)
 
@@ -2070,31 +2070,31 @@ Margin history: 2026-11-17T18:10 +2,331.
 | Choice | Votes | Share |
 |---|---|---|
 | Kreiss-Tomkins/Johnson | 1,879 | 62.3% |
-| Wilson/Shower | 529 | 17.5% |
-| Bronson/Church | 370 | 12.3% |
+| Wilson/Shower | 530 | 17.6% |
+| Bronson/Church | 371 | 12.3% |
 | Taylor/English | 238 | 7.9% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Source: Bethel Census Area, Alaska (bethel-census-area), snapshot 2026-11-17T18:10. Ballots with contest: 3,186. Valid votes: 3,016. Scope: This contest spans Aleutians East, Aleutians West, Anchorage, Bethel, Bristol Bay, Chugach, Copper River, Denali, Dillingham, Fairbanks North Star, Haines, Hoonah-Angoon, Juneau, Kenai Peninsula, Ketchikan Gateway, Kodiak Island, Kusilvak, Lake and Peninsula, Matanuska-Susitna, Nome, North Slope, Northwest Arctic, Petersburg, Prince of Wales-Hyder, Sitka, Skagway, Southeast Fairbanks, Wrangell, Yakutat, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Bethel Census Area, Alaska (bethel-census-area), snapshot 2026-11-23T12:01. Ballots with contest: 3,188. Valid votes: 3,018. Scope: This contest spans Aleutians East, Aleutians West, Anchorage, Bethel, Bristol Bay, Chugach, Copper River, Denali, Dillingham, Fairbanks North Star, Haines, Hoonah-Angoon, Juneau, Kenai Peninsula, Ketchikan Gateway, Kodiak Island, Kusilvak, Lake and Peninsula, Matanuska-Susitna, Nome, North Slope, Northwest Arctic, Petersburg, Prince of Wales-Hyder, Sitka, Skagway, Southeast Fairbanks, Wrangell, Yakutat, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-18T03:10:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
 Event: raw_first_ranking_diagnostic. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-Kreiss-Tomkins/Johnson has 62.30% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
+Kreiss-Tomkins/Johnson has 62.26% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
 Evidence rubric basis: Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Margin history: 2026-11-17T18:10 +742.
+Margin history: 2026-11-23T12:01 +740.
 
 ### Governor / Lieutenant Governor (Bristol Bay Borough, Alaska portion)
 
@@ -2561,32 +2561,32 @@ Margin history: 2026-11-17T18:10 -1,354.
 
 | Choice | Votes | Share |
 |---|---|---|
-| Kreiss-Tomkins/Johnson | 1,247 | 59.2% |
+| Kreiss-Tomkins/Johnson | 1,249 | 59.3% |
 | Wilson/Shower | 366 | 17.4% |
 | Bronson/Church | 259 | 12.3% |
-| Taylor/English | 233 | 11.1% |
+| Taylor/English | 234 | 11.1% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Source: Nome Census Area, Alaska (nome-census-area), snapshot 2026-11-17T18:10. Ballots with contest: 2,236. Valid votes: 2,105. Scope: This contest spans Aleutians East, Aleutians West, Anchorage, Bethel, Bristol Bay, Chugach, Copper River, Denali, Dillingham, Fairbanks North Star, Haines, Hoonah-Angoon, Juneau, Kenai Peninsula, Ketchikan Gateway, Kodiak Island, Kusilvak, Lake and Peninsula, Matanuska-Susitna, Nome, North Slope, Northwest Arctic, Petersburg, Prince of Wales-Hyder, Sitka, Skagway, Southeast Fairbanks, Wrangell, Yakutat, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Nome Census Area, Alaska (nome-census-area), snapshot 2026-11-23T12:01. Ballots with contest: 2,239. Valid votes: 2,108. Scope: This contest spans Aleutians East, Aleutians West, Anchorage, Bethel, Bristol Bay, Chugach, Copper River, Denali, Dillingham, Fairbanks North Star, Haines, Hoonah-Angoon, Juneau, Kenai Peninsula, Ketchikan Gateway, Kodiak Island, Kusilvak, Lake and Peninsula, Matanuska-Susitna, Nome, North Slope, Northwest Arctic, Petersburg, Prince of Wales-Hyder, Sitka, Skagway, Southeast Fairbanks, Wrangell, Yakutat, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-18T03:10:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
 Event: raw_first_ranking_diagnostic. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-Kreiss-Tomkins/Johnson has 59.24% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
+Kreiss-Tomkins/Johnson has 59.25% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
 Evidence rubric basis: Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Margin history: 2026-11-17T18:10 +389.
+Margin history: 2026-11-23T12:01 +390.
 
 ### Governor / Lieutenant Governor (North Slope Borough, Alaska portion)
 
@@ -2902,11 +2902,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 15,379. Valid votes: 11,422. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 15,379. Valid votes: 11,422. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -2918,7 +2918,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +11,422.
+Margin history: 2026-11-23T12:01 +11,422.
 
 ### Senate District A (Hoonah-Angoon Census Area, Alaska portion)
 
@@ -3116,31 +3116,31 @@ Margin history: 2026-11-14T15:46 +153.
 
 | Choice | Votes | Share |
 |---|---|---|
-| Stutes, Louise B. | 7,340 | 50.3% |
-| Smith, Heath | 5,484 | 37.6% |
-| Harris, Carrie L. | 1,754 | 12.0% |
+| Stutes, Louise B. | 7,426 | 50.5% |
+| Smith, Heath | 5,505 | 37.4% |
+| Harris, Carrie L. | 1,772 | 12.1% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 16,863. Valid votes: 14,578. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 16,998. Valid votes: 14,703. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
 Event: raw_first_ranking_diagnostic. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-Stutes, Louise B. has 50.35% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
+Stutes, Louise B. has 50.51% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +102.
+Margin history: 2026-11-23T12:01 +149.
 
 ### Senate District C (Chugach Census Area, Alaska portion)
 
@@ -3244,11 +3244,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 18,730. Valid votes: 15,910. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 18,732. Valid votes: 15,910. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -3260,7 +3260,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +4,202.
+Margin history: 2026-11-23T12:01 +4,202.
 
 ### Senate District E (Anchorage Municipality, Alaska portion)
 
@@ -3333,11 +3333,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 13,415. Valid votes: 11,716. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 13,415. Valid votes: 11,716. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -3349,7 +3349,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +3,960.
+Margin history: 2026-11-23T12:01 +3,960.
 
 ### Senate District G (Anchorage Municipality, Alaska portion)
 
@@ -3390,11 +3390,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 9,617. Valid votes: 6,804. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 9,617. Valid votes: 6,804. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -3406,7 +3406,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +6,804.
+Margin history: 2026-11-23T12:01 +6,804.
 
 ### Senate District I (Anchorage Municipality, Alaska portion)
 
@@ -3446,11 +3446,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 12,701. Valid votes: 9,199. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 12,701. Valid votes: 9,199. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -3462,7 +3462,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +9,199.
+Margin history: 2026-11-23T12:01 +9,199.
 
 ### Senate District K (Anchorage Municipality, Alaska portion)
 
@@ -3505,11 +3505,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 17,015. Valid votes: 15,925. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 17,015. Valid votes: 15,925. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -3521,7 +3521,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 -5,439.
+Margin history: 2026-11-23T12:01 -5,439.
 
 ### Senate District M (Matanuska-Susitna Borough, Alaska portion)
 
@@ -3566,11 +3566,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 17,615. Valid votes: 16,417. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 17,615. Valid votes: 16,417. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -3582,7 +3582,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 -2,885.
+Margin history: 2026-11-23T12:01 -2,885.
 
 ### Senate District O (Chugach Census Area, Alaska portion)
 
@@ -3683,11 +3683,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 14,961. Valid votes: 14,277. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 14,961. Valid votes: 14,277. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -3699,7 +3699,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +3,751.
+Margin history: 2026-11-23T12:01 +3,751.
 
 ### Senate District Q (Fairbanks North Star Borough, Alaska portion)
 
@@ -3734,32 +3734,32 @@ Margin history: 2026-11-17T18:10 +3,698.
 
 | Choice | Votes | Share |
 |---|---|---|
-| Edgmon, Bryce | 2,771 | 36.7% |
+| Edgmon, Bryce | 2,772 | 36.7% |
 | Deacon, Darren Morgan | 2,006 | 26.5% |
-| Guy, Wassilie P. "WG" | 1,899 | 25.1% |
+| Guy, Wassilie P. "WG" | 1,900 | 25.1% |
 | Robb, Richard "Rick" | 882 | 11.7% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 8,220. Valid votes: 7,558. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 8,223. Valid votes: 7,560. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
 Event: raw_first_ranking_diagnostic. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-Edgmon, Bryce has 36.66% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
+Edgmon, Bryce has 36.67% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 -2,016.
+Margin history: 2026-11-23T12:01 -2,016.
 
 ### Senate District S (Aleutians East Borough, Alaska portion)
 
@@ -3828,31 +3828,31 @@ Margin history: 2026-11-17T18:10 -68.
 | Choice | Votes | Share |
 |---|---|---|
 | Deacon, Darren Morgan | 949 | 31.2% |
-| Guy, Wassilie P. "WG" | 904 | 29.8% |
-| Edgmon, Bryce | 639 | 21.0% |
+| Guy, Wassilie P. "WG" | 905 | 29.8% |
+| Edgmon, Bryce | 640 | 21.1% |
 | Robb, Richard "Rick" | 545 | 17.9% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Source: Bethel Census Area, Alaska (bethel-census-area), snapshot 2026-11-17T18:10. Ballots with contest: 3,186. Valid votes: 3,037. Scope: This contest spans Aleutians East, Aleutians West, Bethel, Bristol Bay, Dillingham, Kenai Peninsula, Kusilvak, Lake and Peninsula; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
+Source: Bethel Census Area, Alaska (bethel-census-area), snapshot 2026-11-23T12:01. Ballots with contest: 3,188. Valid votes: 3,039. Scope: This contest spans Aleutians East, Aleutians West, Bethel, Bristol Bay, Dillingham, Kenai Peninsula, Kusilvak, Lake and Peninsula; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
 
-Evidence: data reported; count updated unknown (published 2026-11-18T03:10:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
 Event: raw_first_ranking_diagnostic. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-Deacon, Darren Morgan has 31.25% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
+Deacon, Darren Morgan has 31.23% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
 Evidence rubric basis: Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Margin history: 2026-11-17T18:10 -1,139.
+Margin history: 2026-11-23T12:01 -1,141.
 
 ### Senate District S (Bristol Bay Borough, Alaska portion)
 
@@ -4020,11 +4020,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 7,133. Valid votes: 6,810. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 7,133. Valid votes: 6,810. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -4036,7 +4036,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +1,194.
+Margin history: 2026-11-23T12:01 +1,194.
 
 ### House District 1 (Ketchikan Gateway Borough, Alaska portion)
 
@@ -4135,11 +4135,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 8,246. Valid votes: 7,664. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 8,246. Valid votes: 7,664. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -4151,7 +4151,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +1,638.
+Margin history: 2026-11-23T12:01 +1,638.
 
 ### House District 2 (Hoonah-Angoon Census Area, Alaska portion)
 
@@ -4312,11 +4312,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 9,511. Valid votes: 9,101. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 9,511. Valid votes: 9,101. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -4328,7 +4328,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +3,059.
+Margin history: 2026-11-23T12:01 +3,059.
 
 ### House District 3 (Haines Borough, Alaska portion)
 
@@ -4452,11 +4452,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 8,196. Valid votes: 6,359. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 8,196. Valid votes: 6,359. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -4468,7 +4468,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +6,359.
+Margin history: 2026-11-23T12:01 +6,359.
 
 ### House District 4 (Juneau City and Borough, Alaska portion)
 
@@ -4500,30 +4500,30 @@ Margin history: 2026-11-03T23:50 +2,084.
 
 | Choice | Votes | Share |
 |---|---|---|
-| Simpler, Kathy C. | 3,511 | 58.5% |
-| Prout, Sheldon R.J. | 2,493 | 41.5% |
+| Simpler, Kathy C. | 3,596 | 58.6% |
+| Prout, Sheldon R.J. | 2,540 | 41.4% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 6,440. Valid votes: 6,004. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 6,575. Valid votes: 6,136. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
 Event: raw_first_ranking_diagnostic. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-Simpler, Kathy C. has 58.48% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
+Simpler, Kathy C. has 58.60% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +1,018.
+Margin history: 2026-11-23T12:01 +1,056.
 
 ### House District 5 (Chugach Census Area, Alaska portion)
 
@@ -4623,11 +4623,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 10,423. Valid votes: 10,117. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 10,423. Valid votes: 10,117. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -4639,7 +4639,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +59.
+Margin history: 2026-11-23T12:01 +59.
 
 ### House District 6 (Kenai Peninsula Borough, Alaska portion)
 
@@ -4681,11 +4681,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 7,867. Valid votes: 7,379. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 7,867. Valid votes: 7,379. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -4697,7 +4697,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +3,697.
+Margin history: 2026-11-23T12:01 +3,697.
 
 ### House District 7 (Kenai Peninsula Borough, Alaska portion)
 
@@ -4732,7 +4732,7 @@ Margin history: 2026-11-17T18:10 +2,291.
 
 | Choice | Votes | Share |
 |---|---|---|
-| Elam, William H. "Bill" | 6,374 | 74.4% |
+| Elam, William H. "Bill" | 6,375 | 74.4% |
 | Savage, Nissa | 1,621 | 18.9% |
 | Quinn, Frank | 568 | 6.6% |
 
@@ -4740,11 +4740,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 9,231. Valid votes: 8,563. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 9,232. Valid votes: 8,564. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -4756,7 +4756,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +4,185.
+Margin history: 2026-11-23T12:01 +4,186.
 
 ### House District 8 (Kenai Peninsula Borough, Alaska portion)
 
@@ -4799,11 +4799,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 10,881. Valid votes: 10,401. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 10,883. Valid votes: 10,401. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -4815,7 +4815,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +1,223.
+Margin history: 2026-11-23T12:01 +1,223.
 
 ### House District 9 (Anchorage Municipality, Alaska portion)
 
@@ -4885,11 +4885,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 7,849. Valid votes: 5,727. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 7,849. Valid votes: 5,727. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -4901,7 +4901,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +5,727.
+Margin history: 2026-11-23T12:01 +5,727.
 
 ### House District 10 (Anchorage Municipality, Alaska portion)
 
@@ -4942,11 +4942,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 8,863. Valid votes: 8,481. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 8,863. Valid votes: 8,481. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -4958,7 +4958,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +131.
+Margin history: 2026-11-23T12:01 +131.
 
 ### House District 11 (Anchorage Municipality, Alaska portion)
 
@@ -4993,30 +4993,30 @@ Margin history: 2026-11-17T18:10 +623.
 
 | Choice | Votes | Share |
 |---|---|---|
-| Schrage, Calvin R. | 4,965 | 69.1% |
+| Schrage, Calvin R. | 4,966 | 69.1% |
 | McDonald, Jieun C. "Jini" | 2,222 | 30.9% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 7,623. Valid votes: 7,187. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 7,624. Valid votes: 7,188. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
 Event: raw_first_ranking_diagnostic. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-Schrage, Calvin R. has 69.08% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
+Schrage, Calvin R. has 69.09% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +2,743.
+Margin history: 2026-11-23T12:01 +2,744.
 
 ### House District 12 (Anchorage Municipality, Alaska portion)
 
@@ -5057,11 +5057,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 6,631. Valid votes: 4,455. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 6,631. Valid votes: 4,455. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -5073,7 +5073,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +4,455.
+Margin history: 2026-11-23T12:01 +4,455.
 
 ### House District 13 (Anchorage Municipality, Alaska portion)
 
@@ -5114,11 +5114,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 6,784. Valid votes: 5,820. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 6,784. Valid votes: 5,820. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -5130,7 +5130,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +3,940.
+Margin history: 2026-11-23T12:01 +3,940.
 
 ### House District 14 (Anchorage Municipality, Alaska portion)
 
@@ -5172,11 +5172,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 8,508. Valid votes: 8,161. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 8,508. Valid votes: 8,161. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -5188,7 +5188,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +669.
+Margin history: 2026-11-23T12:01 +669.
 
 ### House District 15 (Anchorage Municipality, Alaska portion)
 
@@ -5231,11 +5231,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 8,674. Valid votes: 8,250. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 8,674. Valid votes: 8,250. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -5247,7 +5247,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +1,380.
+Margin history: 2026-11-23T12:01 +1,380.
 
 ### House District 16 (Anchorage Municipality, Alaska portion)
 
@@ -5290,11 +5290,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 6,986. Valid votes: 6,352. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 6,986. Valid votes: 6,352. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -5306,7 +5306,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +3,052.
+Margin history: 2026-11-23T12:01 +3,052.
 
 ### House District 17 (Anchorage Municipality, Alaska portion)
 
@@ -5348,11 +5348,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 2,631. Valid votes: 2,435. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 2,631. Valid votes: 2,435. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -5364,7 +5364,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +693.
+Margin history: 2026-11-23T12:01 +693.
 
 ### House District 18 (Anchorage Municipality, Alaska portion)
 
@@ -5405,11 +5405,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 4,404. Valid votes: 3,175. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 4,404. Valid votes: 3,175. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -5421,7 +5421,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +3,175.
+Margin history: 2026-11-23T12:01 +3,175.
 
 ### House District 19 (Anchorage Municipality, Alaska portion)
 
@@ -5462,11 +5462,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 6,231. Valid votes: 5,589. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 6,231. Valid votes: 5,589. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -5478,7 +5478,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +1,489.
+Margin history: 2026-11-23T12:01 +1,489.
 
 ### House District 20 (Anchorage Municipality, Alaska portion)
 
@@ -5520,11 +5520,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 8,053. Valid votes: 7,587. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 8,053. Valid votes: 7,587. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -5536,7 +5536,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +1,437.
+Margin history: 2026-11-23T12:01 +1,437.
 
 ### House District 21 (Anchorage Municipality, Alaska portion)
 
@@ -5578,11 +5578,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 4,648. Valid votes: 4,301. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 4,648. Valid votes: 4,301. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -5594,7 +5594,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +1,157.
+Margin history: 2026-11-23T12:01 +1,157.
 
 ### House District 22 (Anchorage Municipality, Alaska portion)
 
@@ -5638,11 +5638,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 9,090. Valid votes: 8,725. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 9,090. Valid votes: 8,725. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -5654,7 +5654,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 -2,097.
+Margin history: 2026-11-23T12:01 -2,097.
 
 ### House District 23 (Anchorage Municipality, Alaska portion)
 
@@ -5698,11 +5698,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 8,606. Valid votes: 7,471. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 8,606. Valid votes: 7,471. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -5714,7 +5714,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +19.
+Margin history: 2026-11-23T12:01 +19.
 
 ### House District 24 (Anchorage Municipality, Alaska portion)
 
@@ -5757,11 +5757,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 9,080. Valid votes: 8,388. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 9,080. Valid votes: 8,388. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -5773,7 +5773,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 -2,438.
+Margin history: 2026-11-23T12:01 -2,438.
 
 ### House District 25 (Matanuska-Susitna Borough, Alaska portion)
 
@@ -5816,11 +5816,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 7,935. Valid votes: 7,465. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 7,935. Valid votes: 7,465. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -5832,7 +5832,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +3,445.
+Margin history: 2026-11-23T12:01 +3,445.
 
 ### House District 26 (Matanuska-Susitna Borough, Alaska portion)
 
@@ -5874,11 +5874,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 7,194. Valid votes: 6,389. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 7,194. Valid votes: 6,389. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -5890,7 +5890,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +295.
+Margin history: 2026-11-23T12:01 +295.
 
 ### House District 27 (Matanuska-Susitna Borough, Alaska portion)
 
@@ -5933,11 +5933,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 7,551. Valid votes: 7,039. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 7,551. Valid votes: 7,039. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -5949,7 +5949,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 -1,741.
+Margin history: 2026-11-23T12:01 -1,741.
 
 ### House District 28 (Matanuska-Susitna Borough, Alaska portion)
 
@@ -5994,11 +5994,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 8,982. Valid votes: 8,430. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 8,982. Valid votes: 8,430. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -6010,7 +6010,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 -2,718.
+Margin history: 2026-11-23T12:01 -2,718.
 
 ### House District 29 (Chugach Census Area, Alaska portion)
 
@@ -6086,11 +6086,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 8,633. Valid votes: 8,161. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 8,633. Valid votes: 8,161. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -6102,7 +6102,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 -2,137.
+Margin history: 2026-11-23T12:01 -2,137.
 
 ### House District 30 (Denali Borough, Alaska portion)
 
@@ -6174,11 +6174,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 5,842. Valid votes: 5,529. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 5,842. Valid votes: 5,529. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -6190,7 +6190,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +1,071.
+Margin history: 2026-11-23T12:01 +1,071.
 
 ### House District 31 (Fairbanks North Star Borough, Alaska portion)
 
@@ -6232,11 +6232,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 3,898. Valid votes: 2,769. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 3,898. Valid votes: 2,769. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -6248,7 +6248,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +2,769.
+Margin history: 2026-11-23T12:01 +2,769.
 
 ### House District 32 (Fairbanks North Star Borough, Alaska portion)
 
@@ -6290,11 +6290,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 7,009. Valid votes: 6,705. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 7,009. Valid votes: 6,705. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -6306,7 +6306,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 -1,199.
+Margin history: 2026-11-23T12:01 -1,199.
 
 ### House District 33 (Fairbanks North Star Borough, Alaska portion)
 
@@ -6349,11 +6349,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 7,952. Valid votes: 7,618. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 7,952. Valid votes: 7,618. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -6365,7 +6365,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +264.
+Margin history: 2026-11-23T12:01 +264.
 
 ### House District 34 (Fairbanks North Star Borough, Alaska portion)
 
@@ -6407,11 +6407,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 8,501. Valid votes: 8,123. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 8,501. Valid votes: 8,123. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -6423,7 +6423,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +1,717.
+Margin history: 2026-11-23T12:01 +1,717.
 
 ### House District 35 (Fairbanks North Star Borough, Alaska portion)
 
@@ -6458,30 +6458,30 @@ Margin history: 2026-11-17T18:10 +450.
 
 | Choice | Votes | Share |
 |---|---|---|
-| Schwanke, Rebecca A. | 4,459 | 58.4% |
-| Jones, Crystal | 3,180 | 41.6% |
+| Schwanke, Rebecca A. | 4,464 | 58.3% |
+| Jones, Crystal | 3,190 | 41.7% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 8,251. Valid votes: 7,639. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 8,266. Valid votes: 7,654. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
 Event: raw_first_ranking_diagnostic. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-Schwanke, Rebecca A. has 58.37% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
+Schwanke, Rebecca A. has 58.32% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +1,279.
+Margin history: 2026-11-23T12:01 +1,274.
 
 ### House District 36 (Copper River Census Area, Alaska portion)
 
@@ -6604,7 +6604,7 @@ Margin history: 2026-11-14T15:46 +49.
 | Choice | Votes | Share |
 |---|---|---|
 | Trefon, Evelynn M. | 1,544 | 39.4% |
-| Wilson, Brenda L. | 1,090 | 27.8% |
+| Wilson, Brenda L. | 1,092 | 27.9% |
 | Smith, Mark | 972 | 24.8% |
 | Woods, Cade J. | 312 | 8.0% |
 
@@ -6612,23 +6612,23 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 4,271. Valid votes: 3,918. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 4,273. Valid votes: 3,920. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
 Event: raw_first_ranking_diagnostic. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-Trefon, Evelynn M. has 39.41% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
+Trefon, Evelynn M. has 39.39% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 -830.
+Margin history: 2026-11-23T12:01 -832.
 
 ### House District 37 (Aleutians East Borough, Alaska portion)
 
@@ -6696,32 +6696,32 @@ Margin history: 2026-11-17T18:10 -45.
 
 | Choice | Votes | Share |
 |---|---|---|
-| Trefon, Evelynn M. | 119 | 41.2% |
-| Wilson, Brenda L. | 83 | 28.7% |
-| Smith, Mark | 64 | 22.1% |
-| Woods, Cade J. | 23 | 8.0% |
+| Trefon, Evelynn M. | 119 | 40.9% |
+| Wilson, Brenda L. | 85 | 29.2% |
+| Smith, Mark | 64 | 22.0% |
+| Woods, Cade J. | 23 | 7.9% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Source: Bethel Census Area, Alaska (bethel-census-area), snapshot 2026-11-17T18:10. Ballots with contest: 318. Valid votes: 289. Scope: This contest spans Aleutians East, Aleutians West, Bethel, Bristol Bay, Dillingham, Kenai Peninsula, Lake and Peninsula; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
+Source: Bethel Census Area, Alaska (bethel-census-area), snapshot 2026-11-23T12:01. Ballots with contest: 320. Valid votes: 291. Scope: This contest spans Aleutians East, Aleutians West, Bethel, Bristol Bay, Dillingham, Kenai Peninsula, Lake and Peninsula; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
 
-Evidence: data reported; count updated unknown (published 2026-11-18T03:10:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
 Event: raw_first_ranking_diagnostic. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-Trefon, Evelynn M. has 41.18% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
+Trefon, Evelynn M. has 40.89% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
 Evidence rubric basis: Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Margin history: 2026-11-17T18:10 -51.
+Margin history: 2026-11-23T12:01 -53.
 
 ### House District 37 (Bristol Bay Borough, Alaska portion)
 
@@ -6851,8 +6851,8 @@ Margin history: 2026-11-14T15:46 +56.
 
 | Choice | Votes | Share |
 |---|---|---|
-| Jimmie, Nellie "Unangiq" | 1,478 | 40.1% |
-| McCormick, CJ | 1,034 | 28.1% |
+| Jimmie, Nellie "Unangiq" | 1,479 | 40.1% |
+| McCormick, CJ | 1,034 | 28.0% |
 | Keppel, Willy | 792 | 21.5% |
 | Amik, Joseph R. | 382 | 10.4% |
 
@@ -6860,23 +6860,23 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 3,949. Valid votes: 3,686. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 3,950. Valid votes: 3,687. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
 Event: raw_first_ranking_diagnostic. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-Jimmie, Nellie "Unangiq" has 40.10% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
+Jimmie, Nellie "Unangiq" has 40.11% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 -730.
+Margin history: 2026-11-23T12:01 -729.
 
 ### House District 38 (Bethel Census Area, Alaska portion)
 
@@ -6891,11 +6891,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Source: Bethel Census Area, Alaska (bethel-census-area), snapshot 2026-11-17T18:10. Ballots with contest: 2,868. Valid votes: 2,773. Scope: This contest spans Bethel, Kusilvak; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
+Source: Bethel Census Area, Alaska (bethel-census-area), snapshot 2026-11-23T12:01. Ballots with contest: 2,868. Valid votes: 2,773. Scope: This contest spans Bethel, Kusilvak; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
 
-Evidence: data reported; count updated unknown (published 2026-11-18T03:10:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -6907,7 +6907,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Margin history: 2026-11-17T18:10 -599.
+Margin history: 2026-11-23T12:01 -599.
 
 ### House District 38 (Kusilvak Census Area, Alaska portion)
 
@@ -6945,30 +6945,30 @@ Margin history: 2026-11-18T17:58 +10.
 | Choice | Votes | Share |
 |---|---|---|
 | Foster, Neal W. "Quannaq" | 2,036 | 49.0% |
-| Ivanoff, Tyler | 1,382 | 33.3% |
-| Okitkun, Reynold D. "Papa Joe" | 735 | 17.7% |
+| Ivanoff, Tyler | 1,384 | 33.3% |
+| Okitkun, Reynold D. "Papa Joe" | 736 | 17.7% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 4,414. Valid votes: 4,153. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 4,417. Valid votes: 4,156. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
 Event: raw_first_ranking_diagnostic. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-Foster, Neal W. "Quannaq" has 49.02% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
+Foster, Neal W. "Quannaq" has 48.99% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 -81.
+Margin history: 2026-11-23T12:01 -84.
 
 ### House District 39 (Kusilvak Census Area, Alaska portion)
 
@@ -7004,31 +7004,31 @@ Margin history: 2026-11-18T17:58 -135.
 
 | Choice | Votes | Share |
 |---|---|---|
-| Ivanoff, Tyler | 1,016 | 47.0% |
-| Foster, Neal W. "Quannaq" | 1,005 | 46.5% |
-| Okitkun, Reynold D. "Papa Joe" | 142 | 6.6% |
+| Ivanoff, Tyler | 1,018 | 47.0% |
+| Foster, Neal W. "Quannaq" | 1,005 | 46.4% |
+| Okitkun, Reynold D. "Papa Joe" | 143 | 6.6% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Source: Nome Census Area, Alaska (nome-census-area), snapshot 2026-11-17T18:10. Ballots with contest: 2,236. Valid votes: 2,163. Scope: This contest spans Kusilvak, Nome; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
+Source: Nome Census Area, Alaska (nome-census-area), snapshot 2026-11-23T12:01. Ballots with contest: 2,239. Valid votes: 2,166. Scope: This contest spans Kusilvak, Nome; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported. Ranked-choice contest with no first-choice majority: later rounds decide it, so the first-choice leader is not necessarily the winner. Rounds are tabulated only after the final count.
 
-Evidence: data reported; count updated unknown (published 2026-11-18T03:10:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
 Event: raw_first_ranking_diagnostic. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-Ivanoff, Tyler has 46.97% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
+Ivanoff, Tyler has 47.00% of reported nonblank raw first rankings; this is not an interpreted Round-1 majority or final winner.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
 Evidence rubric basis: Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Margin history: 2026-11-17T18:10 -131.
+Margin history: 2026-11-23T12:01 -130.
 
 ### House District 40 (Alaska State portion)
 
@@ -7041,11 +7041,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 3,086. Valid votes: 2,774. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 3,086. Valid votes: 2,774. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk. RCV stage is explicit; a raw first-ranking share is not a final winner or a tabulation stopping rule. Final allocation to supplied official finalists is separately reproducible; independent candidate eligibility remains unsupported.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Raw Ranking Diagnostic
 
@@ -7057,7 +7057,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +576.
+Margin history: 2026-11-23T12:01 +576.
 
 ### House District 40 (North Slope Borough, Alaska portion)
 
@@ -7121,30 +7121,30 @@ Margin history: 2026-11-17T18:10 +365.
 
 | Choice | Votes | Share |
 |---|---|---|
-| NO | 148,005 | 53.8% |
-| YES | 127,038 | 46.2% |
+| NO | 148,104 | 53.8% |
+| YES | 127,090 | 46.2% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 290,057. Valid votes: 275,043. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 290,217. Valid votes: 275,194. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
 Event: Selected pair: YES strictly overtakes NO. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-NO leads YES by 20,967 votes.
+NO leads YES by 21,014 votes.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +20,967.
+Margin history: 2026-11-23T12:01 +21,014.
 
 ### BM#2 24ESEG (Aleutians East Borough, Alaska portion)
 
@@ -7237,30 +7237,30 @@ Margin history: 2026-11-17T18:10 +5,343.
 
 | Choice | Votes | Share |
 |---|---|---|
-| NO | 2,175 | 73.1% |
+| NO | 2,176 | 73.1% |
 | YES | 801 | 26.9% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Source: Bethel Census Area, Alaska (bethel-census-area), snapshot 2026-11-17T18:10. Ballots with contest: 3,186. Valid votes: 2,976. Scope: This contest spans Aleutians East, Aleutians West, Anchorage, Bethel, Bristol Bay, Chugach, Copper River, Denali, Dillingham, Fairbanks North Star, Haines, Hoonah-Angoon, Juneau, Kenai Peninsula, Ketchikan Gateway, Kodiak Island, Kusilvak, Lake and Peninsula, Matanuska-Susitna, Nome, North Slope, Northwest Arctic, Petersburg, Prince of Wales-Hyder, Sitka, Skagway, Southeast Fairbanks, Wrangell, Yakutat, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Bethel Census Area, Alaska (bethel-census-area), snapshot 2026-11-23T12:01. Ballots with contest: 3,188. Valid votes: 2,977. Scope: This contest spans Aleutians East, Aleutians West, Anchorage, Bethel, Bristol Bay, Chugach, Copper River, Denali, Dillingham, Fairbanks North Star, Haines, Hoonah-Angoon, Juneau, Kenai Peninsula, Ketchikan Gateway, Kodiak Island, Kusilvak, Lake and Peninsula, Matanuska-Susitna, Nome, North Slope, Northwest Arctic, Petersburg, Prince of Wales-Hyder, Sitka, Skagway, Southeast Fairbanks, Wrangell, Yakutat, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-18T03:10:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
 Event: Selected pair: YES strictly overtakes NO. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-NO leads YES by 1,374 votes.
+NO leads YES by 1,375 votes.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
 Evidence rubric basis: Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Margin history: 2026-11-17T18:10 +1,374.
+Margin history: 2026-11-23T12:01 +1,375.
 
 ### BM#2 24ESEG (Bristol Bay Borough, Alaska portion)
 
@@ -7697,30 +7697,30 @@ Margin history: 2026-11-17T18:10 +8,221.
 
 | Choice | Votes | Share |
 |---|---|---|
-| NO | 1,431 | 69.1% |
+| NO | 1,432 | 69.1% |
 | YES | 640 | 30.9% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Source: Nome Census Area, Alaska (nome-census-area), snapshot 2026-11-17T18:10. Ballots with contest: 2,236. Valid votes: 2,071. Scope: This contest spans Aleutians East, Aleutians West, Anchorage, Bethel, Bristol Bay, Chugach, Copper River, Denali, Dillingham, Fairbanks North Star, Haines, Hoonah-Angoon, Juneau, Kenai Peninsula, Ketchikan Gateway, Kodiak Island, Kusilvak, Lake and Peninsula, Matanuska-Susitna, Nome, North Slope, Northwest Arctic, Petersburg, Prince of Wales-Hyder, Sitka, Skagway, Southeast Fairbanks, Wrangell, Yakutat, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Nome Census Area, Alaska (nome-census-area), snapshot 2026-11-23T12:01. Ballots with contest: 2,239. Valid votes: 2,072. Scope: This contest spans Aleutians East, Aleutians West, Anchorage, Bethel, Bristol Bay, Chugach, Copper River, Denali, Dillingham, Fairbanks North Star, Haines, Hoonah-Angoon, Juneau, Kenai Peninsula, Ketchikan Gateway, Kodiak Island, Kusilvak, Lake and Peninsula, Matanuska-Susitna, Nome, North Slope, Northwest Arctic, Petersburg, Prince of Wales-Hyder, Sitka, Skagway, Southeast Fairbanks, Wrangell, Yakutat, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-18T03:10:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
 Event: Selected pair: YES strictly overtakes NO. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-NO leads YES by 791 votes.
+NO leads YES by 792 votes.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
 Evidence rubric basis: Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Margin history: 2026-11-17T18:10 +791.
+Margin history: 2026-11-23T12:01 +792.
 
 ### BM#2 24ESEG (North Slope Borough, Alaska portion)
 
@@ -8010,30 +8010,30 @@ Margin history: 2026-11-14T15:46 +512.
 
 | Choice | Votes | Share |
 |---|---|---|
-| YES | 188,043 | 68.2% |
-| NO | 87,544 | 31.8% |
+| YES | 188,132 | 68.2% |
+| NO | 87,599 | 31.8% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 290,057. Valid votes: 275,587. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 290,217. Valid votes: 275,731. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
 Event: Selected pair: NO strictly overtakes YES. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-YES leads NO by 100,499 votes.
+YES leads NO by 100,533 votes.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +100,499.
+Margin history: 2026-11-23T12:01 +100,533.
 
 ### BM#3 25USCV (Aleutians East Borough, Alaska portion)
 
@@ -8126,30 +8126,30 @@ Margin history: 2026-11-17T18:10 +21,374.
 
 | Choice | Votes | Share |
 |---|---|---|
-| YES | 1,750 | 57.4% |
+| YES | 1,751 | 57.4% |
 | NO | 1,300 | 42.6% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Source: Bethel Census Area, Alaska (bethel-census-area), snapshot 2026-11-17T18:10. Ballots with contest: 3,186. Valid votes: 3,050. Scope: This contest spans Aleutians East, Aleutians West, Anchorage, Bethel, Bristol Bay, Chugach, Copper River, Denali, Dillingham, Fairbanks North Star, Haines, Hoonah-Angoon, Juneau, Kenai Peninsula, Ketchikan Gateway, Kodiak Island, Kusilvak, Lake and Peninsula, Matanuska-Susitna, Nome, North Slope, Northwest Arctic, Petersburg, Prince of Wales-Hyder, Sitka, Skagway, Southeast Fairbanks, Wrangell, Yakutat, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Bethel Census Area, Alaska (bethel-census-area), snapshot 2026-11-23T12:01. Ballots with contest: 3,188. Valid votes: 3,051. Scope: This contest spans Aleutians East, Aleutians West, Anchorage, Bethel, Bristol Bay, Chugach, Copper River, Denali, Dillingham, Fairbanks North Star, Haines, Hoonah-Angoon, Juneau, Kenai Peninsula, Ketchikan Gateway, Kodiak Island, Kusilvak, Lake and Peninsula, Matanuska-Susitna, Nome, North Slope, Northwest Arctic, Petersburg, Prince of Wales-Hyder, Sitka, Skagway, Southeast Fairbanks, Wrangell, Yakutat, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-18T03:10:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
 Event: Selected pair: NO strictly overtakes YES. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-YES leads NO by 450 votes.
+YES leads NO by 451 votes.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
 Evidence rubric basis: Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Margin history: 2026-11-17T18:10 +450.
+Margin history: 2026-11-23T12:01 +451.
 
 ### BM#3 25USCV (Bristol Bay Borough, Alaska portion)
 
@@ -8593,11 +8593,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Source: Nome Census Area, Alaska (nome-census-area), snapshot 2026-11-17T18:10. Ballots with contest: 2,236. Valid votes: 2,149. Scope: This contest spans Aleutians East, Aleutians West, Anchorage, Bethel, Bristol Bay, Chugach, Copper River, Denali, Dillingham, Fairbanks North Star, Haines, Hoonah-Angoon, Juneau, Kenai Peninsula, Ketchikan Gateway, Kodiak Island, Kusilvak, Lake and Peninsula, Matanuska-Susitna, Nome, North Slope, Northwest Arctic, Petersburg, Prince of Wales-Hyder, Sitka, Skagway, Southeast Fairbanks, Wrangell, Yakutat, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Nome Census Area, Alaska (nome-census-area), snapshot 2026-11-23T12:01. Ballots with contest: 2,239. Valid votes: 2,149. Scope: This contest spans Aleutians East, Aleutians West, Anchorage, Bethel, Bristol Bay, Chugach, Copper River, Denali, Dillingham, Fairbanks North Star, Haines, Hoonah-Angoon, Juneau, Kenai Peninsula, Ketchikan Gateway, Kodiak Island, Kusilvak, Lake and Peninsula, Matanuska-Susitna, Nome, North Slope, Northwest Arctic, Petersburg, Prince of Wales-Hyder, Sitka, Skagway, Southeast Fairbanks, Wrangell, Yakutat, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-18T03:10:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
@@ -8609,7 +8609,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Margin history: 2026-11-17T18:10 +317.
+Margin history: 2026-11-23T12:01 +317.
 
 ### BM#3 25USCV (North Slope Borough, Alaska portion)
 
@@ -8899,30 +8899,30 @@ Margin history: 2026-11-14T15:46 +182.
 
 | Choice | Votes | Share |
 |---|---|---|
-| YES | 143,559 | 60.2% |
-| NO | 94,858 | 39.8% |
+| YES | 143,636 | 60.2% |
+| NO | 94,900 | 39.8% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 290,057. Valid votes: 238,417. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 290,217. Valid votes: 238,536. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
 Event: Selected pair: NO strictly overtakes YES. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-YES leads NO by 48,701 votes.
+YES leads NO by 48,736 votes.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +48,701.
+Margin history: 2026-11-23T12:01 +48,736.
 
 ### Supreme Court - Pate (Aleutians East Borough, Alaska portion)
 
@@ -9015,30 +9015,30 @@ Margin history: 2026-11-17T18:10 +8,947.
 
 | Choice | Votes | Share |
 |---|---|---|
-| YES | 1,585 | 53.9% |
-| NO | 1,353 | 46.1% |
+| YES | 1,586 | 54.0% |
+| NO | 1,353 | 46.0% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Source: Bethel Census Area, Alaska (bethel-census-area), snapshot 2026-11-17T18:10. Ballots with contest: 3,186. Valid votes: 2,938. Scope: This contest spans Aleutians East, Aleutians West, Anchorage, Bethel, Bristol Bay, Chugach, Copper River, Denali, Dillingham, Fairbanks North Star, Haines, Hoonah-Angoon, Juneau, Kenai Peninsula, Ketchikan Gateway, Kodiak Island, Kusilvak, Lake and Peninsula, Matanuska-Susitna, Nome, North Slope, Northwest Arctic, Petersburg, Prince of Wales-Hyder, Sitka, Skagway, Southeast Fairbanks, Wrangell, Yakutat, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Bethel Census Area, Alaska (bethel-census-area), snapshot 2026-11-23T12:01. Ballots with contest: 3,188. Valid votes: 2,939. Scope: This contest spans Aleutians East, Aleutians West, Anchorage, Bethel, Bristol Bay, Chugach, Copper River, Denali, Dillingham, Fairbanks North Star, Haines, Hoonah-Angoon, Juneau, Kenai Peninsula, Ketchikan Gateway, Kodiak Island, Kusilvak, Lake and Peninsula, Matanuska-Susitna, Nome, North Slope, Northwest Arctic, Petersburg, Prince of Wales-Hyder, Sitka, Skagway, Southeast Fairbanks, Wrangell, Yakutat, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-18T03:10:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
 Event: Selected pair: NO strictly overtakes YES. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-YES leads NO by 232 votes.
+YES leads NO by 233 votes.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
 Evidence rubric basis: Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Margin history: 2026-11-17T18:10 +232.
+Margin history: 2026-11-23T12:01 +233.
 
 ### Supreme Court - Pate (Bristol Bay Borough, Alaska portion)
 
@@ -9475,30 +9475,30 @@ Margin history: 2026-11-17T18:10 +2,619.
 
 | Choice | Votes | Share |
 |---|---|---|
-| YES | 1,240 | 59.4% |
+| YES | 1,241 | 59.4% |
 | NO | 847 | 40.6% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Source: Nome Census Area, Alaska (nome-census-area), snapshot 2026-11-17T18:10. Ballots with contest: 2,236. Valid votes: 2,087. Scope: This contest spans Aleutians East, Aleutians West, Anchorage, Bethel, Bristol Bay, Chugach, Copper River, Denali, Dillingham, Fairbanks North Star, Haines, Hoonah-Angoon, Juneau, Kenai Peninsula, Ketchikan Gateway, Kodiak Island, Kusilvak, Lake and Peninsula, Matanuska-Susitna, Nome, North Slope, Northwest Arctic, Petersburg, Prince of Wales-Hyder, Sitka, Skagway, Southeast Fairbanks, Wrangell, Yakutat, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Nome Census Area, Alaska (nome-census-area), snapshot 2026-11-23T12:01. Ballots with contest: 2,239. Valid votes: 2,088. Scope: This contest spans Aleutians East, Aleutians West, Anchorage, Bethel, Bristol Bay, Chugach, Copper River, Denali, Dillingham, Fairbanks North Star, Haines, Hoonah-Angoon, Juneau, Kenai Peninsula, Ketchikan Gateway, Kodiak Island, Kusilvak, Lake and Peninsula, Matanuska-Susitna, Nome, North Slope, Northwest Arctic, Petersburg, Prince of Wales-Hyder, Sitka, Skagway, Southeast Fairbanks, Wrangell, Yakutat, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-18T03:10:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
 Event: Selected pair: NO strictly overtakes YES. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-YES leads NO by 393 votes.
+YES leads NO by 394 votes.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
 Evidence rubric basis: Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Margin history: 2026-11-17T18:10 +393.
+Margin history: 2026-11-23T12:01 +394.
 
 ### Supreme Court - Pate (North Slope Borough, Alaska portion)
 
@@ -9795,11 +9795,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 33,086. Valid votes: 27,353. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 33,086. Valid votes: 27,353. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
@@ -9811,7 +9811,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +9,365.
+Margin history: 2026-11-23T12:01 +9,365.
 
 ### Superior Court JD1 - Carpeneti (Haines Borough, Alaska portion)
 
@@ -10106,11 +10106,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 33,086. Valid votes: 26,578. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 33,086. Valid votes: 26,578. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
@@ -10122,7 +10122,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +11,208.
+Margin history: 2026-11-23T12:01 +11,208.
 
 ### Superior Court JD1 - Doty (Haines Borough, Alaska portion)
 
@@ -10417,11 +10417,11 @@ Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 33,086. Valid votes: 26,636. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 33,086. Valid votes: 26,636. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
@@ -10433,7 +10433,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +12,672.
+Margin history: 2026-11-23T12:01 +12,672.
 
 ### Superior Court JD1 - Lybrand (Haines Borough, Alaska portion)
 
@@ -10721,59 +10721,59 @@ Margin history: 2026-11-14T15:46 +24.
 
 | Choice | Votes | Share |
 |---|---|---|
-| YES | 3,384 | 62.2% |
+| YES | 3,385 | 62.2% |
 | NO | 2,060 | 37.8% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 6,080. Valid votes: 5,444. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 6,083. Valid votes: 5,445. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
 Event: Selected pair: NO strictly overtakes YES. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-YES leads NO by 1,324 votes.
+YES leads NO by 1,325 votes.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +1,324.
+Margin history: 2026-11-23T12:01 +1,325.
 
 ### Superior Court JD2 - Roghair (Nome Census Area, Alaska portion)
 
 | Choice | Votes | Share |
 |---|---|---|
-| YES | 1,194 | 57.8% |
+| YES | 1,195 | 57.8% |
 | NO | 872 | 42.2% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Source: Nome Census Area, Alaska (nome-census-area), snapshot 2026-11-17T18:10. Ballots with contest: 2,236. Valid votes: 2,066. Scope: This contest spans Nome, North Slope, Northwest Arctic; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Nome Census Area, Alaska (nome-census-area), snapshot 2026-11-23T12:01. Ballots with contest: 2,239. Valid votes: 2,067. Scope: This contest spans Nome, North Slope, Northwest Arctic; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-18T03:10:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
 Event: Selected pair: NO strictly overtakes YES. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-YES leads NO by 322 votes.
+YES leads NO by 323 votes.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
 Evidence rubric basis: Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Margin history: 2026-11-17T18:10 +322.
+Margin history: 2026-11-23T12:01 +323.
 
 ### Superior Court JD2 - Roghair (North Slope Borough, Alaska portion)
 
@@ -10837,30 +10837,30 @@ Margin history: 2026-11-17T18:10 +102.
 
 | Choice | Votes | Share |
 |---|---|---|
-| YES | 98,154 | 59.7% |
-| NO | 66,319 | 40.3% |
+| YES | 98,226 | 59.7% |
+| NO | 66,352 | 40.3% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 204,068. Valid votes: 164,473. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 204,207. Valid votes: 164,578. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
 Event: Selected pair: NO strictly overtakes YES. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-YES leads NO by 31,835 votes.
+YES leads NO by 31,874 votes.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +31,835.
+Margin history: 2026-11-23T12:01 +31,874.
 
 ### Superior Court JD3 - Hartz (Aleutians East Borough, Alaska portion)
 
@@ -11185,30 +11185,30 @@ Margin history: 2026-11-17T18:10 +2,242.
 
 | Choice | Votes | Share |
 |---|---|---|
-| YES | 94,632 | 57.8% |
-| NO | 69,083 | 42.2% |
+| YES | 94,706 | 57.8% |
+| NO | 69,113 | 42.2% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 204,068. Valid votes: 163,715. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 204,207. Valid votes: 163,819. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
 Event: Selected pair: NO strictly overtakes YES. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-YES leads NO by 25,549 votes.
+YES leads NO by 25,593 votes.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +25,549.
+Margin history: 2026-11-23T12:01 +25,593.
 
 ### Superior Court JD3 - Lamoureux (Aleutians East Borough, Alaska portion)
 
@@ -11533,30 +11533,30 @@ Margin history: 2026-11-17T18:10 +3,506.
 
 | Choice | Votes | Share |
 |---|---|---|
-| NO | 96,248 | 58.9% |
-| YES | 67,207 | 41.1% |
+| NO | 96,304 | 58.9% |
+| YES | 67,253 | 41.1% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 204,068. Valid votes: 163,455. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 204,207. Valid votes: 163,557. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
 Event: Selected pair: YES strictly overtakes NO. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-NO leads YES by 29,041 votes.
+NO leads YES by 29,051 votes.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +29,041.
+Margin history: 2026-11-23T12:01 +29,051.
 
 ### Superior Court JD3 - Lawson (Aleutians East Borough, Alaska portion)
 
@@ -11881,30 +11881,30 @@ Margin history: 2026-11-17T18:10 +6,001.
 
 | Choice | Votes | Share |
 |---|---|---|
-| YES | 95,419 | 58.4% |
-| NO | 68,076 | 41.6% |
+| YES | 95,490 | 58.4% |
+| NO | 68,107 | 41.6% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 204,068. Valid votes: 163,495. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 204,207. Valid votes: 163,597. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
 Event: Selected pair: NO strictly overtakes YES. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-YES leads NO by 27,343 votes.
+YES leads NO by 27,383 votes.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +27,343.
+Margin history: 2026-11-23T12:01 +27,383.
 
 ### Superior Court JD3 - McKenna (Aleutians East Borough, Alaska portion)
 
@@ -12229,30 +12229,30 @@ Margin history: 2026-11-17T18:10 +2,310.
 
 | Choice | Votes | Share |
 |---|---|---|
-| YES | 99,684 | 61.0% |
-| NO | 63,644 | 39.0% |
+| YES | 99,760 | 61.0% |
+| NO | 63,670 | 39.0% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 204,068. Valid votes: 163,328. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 204,207. Valid votes: 163,430. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
 Event: Selected pair: NO strictly overtakes YES. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-YES leads NO by 36,040 votes.
+YES leads NO by 36,090 votes.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +36,040.
+Margin history: 2026-11-23T12:01 +36,090.
 
 ### Superior Court JD3 - Nesbett (Aleutians East Borough, Alaska portion)
 
@@ -12577,30 +12577,30 @@ Margin history: 2026-11-17T18:10 +1,906.
 
 | Choice | Votes | Share |
 |---|---|---|
-| YES | 99,894 | 61.2% |
-| NO | 63,316 | 38.8% |
+| YES | 99,974 | 61.2% |
+| NO | 63,338 | 38.8% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 204,068. Valid votes: 163,210. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 204,207. Valid votes: 163,312. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
 Event: Selected pair: NO strictly overtakes YES. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-YES leads NO by 36,578 votes.
+YES leads NO by 36,636 votes.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +36,578.
+Margin history: 2026-11-23T12:01 +36,636.
 
 ### Superior Court JD3 - Rankin (Aleutians East Borough, Alaska portion)
 
@@ -12925,30 +12925,30 @@ Margin history: 2026-11-17T18:10 +1,889.
 
 | Choice | Votes | Share |
 |---|---|---|
-| YES | 95,834 | 59.0% |
-| NO | 66,581 | 41.0% |
+| YES | 95,909 | 59.0% |
+| NO | 66,609 | 41.0% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 204,068. Valid votes: 162,415. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 204,207. Valid votes: 162,518. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
 Event: Selected pair: NO strictly overtakes YES. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-YES leads NO by 29,253 votes.
+YES leads NO by 29,300 votes.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +29,253.
+Margin history: 2026-11-23T12:01 +29,300.
 
 ### Superior Court JD3 - Reigh (Aleutians East Borough, Alaska portion)
 
@@ -13273,30 +13273,30 @@ Margin history: 2026-11-17T18:10 +3,313.
 
 | Choice | Votes | Share |
 |---|---|---|
-| YES | 94,446 | 58.3% |
-| NO | 67,438 | 41.7% |
+| YES | 94,515 | 58.3% |
+| NO | 67,467 | 41.7% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 204,068. Valid votes: 161,884. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 204,207. Valid votes: 161,982. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
 Event: Selected pair: NO strictly overtakes YES. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-YES leads NO by 27,008 votes.
+YES leads NO by 27,048 votes.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +27,008.
+Margin history: 2026-11-23T12:01 +27,048.
 
 ### Superior Court JD3 - Wheeles (Aleutians East Borough, Alaska portion)
 
@@ -13621,30 +13621,30 @@ Margin history: 2026-11-17T18:10 +2,532.
 
 | Choice | Votes | Share |
 |---|---|---|
-| YES | 99,397 | 61.2% |
-| NO | 62,937 | 38.8% |
+| YES | 99,477 | 61.2% |
+| NO | 62,959 | 38.8% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 204,068. Valid votes: 162,334. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 204,207. Valid votes: 162,436. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
 Event: Selected pair: NO strictly overtakes YES. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-YES leads NO by 36,460 votes.
+YES leads NO by 36,518 votes.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +36,460.
+Margin history: 2026-11-23T12:01 +36,518.
 
 ### Superior Court JD3 - Woodman (Aleutians East Borough, Alaska portion)
 
@@ -13969,30 +13969,30 @@ Margin history: 2026-11-17T18:10 +976.
 
 | Choice | Votes | Share |
 |---|---|---|
-| YES | 99,253 | 61.4% |
-| NO | 62,330 | 38.6% |
+| YES | 99,323 | 61.4% |
+| NO | 62,356 | 38.6% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 204,068. Valid votes: 161,583. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 204,207. Valid votes: 161,679. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
 Event: Selected pair: NO strictly overtakes YES. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-YES leads NO by 36,923 votes.
+YES leads NO by 36,967 votes.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +36,923.
+Margin history: 2026-11-23T12:01 +36,967.
 
 ### District Court JD3 - Darnall (Aleutians East Borough, Alaska portion)
 
@@ -14317,30 +14317,30 @@ Margin history: 2026-11-17T18:10 +1,316.
 
 | Choice | Votes | Share |
 |---|---|---|
-| NO | 96,602 | 59.9% |
-| YES | 64,610 | 40.1% |
+| NO | 96,657 | 59.9% |
+| YES | 64,658 | 40.1% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 204,068. Valid votes: 161,212. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 204,207. Valid votes: 161,315. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
 Event: Selected pair: YES strictly overtakes NO. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-NO leads YES by 31,992 votes.
+NO leads YES by 31,999 votes.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +31,992.
+Margin history: 2026-11-23T12:01 +31,999.
 
 ### District Court JD3 - Fallon (Aleutians East Borough, Alaska portion)
 
@@ -14665,30 +14665,30 @@ Margin history: 2026-11-17T18:10 +5,619.
 
 | Choice | Votes | Share |
 |---|---|---|
-| YES | 97,185 | 61.2% |
-| NO | 61,709 | 38.8% |
+| YES | 97,265 | 61.2% |
+| NO | 61,730 | 38.8% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 204,068. Valid votes: 158,894. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 204,207. Valid votes: 158,995. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
 Event: Selected pair: NO strictly overtakes YES. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-YES leads NO by 35,476 votes.
+YES leads NO by 35,535 votes.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +35,476.
+Margin history: 2026-11-23T12:01 +35,535.
 
 ### District Court JD3 - Traini (Aleutians East Borough, Alaska portion)
 
@@ -15013,59 +15013,59 @@ Margin history: 2026-11-17T18:10 +1,444.
 
 | Choice | Votes | Share |
 |---|---|---|
-| YES | 25,466 | 63.3% |
-| NO | 14,776 | 36.7% |
+| YES | 25,477 | 63.3% |
+| NO | 14,781 | 36.7% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 46,823. Valid votes: 40,242. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 46,841. Valid votes: 40,258. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
 Event: Selected pair: NO strictly overtakes YES. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-YES leads NO by 10,690 votes.
+YES leads NO by 10,696 votes.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +10,690.
+Margin history: 2026-11-23T12:01 +10,696.
 
 ### Superior Court JD4 - Peters (Bethel Census Area, Alaska portion)
 
 | Choice | Votes | Share |
 |---|---|---|
-| YES | 1,850 | 62.0% |
-| NO | 1,132 | 38.0% |
+| YES | 1,852 | 62.1% |
+| NO | 1,132 | 37.9% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Source: Bethel Census Area, Alaska (bethel-census-area), snapshot 2026-11-17T18:10. Ballots with contest: 3,186. Valid votes: 2,982. Scope: This contest spans Bethel, Denali, Fairbanks North Star, Kusilvak, Southeast Fairbanks, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Bethel Census Area, Alaska (bethel-census-area), snapshot 2026-11-23T12:01. Ballots with contest: 3,188. Valid votes: 2,984. Scope: This contest spans Bethel, Denali, Fairbanks North Star, Kusilvak, Southeast Fairbanks, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-18T03:10:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
 Event: Selected pair: NO strictly overtakes YES. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-YES leads NO by 718 votes.
+YES leads NO by 720 votes.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
 Evidence rubric basis: Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Margin history: 2026-11-17T18:10 +718.
+Margin history: 2026-11-23T12:01 +720.
 
 ### Superior Court JD4 - Peters (Denali Borough, Alaska portion)
 
@@ -15214,47 +15214,47 @@ Margin history: 2026-11-14T15:46 +71.
 
 | Choice | Votes | Share |
 |---|---|---|
-| YES | 25,796 | 64.1% |
-| NO | 14,467 | 35.9% |
+| YES | 25,802 | 64.1% |
+| NO | 14,476 | 35.9% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 46,823. Valid votes: 40,263. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 46,841. Valid votes: 40,278. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
 Event: Selected pair: NO strictly overtakes YES. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-YES leads NO by 11,329 votes.
+YES leads NO by 11,326 votes.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +11,329.
+Margin history: 2026-11-23T12:01 +11,326.
 
 ### Superior Court JD4 - Schwalm (Bethel Census Area, Alaska portion)
 
 | Choice | Votes | Share |
 |---|---|---|
-| YES | 1,541 | 52.8% |
-| NO | 1,376 | 47.2% |
+| YES | 1,542 | 52.8% |
+| NO | 1,377 | 47.2% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Source: Bethel Census Area, Alaska (bethel-census-area), snapshot 2026-11-17T18:10. Ballots with contest: 3,186. Valid votes: 2,917. Scope: This contest spans Bethel, Denali, Fairbanks North Star, Kusilvak, Southeast Fairbanks, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Bethel Census Area, Alaska (bethel-census-area), snapshot 2026-11-23T12:01. Ballots with contest: 3,188. Valid votes: 2,919. Scope: This contest spans Bethel, Denali, Fairbanks North Star, Kusilvak, Southeast Fairbanks, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-18T03:10:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
@@ -15266,7 +15266,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Margin history: 2026-11-17T18:10 +165.
+Margin history: 2026-11-23T12:01 +165.
 
 ### Superior Court JD4 - Schwalm (Denali Borough, Alaska portion)
 
@@ -15415,47 +15415,47 @@ Margin history: 2026-11-14T15:46 +25.
 
 | Choice | Votes | Share |
 |---|---|---|
-| YES | 25,165 | 62.7% |
-| NO | 14,955 | 37.3% |
+| YES | 25,176 | 62.7% |
+| NO | 14,960 | 37.3% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 46,823. Valid votes: 40,120. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 46,841. Valid votes: 40,136. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
 Event: Selected pair: NO strictly overtakes YES. Remaining pool: unknown, unknown count, as of unknown. Jurisdictions: unknown; ballot categories: unreviewed. Basis: unknown. Contest/pair participation: unknown/unknown; mapping unreviewed. Sensitivity is conditional and uncalibrated; it is not a confidence interval.
 
-YES leads NO by 10,210 votes.
+YES leads NO by 10,216 votes.
 
 Experimental, uncalibrated conditional probability: Not estimable. Unvalidated evidence rubric: 0/100 (Insufficient; not validated). Selected-boundary triage band: Unknown. Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +10,210.
+Margin history: 2026-11-23T12:01 +10,216.
 
 ### Superior Court JD4 - Welch (Bethel Census Area, Alaska portion)
 
 | Choice | Votes | Share |
 |---|---|---|
-| YES | 1,741 | 59.9% |
-| NO | 1,165 | 40.1% |
+| YES | 1,742 | 59.9% |
+| NO | 1,166 | 40.1% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Source: Bethel Census Area, Alaska (bethel-census-area), snapshot 2026-11-17T18:10. Ballots with contest: 3,186. Valid votes: 2,906. Scope: This contest spans Bethel, Denali, Fairbanks North Star, Kusilvak, Southeast Fairbanks, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Bethel Census Area, Alaska (bethel-census-area), snapshot 2026-11-23T12:01. Ballots with contest: 3,188. Valid votes: 2,908. Scope: This contest spans Bethel, Denali, Fairbanks North Star, Kusilvak, Southeast Fairbanks, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-18T03:10:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
@@ -15467,7 +15467,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Margin history: 2026-11-17T18:10 +576.
+Margin history: 2026-11-23T12:01 +576.
 
 ### Superior Court JD4 - Welch (Denali Borough, Alaska portion)
 
@@ -15616,18 +15616,18 @@ Margin history: 2026-11-14T15:46 +55.
 
 | Choice | Votes | Share |
 |---|---|---|
-| YES | 27,263 | 66.7% |
-| NO | 13,585 | 33.3% |
+| YES | 27,271 | 66.7% |
+| NO | 13,593 | 33.3% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Source: Alaska State (alaska), snapshot 2026-11-18T17:58. Ballots with contest: 46,823. Valid votes: 40,848. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Alaska State (alaska), snapshot 2026-11-23T12:01. Ballots with contest: 46,841. Valid votes: 40,864. Scope: This source is treated as controlling for the reported contest. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-19T02:58:13+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: False; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: []; geometry_year: 2023; included_categories: ['all supplied election-day, absentee, early, questioned, remote and federal-only overseas categories']; label: all supplied statewide categories; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: True); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-09-1540.csv: incompatible or unknown tabulation stage/result version; 2026-11-10-1914.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version; 2026-11-18-1758.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
@@ -15639,24 +15639,24 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: lifecycle_and_stage; source_time; identity; complete_scope; source_coverage; supported_rule; remaining_pool; Descriptive report: outstanding-ballot forecasts are withheld.; No contemporaneous remaining-count evidence or explicit scenario.
 
-Margin history: 2026-11-18T17:58 +13,678.
+Margin history: 2026-11-23T12:01 +13,678.
 
 ### District Court JD4 - Seekins (Bethel Census Area, Alaska portion)
 
 | Choice | Votes | Share |
 |---|---|---|
-| YES | 1,738 | 59.4% |
-| NO | 1,188 | 40.6% |
+| YES | 1,739 | 59.4% |
+| NO | 1,189 | 40.6% |
 
 Lifecycle: unknown; tabulation stage: unknown.
 
 Forecast: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Source: Bethel Census Area, Alaska (bethel-census-area), snapshot 2026-11-17T18:10. Ballots with contest: 3,186. Valid votes: 2,926. Scope: This contest spans Bethel, Denali, Fairbanks North Star, Kusilvak, Southeast Fairbanks, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
+Source: Bethel Census Area, Alaska (bethel-census-area), snapshot 2026-11-23T12:01. Ballots with contest: 3,188. Valid votes: 2,928. Scope: This contest spans Bethel, Denali, Fairbanks North Star, Kusilvak, Southeast Fairbanks, Yukon-Koyukuk; this source reports only its own county's share. Add the controlling district or statewide results before treating the risk as an outcome forecast. Unreviewed identity and jurisdiction coverage; descriptive source record only. No reviewed election/jurisdiction/office/source-ID crosswalk.
 
-Evidence: data reported; count updated unknown (published 2026-11-18T03:10:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
+Evidence: data reported; count updated unknown (published 2026-11-23T21:01:34+00:00); coverage incomplete/unverified; geography not_joined (approximate: True; assignment_method: largest resident-population share; not measured votes; census_year: 2020; counting_policy: each precinct/category candidate row once; repeated ballot denominator once; excluded_categories: ['district absentee', 'district early', 'district questioned', 'district remote', 'federal-only overseas']; geometry_year: 2023; included_categories: ['mapped election-day precincts']; label: election-day precinct subset / approximate borough assignment; split_precincts: ['01-670', '29-545', '36-042', '36-062', '36-118']; whole_contest_coverage: False); remaining pool unknown; rule unreviewed/unsupported; calibration unvalidated. Findings: Source coverage has not been independently established.
 
-Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version.
+Excluded from comparable history: 2026-11-03-2350.csv: incompatible or unknown tabulation stage/result version; 2026-11-04-1524.csv: incompatible or unknown tabulation stage/result version; 2026-11-12-1901.csv: incompatible or unknown tabulation stage/result version; 2026-11-14-1546.csv: incompatible or unknown tabulation stage/result version; 2026-11-17-1810.csv: incompatible or unknown tabulation stage/result version.
 
 ### Winner
 
@@ -15668,7 +15668,7 @@ Experimental, uncalibrated conditional probability: Not estimable. Unvalidated e
 
 Evidence rubric basis: Forecast withheld: Election-day precinct subset / approximate borough assignment; incomplete whole-contest geography.
 
-Margin history: 2026-11-17T18:10 +550.
+Margin history: 2026-11-23T12:01 +550.
 
 ### District Court JD4 - Seekins (Denali Borough, Alaska portion)
 
@@ -15815,13 +15815,13 @@ Margin history: 2026-11-14T15:46 +126.
 
 ## About this data
 
-Report mode: descriptive. Forecast target: none. Information time: unknown. Election lifecycle: counting. Experimental and uncalibrated. A versioned evidence gate checks lifecycle, source freshness, coverage, provenance, contest identity, rules and remaining-pool basis. No held-out calibration has validated predictive accuracy. Source publication range: 2026-11-04T08:50:21+00:00 to 2026-11-19T02:58:13+00:00; known source-age range: unknown. Unknown source age: 539 contest record(s); unknown count-update time: 539; incomplete/unverified coverage: 539. Configured sources without snapshots: none. Retrieval and report generation times do not advance a source's count clock.
+Report mode: descriptive. Forecast target: none. Information time: unknown. Election lifecycle: counting. Experimental and uncalibrated. A versioned evidence gate checks lifecycle, source freshness, coverage, provenance, contest identity, rules and remaining-pool basis. No held-out calibration has validated predictive accuracy. Source publication range: 2026-11-04T08:50:21+00:00 to 2026-11-23T21:01:34+00:00; known source-age range: unknown. Unknown source age: 539 contest record(s); unknown count-update time: 539; incomplete/unverified coverage: 539. Configured sources without snapshots: none. Retrieval and report generation times do not advance a source's count clock.
 
 Lifecycle: counting; tabulation stage: unknown. Authority: https://www.elections.alaska.gov/enr/26GENR/results/GA_ENR_Precinct_State_of_Alaska.csv; evidence as of 2026-11-05T18:14:43+00:00.
 
-Latest input label 2026-11-18T17:58; 539 source representations of contests; overlapping jurisdictions may appear separately. Individual source dates may be older; this label is not an authoritative current-count time.
+Latest input label 2026-11-23T12:01; 539 source representations of contests; overlapping jurisdictions may appear separately. Individual source dates may be older; this label is not an authoritative current-count time.
 
-Generated: 2026-11-23T20:39:42+00:00. Per-source vintages and coverage findings are listed in analysis.json (source_summary and coverage_summary).
+Generated: 2026-11-30T23:08:35+00:00. Per-source vintages and coverage findings are listed in analysis.json (source_summary and coverage_summary).
 
 ## Method and limits
 
