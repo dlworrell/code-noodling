@@ -187,3 +187,8 @@ the 16-limb crossing at O2 or O3, and its deliberate-leak controls fired. One
 attempt's input-only control crossed, and shared runners are not controlled
 hardware, so this does not clear it
 ([details](docs/engineering/CRYPTO-CONSTANT-FLOW.md#diagnostic-matrix-2026-11-22-github-hosted-runners)).
+
+## Public-number primality research
+
+See [paper verification and timing](docs/paper-verification-and-timing.md) for the
+opt-in AKS test, supplied-factor verifier, and public-input timing comparison.
