@@ -1377,6 +1377,510 @@
       "source_url": "https://results.votewa.gov/results/public/api/elections/yakima-county-wa/20261103/data",
       "raw_sha256": "0b4ed415afbc18945f93314f66b2670433f429d1750838a5eaee62c981ea5366",
       "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "washington",
+      "input_sha256": "eedc1b1094fdc321686ceb91c0b2746cfecf125d68b43587f941b0b7eea955a4",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "Mon, 30 Nov 2026 23:07:22 GMT",
+      "source_url": "https://results.votewa.gov/cdn/results/01000000-f977-1a83-1ed4-08ddd69e9e69/All%20Results_4faa9f5f-d02f-4a72-865d-8c190729c22a.xlsx",
+      "raw_sha256": "8c25a7e20710fdd922f1c5822050d40d13c3d4bd9797fe0def9a0f9daf9b2a89",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "adams-county",
+      "input_sha256": "b13a8e4413f0affcf24201ed2af3647e6683064a1b2103d9d1e12f8dbd60b092",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:32.9124018Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/adams-county-wa/20261103/data",
+      "raw_sha256": "cb04fbc236cec901e1c648c592fa814f126649cf6de4f85f943921964072ef04",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "asotin-county",
+      "input_sha256": "86e120e208533906947188296e99ce5af92014b3126a43f84e32add698ca4f29",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:35.8901575Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/asotin-county-wa/20261103/data",
+      "raw_sha256": "dd6b040afc35e5ebf92a615679fad39a1a7e473caea175a60921aa6cd1e69c38",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "benton-county",
+      "input_sha256": "c6aadca318a1dd0931582df5897d70f5a0497eb7e987ead6d9b4f2e77fcb3b54",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:41.0106856Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/benton-county-wa/20261103/data",
+      "raw_sha256": "082d177cb7f9374a4e004458bf0f54fd1f2b20da129ae84c16a4b0c55084c3f2",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "chelan-county",
+      "input_sha256": "02bb67a6e91567b764bf064912f8bb4277a0821b2d05ed46702935697167bb9b",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:36.1668386Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/chelan-county-wa/20261103/data",
+      "raw_sha256": "db028d4b67e955eeafa4fad4436fc0cea2a262707e6af80457ce6f715180d126",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "clallam-county",
+      "input_sha256": "3ed216ea28fb6ff9d750147e79b64fba496e17e367d70f0f755494a814d2e290",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:33.1198371Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/clallam-county-wa/20261103/data",
+      "raw_sha256": "31950e83a0d9c1817f46ded3c91ca72d246de4fab48e31111b01770fed17da5b",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "clark-county",
+      "input_sha256": "3cbb0b202fcc766a2f2adc4fc52822de70b517881c58da0025d41d3555a87ae5",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:37.459132Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/clark-county-wa/20261103/data",
+      "raw_sha256": "9341f153cb14502154a94d619cd7ccd34861053b81c1620ae873cba0cab1a7c6",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "columbia-county",
+      "input_sha256": "61ce9378a72cc7371754e3c0cccaba0e723a330946ad71744f63cf2439fcb118",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:32.9604797Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/columbia-county-wa/20261103/data",
+      "raw_sha256": "dcb4d52dab7957427b02020cc50ecf745367d200cebde26290d9466862c10bb6",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "cowlitz-county",
+      "input_sha256": "503f78a36d48c9149d09f8e20d5ae3a4150010f92586af967687658375eebaf5",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:35.5160008Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/cowlitz-county-wa/20261103/data",
+      "raw_sha256": "64e7f6cb0ff77376b533e006179c6f8510b5b3b4bf4ff2fb4acf195b94331cf4",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "douglas-county",
+      "input_sha256": "5486a5088172c83fe45a633bfd9b93cd0a85f0cb229d4f0d20d9ab133994ba01",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:36.1870805Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/douglas-county-wa/20261103/data",
+      "raw_sha256": "a6242a6b6900fafd76eaa4ab49b90677fd7f5dad0d028ade52c39dd26a13912f",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "ferry-county",
+      "input_sha256": "39a89ad128663a701d847f9d6acfab75881068336dde5caa2b82d89529f3110f",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:35.3891003Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/ferry-county-wa/20261103/data",
+      "raw_sha256": "4a1903fba08c506dc11b715586a79563daa37ec1ca3efaf036f22977df417b2b",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "franklin-county",
+      "input_sha256": "49f4b52b57e9da2ab157b4a6af3b1925b26d215a4bb8b75990ae6c20fc8dec20",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:39.5085501Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/franklin-county-wa/20261103/data",
+      "raw_sha256": "f829bd9239ca59d9a6b49127ece484e0f6d9d9144acd4e9115f422ca66c5e85a",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "garfield-county",
+      "input_sha256": "cd85072451c5dfca0fcbcbe3356ae7645f12463b68ad002903ed31f21ed26a37",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:35.3501337Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/garfield-county-wa/20261103/data",
+      "raw_sha256": "910875f6c3d6a2a115891322b5cd25e40946315a4af0196f3969ceabd566ce03",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "grant-county",
+      "input_sha256": "458cf27671fc4b3b1f60ba40740d766b5c415bc27609ed34ff3338e85f96287b",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:33.2619717Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/grant-county-wa/20261103/data",
+      "raw_sha256": "ccfc5d5817a04305a023ad165f8b571018a702276d66af724f4656210656418f",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "grays-harbor-county",
+      "input_sha256": "e32a62b07859842f3629e9b8c60c0fd926cd075d4aedbed0c17cd21dbb7f82ce",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:40.5484897Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/grays-harbor-county-wa/20261103/data",
+      "raw_sha256": "33d0e043f8442a52ea4a4cbf35709cbbadf4e592cc1058200505adf8f22160a0",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "island-county",
+      "input_sha256": "057bd87a958f3e1c9eeb1d20de1e3ebb03a8cf595a6fa2b8d3a86ba99f51e4fe",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:36.0239728Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/island-county-wa/20261103/data",
+      "raw_sha256": "6e13dc5e917a1f79d8196d94f5136e6016636bdaa942d7783a77e46ab30687ce",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "jefferson-county",
+      "input_sha256": "e733201a824075e1192953cd738d13a8fdbc2eeeb9c945a2d211bcef2698e11c",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:36.1281221Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/jefferson-county-wa/20261103/data",
+      "raw_sha256": "f622cc1b1aaf201e383b3495c6e87a607eb8bd7b8f9f45bcb99c2e192301f98f",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "king-county",
+      "input_sha256": "0a6ebe9ab5289cc665d8b68a4a17a7343e7ae62ee38af43e37a5d87cdfcdde7c",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "Wed, 04 Nov 2026 23:11:50 GMT",
+      "source_url": "https://cdn.kingcounty.gov/-/media/king-county/depts/elections/results/2026/11/webresults-20261103.csv?rev=a34f4cc0c92044e4b613540a47f0c307&hash=6D50F7244B6E6367671954C368C5BBA2",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "king-county",
+      "input_sha256": "9aee905e1b38bde9e023631f7bc6f3bbe7c677703c3e1da765e84676423f83fc",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "Thu, 05 Nov 2026 17:59:36 GMT",
+      "source_url": "https://cdn.kingcounty.gov/-/media/king-county/depts/elections/results/2026/11/webresults-20261104.csv?rev=5856caf05d7f46319cf25f7e29ac93f3&hash=233CA8DA9F046A209F5BBB417100AFF3",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "king-county",
+      "input_sha256": "0a7d0de86ea218098c9620cec1817125f318dccb1917bd46df976a31d985b1a4",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "Fri, 06 Nov 2026 19:03:49 GMT",
+      "source_url": "https://cdn.kingcounty.gov/-/media/king-county/depts/elections/results/2026/11/webresults-20261105.csv?rev=1100b4ec7dc04e398aec5894f56859f5&hash=CF28B638E642D1C1D0523DE3B575EE98",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "king-county",
+      "input_sha256": "6c23acee58f13defc822ad5a4105ba6a936bb43f0cecfe87112dd865e91711a1",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "Sat, 07 Nov 2026 18:48:32 GMT",
+      "source_url": "https://cdn.kingcounty.gov/-/media/king-county/depts/elections/results/2026/11/webresults-20261106.csv?rev=6f500a06bf704f418363b48f2f0a7376&hash=23F8DDDE60CBD5032B44E6FE2490DBC1",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "king-county",
+      "input_sha256": "1220580d43fc1b6572c5d4cdd7cc5e37c8a7c9d5ab378e74c8354774a03351cb",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "Sun, 08 Nov 2026 18:39:07 GMT",
+      "source_url": "https://cdn.kingcounty.gov/-/media/king-county/depts/elections/results/2026/11/webresults-20261107.csv?rev=c8cded09c9ee4fbfba84e75f8f5f68d8&hash=C185EF5C9D3E7083381573375419170A",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "king-county",
+      "input_sha256": "aa71c5ee66eabb3f0541a60654feab76bc557a5a10c58bca33e7e02e3a1013d4",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "Tue, 10 Nov 2026 16:50:21 GMT",
+      "source_url": "https://cdn.kingcounty.gov/-/media/king-county/depts/elections/results/2026/11/webresults-20261109.csv?rev=eca18d1040a14d2e9cba539de59a1bb7&hash=844DD560ADFBE6EA4387840476F6BF6E",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "king-county",
+      "input_sha256": "2e73c2585fbd1bdeda5a7a84b7338d3c4e0efce3251322366d9e40b7a43d23d2",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "Wed, 11 Nov 2026 23:50:58 GMT",
+      "source_url": "https://cdn.kingcounty.gov/-/media/king-county/depts/elections/results/2026/11/webresults-20261110.csv?rev=4905bedb5b7548e882e303d288ee716d&hash=4B6F412C221D1CD7BC6D8EFF53DA20AA",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "king-county",
+      "input_sha256": "2810e688981ca8122f46a209c8ac255f8ff44a82fe5db0056e423a762d4b134e",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "Wed, 11 Nov 2026 23:51:34 GMT",
+      "source_url": "https://cdn.kingcounty.gov/-/media/king-county/depts/elections/results/2026/11/webresults-20261111.csv?rev=1a68d3ea7aa04ac2a0296ba22e4e4084&hash=8E23CE241839DC5AC19C02FEE1E4D0DB",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "king-county",
+      "input_sha256": "d6b04daf7b6c4284e2fa87bdb28477051f16f8083271b505807ccec43b8eb622",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "Sat, 14 Nov 2026 00:15:41 GMT",
+      "source_url": "https://cdn.kingcounty.gov/-/media/king-county/depts/elections/results/2026/11/webresults-20261112.csv?rev=88437de4dbfc4272870e523ec87d06a5&hash=5FEF4C6B62E81350DE028872407525D6",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "king-county",
+      "input_sha256": "60d26c4b9ee614062ef6476ef5771d08240d2f04aa099f5564d701cac86b1053",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "Sat, 14 Nov 2026 00:16:21 GMT",
+      "source_url": "https://cdn.kingcounty.gov/-/media/king-county/depts/elections/results/2026/11/webresults-20261113.csv?rev=8c18270958f34eba843d36ca4b6bd38d&hash=ABAF84FFD63AEC0E326DB93DF6E6A6B8",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "king-county",
+      "input_sha256": "62df6184483e58d0f2a643c926159cb2581e67a73be76527d61099df29e32bc2",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "Sun, 15 Nov 2026 23:35:10 GMT",
+      "source_url": "https://cdn.kingcounty.gov/-/media/king-county/depts/elections/results/2026/11/webresults-20261114.csv?rev=f0a0d48a6bf0479d8c5d43d51264b214&hash=49780DF7551CA4FAE2B49200313C315D",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "king-county",
+      "input_sha256": "e3855908bc1a327f127098197e4d028b8f7aa2303ad8140c62ab2f7bf248628f",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "Tue, 17 Nov 2026 00:03:06 GMT",
+      "source_url": "https://cdn.kingcounty.gov/-/media/king-county/depts/elections/results/2026/11/webresults-20261116.csv?rev=9bea65f47f8a4377a05bbd6a722367f8&hash=2F1CEEC5F94E2B3C55E520C62E7DC7A3",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "king-county",
+      "input_sha256": "c9c3336dd1437141a10b097d82738d34b566d0eb4a7ac877e23cbf80c161427d",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "Thu, 19 Nov 2026 01:50:00 GMT",
+      "source_url": "https://cdn.kingcounty.gov/-/media/king-county/depts/elections/results/2026/11/webresults-20261118.csv?rev=1a6d92e17e4946838a85d5e6bc7b0c73&hash=990BC16A3AF5B9CD1F4F0641407AAD51",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "king-county",
+      "input_sha256": "0f9293cc98d3135494e6e17169280743f06167c46861224fb65c725cda0fc143",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "Fri, 20 Nov 2026 22:49:40 GMT",
+      "source_url": "https://cdn.kingcounty.gov/-/media/king-county/depts/elections/results/2026/11/webresults-20261119.csv?rev=cdb2aa9a62ac43a29b8c1933113c3107&hash=7A6E138CA837B3340B090DB6B5336329",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "king-county",
+      "input_sha256": "bddbbb2d0b5bae8b3e4c3db1f6763b911275a5c926bcdf3d0bb8e15988209982",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "Sat, 21 Nov 2026 01:01:35 GMT",
+      "source_url": "https://cdn.kingcounty.gov/-/media/king-county/depts/elections/results/2026/11/webresults-20261120.csv?rev=ce275ef343f548b0ab599ed66ff4e843&hash=5B1EAFB0C85C906BA14C4601140B508F",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "king-county",
+      "input_sha256": "e25f8af85023186aff6c2543f7ffa20eb57e70fc334169fad673f9b1ce6cb389",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "Tue, 24 Nov 2026 01:08:43 GMT",
+      "source_url": "https://cdn.kingcounty.gov/-/media/king-county/depts/elections/results/2026/11/webresults-20261123.csv?rev=30b29d2835a646a480ca5cd0dbf57607&hash=2D6FD216A5D16DBE03ED6C4CFD7EA70D",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "king-county",
+      "input_sha256": "0540c862de2c4fcd339f6137d5bd04a49fafae702ce6471a66e0dac18cd95609",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "Wed, 25 Nov 2026 00:06:48 GMT",
+      "source_url": "https://cdn.kingcounty.gov/-/media/king-county/depts/elections/results/2026/11/webresults-20261124.csv?rev=f6c5f339ae9641f08591b8f127c21d3a&hash=C6F513B6DB7CA9B4FFF170A78643EDBE",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "kitsap-county",
+      "input_sha256": "fc9166be060937f4d082f890e89987d4cf54f3f456d5d8909a28cfc8a30a1dfd",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:36.9812063Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/kitsap-county-wa/20261103/data",
+      "raw_sha256": "73e3da8cba8eec5a2a9c24542e95c00e9471b6a9d753c1aa13fa413653baf8c2",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "kittitas-county",
+      "input_sha256": "8a7d0709bb0faada72b9002b6a825dad0710437c3735b3b98044eb87ac61534b",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:36.8287019Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/kittitas-county-wa/20261103/data",
+      "raw_sha256": "6e88af9aa8f05bd01c1cabaeeb42af84233623a6a8006827ff4493daacf5d3b2",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "klickitat-county",
+      "input_sha256": "be20dcc64d400e85a7ed92b6b1c0431ba12c268b71ef116d120ce1841affd668",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:36.8482461Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/klickitat-county-wa/20261103/data",
+      "raw_sha256": "8c04b3e1e761fbf09e3e4b954f4be242ad348551371218c03966617f842ede4d",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "lewis-county",
+      "input_sha256": "39bb0675d65b29c8beb209f0655be8696d7f25bb13d0c356788af43209c12c7d",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:36.925757Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/lewis-county-wa/20261103/data",
+      "raw_sha256": "93c9dd0d3aa96955716841609fb8adbb6844c64cc05100069bc1adb866cc2f4b",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "lincoln-county",
+      "input_sha256": "5e8644ba185640dfccc4c5a9e4492ed1f8fa951eb7ab7aec1544764d2db525bb",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:36.8600958Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/lincoln-county-wa/20261103/data",
+      "raw_sha256": "150d1c3e1a8fb02a59ba2c504a7a6f5d7d263ef393d723de30d4f3e7f7707044",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "mason-county",
+      "input_sha256": "7edde9e086bcc0cd39375a582a7e0475bd879f6afbd10196e34a8e250d9fe6a0",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:36.9865827Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/mason-county-wa/20261103/data",
+      "raw_sha256": "e2dc2429abd0440971c45c0f09132a9d0cf3ec3ae1594e4e76c0aadc5e44634c",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "okanogan-county",
+      "input_sha256": "80f15524208ca6bc16cbf5ab0b27b6b5dcfe867eadf3282a9d99e5c6dcb8c2b5",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:37.0764212Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/okanogan-county-wa/20261103/data",
+      "raw_sha256": "8092795f6b8b08a46ffeb455ebcf17da3dc5c9dc205b4da50d05e67fddfb07f9",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "pacific-county",
+      "input_sha256": "18b45ab40f3b40adf5513425b048e11bd712f98ca96b549f96e7bda46b97c324",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:37.7364002Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/pacific-county-wa/20261103/data",
+      "raw_sha256": "5c497c59103a216bd1a8ecf4ab18c21adebedd402f525cef07610d1ec11fa9d6",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "pend-oreille-county",
+      "input_sha256": "67d0482348b761be99a9932c7ebc136a6b9e27180cd891eb6b67408fbac9a8e6",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:37.4784558Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/pend-oreille-county-wa/20261103/data",
+      "raw_sha256": "ad7019cb78f197a2982c42c757959381856a3936d48307b1eb2bfbee26915e48",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "pierce-county",
+      "input_sha256": "17cbe0e5927384de380739d3731c9843e76e1e9d20f47a941272611ac636846a",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:41.1514319Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/pierce-county-wa/20261103/data",
+      "raw_sha256": "1e8797a87a41634698a79d04074d0e687a5e5a57ccb256feddc9e3112b1e7921",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "san-juan-county",
+      "input_sha256": "e0145e0a58d7f9453e6befcc84e9faa168e0044dc6ed4c72ec2b44aa3f23f66a",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:37.4826071Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/san-juan-county-wa/20261103/data",
+      "raw_sha256": "6f0272d77e63751ba0a39ca8ae59308be19e8a9e135990d2b1c8e672a6a3e90b",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "skagit-county",
+      "input_sha256": "85434afbcb7e501e14bb9c8b4be5c0e2501804bdd5de624a53d55e62b87fb2c7",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:38.5087431Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/skagit-county-wa/20261103/data",
+      "raw_sha256": "af01cc15918cc75c89ab628cea4bb2a5559f814f22adc8e481c89d45bdb5d596",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "skamania-county",
+      "input_sha256": "cbbb54a2851e62903f67354d1311c716593be4d114aa71cefdff795ac3f959a5",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:39.2520031Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/skamania-county-wa/20261103/data",
+      "raw_sha256": "8f30f40a433f0c286ff6eed4abe48630c48b5b0898fac4b7a5172c4b68aaf398",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "snohomish-county",
+      "input_sha256": "de33d3207bc73c214b037d17b4ec7174d5ab1096295b0457ea9623a8d0c85413",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:41.248043Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/snohomish-county-wa/20261103/data",
+      "raw_sha256": "dce5a4bfcb9a8cd2613574641425a038c1896e26a0e2c00b4bae9e44befba224",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "spokane-county",
+      "input_sha256": "d2bf6a4ddeddd1947f4d3711a74683133eed87f5be89aea9bc7e2bb5f0b493fc",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:39.4261047Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/spokane-county-wa/20261103/data",
+      "raw_sha256": "26f889f2c00c9ebd836483e9a476b041c0d6f8dbdcc0474857279278a1285d8f",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "stevens-county",
+      "input_sha256": "5030515b3acf6595cbc23c603b585e206e40fc6722dd504fb099ef1b9547109d",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:39.1005Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/stevens-county-wa/20261103/data",
+      "raw_sha256": "ae300c27886331f2d2517be3b756fe7f7288b809d6bc45a01991e49195e23f72",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "thurston-county",
+      "input_sha256": "f7f64d6cdd7297648c539bf751496581d81748ee675e2569dfa41a606ce5dfc7",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:39.1754079Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/thurston-county-wa/20261103/data",
+      "raw_sha256": "329d5ae30c6247e67ce4fc03be9345044bc633f6a698c64cc5dcd36a405fa6f5",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "wahkiakum-county",
+      "input_sha256": "6ac1ece065b3ddeeeae2aafc4758376b4728383c12ed4a6afb45c8d47f187c88",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:38.1756574Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/wahkiakum-county-wa/20261103/data",
+      "raw_sha256": "c8466c31248420a0b0fd5cdd7f92b304c0557c3eeac56ad88191acf90a4b3e2c",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "walla-walla-county",
+      "input_sha256": "3674032dddfd1a4a61381c8d33e14f1ae00b0c3cbfc2b904761d280ab2227765",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:39.4366349Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/walla-walla-county-wa/20261103/data",
+      "raw_sha256": "68c99b1863d94b268a8b26faaeb815ab6d301f5657cfba61e1615ed222eb28c1",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "whatcom-county",
+      "input_sha256": "8589a435a19d4b37a53a080bdcd2e511a47712799b24c8ce3ba9810c4b67b9da",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:39.2046041Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/whatcom-county-wa/20261103/data",
+      "raw_sha256": "1db771fc62d0101f578e7dd9e658b398da564eaa1e5f407f832f6f226bb224b5",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "whitman-county",
+      "input_sha256": "24505db2db6cb5eb0447e4bee56dd4aa7fe22b5c3b95321a208ed26cf8025745",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:39.213122Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/whitman-county-wa/20261103/data",
+      "raw_sha256": "0ba3aac4f831bdd1307033a8c955d7546cf4d924c489e3a3b9d72af9baf25253",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "yakima-county",
+      "input_sha256": "70f398c354fb55f65176fe9ffe41ff282c40504a5247ad3a869113569f3a94bd",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_published_at": "2026-11-30T23:06:40.5343418Z",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/yakima-county-wa/20261103/data",
+      "raw_sha256": "fe29b9860e819489a8b2e8962906acced5b0cff1df51ed83257942b9ad351a0c",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
     }
   ],
   "coverage": {},
@@ -1819,6 +2323,19 @@
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
+      "place": "adams-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/adams-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:32.9124018Z",
+      "input": "input/adams-county/2026-11-30-1506.csv",
+      "input_sha256": "b13a8e4413f0affcf24201ed2af3647e6683064a1b2103d9d1e12f8dbd60b092",
+      "raw": "raw/adams-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "cb04fbc236cec901e1c648c592fa814f126649cf6de4f85f943921964072ef04",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
       "place": "asotin-county",
       "snapshot": "2026-11-03-2015",
       "kind": "votewa-json",
@@ -2209,6 +2726,19 @@
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
+      "place": "asotin-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/asotin-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:35.8901575Z",
+      "input": "input/asotin-county/2026-11-30-1506.csv",
+      "input_sha256": "86e120e208533906947188296e99ce5af92014b3126a43f84e32add698ca4f29",
+      "raw": "raw/asotin-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "dd6b040afc35e5ebf92a615679fad39a1a7e473caea175a60921aa6cd1e69c38",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
       "place": "benton-county",
       "snapshot": "2026-11-03-2011",
       "kind": "votewa-json",
@@ -2570,6 +3100,19 @@
       "input_sha256": "e0d2989deb96dcaefa249d91fae6b3a4c16087f3d45aa01b3ffceb42bc4d6767",
       "raw": "raw/benton-county/2026-11-25-0000.json.gz",
       "raw_sha256": "750d94ab1c63903baf5349d1908d0d197530be56813e2dd35acc8eaa76cb6a9b",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
+      "place": "benton-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/benton-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:41.0106856Z",
+      "input": "input/benton-county/2026-11-30-1506.csv",
+      "input_sha256": "c6aadca318a1dd0931582df5897d70f5a0497eb7e987ead6d9b4f2e77fcb3b54",
+      "raw": "raw/benton-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "082d177cb7f9374a4e004458bf0f54fd1f2b20da129ae84c16a4b0c55084c3f2",
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
@@ -2963,6 +3506,19 @@
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
+      "place": "chelan-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/chelan-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:36.1668386Z",
+      "input": "input/chelan-county/2026-11-30-1506.csv",
+      "input_sha256": "02bb67a6e91567b764bf064912f8bb4277a0821b2d05ed46702935697167bb9b",
+      "raw": "raw/chelan-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "db028d4b67e955eeafa4fad4436fc0cea2a262707e6af80457ce6f715180d126",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
       "place": "clallam-county",
       "snapshot": "2026-11-03-2010",
       "kind": "votewa-json",
@@ -3340,6 +3896,19 @@
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
+      "place": "clallam-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/clallam-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:33.1198371Z",
+      "input": "input/clallam-county/2026-11-30-1506.csv",
+      "input_sha256": "3ed216ea28fb6ff9d750147e79b64fba496e17e367d70f0f755494a814d2e290",
+      "raw": "raw/clallam-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "31950e83a0d9c1817f46ded3c91ca72d246de4fab48e31111b01770fed17da5b",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
       "place": "clark-county",
       "snapshot": "2026-11-03-2032",
       "kind": "votewa-json",
@@ -3701,6 +4270,19 @@
       "input_sha256": "9f61577bdcc4fbcdb8646f89f3de1178cbea6005bd706f24809e1693ac8c0307",
       "raw": "raw/clark-county/2026-11-25-0000.json.gz",
       "raw_sha256": "4996b5ee4541c887c7ec67f8b9c9d63a300eec6c9d072ccde3d72ca9844618a7",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
+      "place": "clark-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/clark-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:37.459132Z",
+      "input": "input/clark-county/2026-11-30-1506.csv",
+      "input_sha256": "3cbb0b202fcc766a2f2adc4fc52822de70b517881c58da0025d41d3555a87ae5",
+      "raw": "raw/clark-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "9341f153cb14502154a94d619cd7ccd34861053b81c1620ae873cba0cab1a7c6",
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
@@ -4081,6 +4663,19 @@
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
+      "place": "columbia-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/columbia-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:32.9604797Z",
+      "input": "input/columbia-county/2026-11-30-1506.csv",
+      "input_sha256": "61ce9378a72cc7371754e3c0cccaba0e723a330946ad71744f63cf2439fcb118",
+      "raw": "raw/columbia-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "dcb4d52dab7957427b02020cc50ecf745367d200cebde26290d9466862c10bb6",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
       "place": "cowlitz-county",
       "snapshot": "2026-11-03-2006",
       "kind": "votewa-json",
@@ -4455,6 +5050,19 @@
       "input_sha256": "02f98d3241d11fcaacb813d8c9122fda8e6573fd81a365a063498bc577176928",
       "raw": "raw/cowlitz-county/2026-11-25-0000.json.gz",
       "raw_sha256": "6090aef8c691518e92395880daf5112027485fadf80db4a8c09b89febdd57941",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
+      "place": "cowlitz-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/cowlitz-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:35.5160008Z",
+      "input": "input/cowlitz-county/2026-11-30-1506.csv",
+      "input_sha256": "503f78a36d48c9149d09f8e20d5ae3a4150010f92586af967687658375eebaf5",
+      "raw": "raw/cowlitz-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "64e7f6cb0ff77376b533e006179c6f8510b5b3b4bf4ff2fb4acf195b94331cf4",
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
@@ -4848,6 +5456,19 @@
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
+      "place": "douglas-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/douglas-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:36.1870805Z",
+      "input": "input/douglas-county/2026-11-30-1506.csv",
+      "input_sha256": "5486a5088172c83fe45a633bfd9b93cd0a85f0cb229d4f0d20d9ab133994ba01",
+      "raw": "raw/douglas-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "a6242a6b6900fafd76eaa4ab49b90677fd7f5dad0d028ade52c39dd26a13912f",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
       "place": "ferry-county",
       "snapshot": "2026-11-03-2024",
       "kind": "votewa-json",
@@ -5225,6 +5846,19 @@
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
+      "place": "ferry-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/ferry-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:35.3891003Z",
+      "input": "input/ferry-county/2026-11-30-1506.csv",
+      "input_sha256": "39a89ad128663a701d847f9d6acfab75881068336dde5caa2b82d89529f3110f",
+      "raw": "raw/ferry-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "4a1903fba08c506dc11b715586a79563daa37ec1ca3efaf036f22977df417b2b",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
       "place": "franklin-county",
       "snapshot": "2026-11-03-2004",
       "kind": "votewa-json",
@@ -5586,6 +6220,19 @@
       "input_sha256": "737381cc8deab6d006ceefd7ef9d4dc2c82801e334da58bc494463ebf289fe74",
       "raw": "raw/franklin-county/2026-11-25-0000.json.gz",
       "raw_sha256": "6ce895388da94f2d4e0e09bc4a050e0ce8f94871f7e39c995bb1332032e71374",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
+      "place": "franklin-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/franklin-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:39.5085501Z",
+      "input": "input/franklin-county/2026-11-30-1506.csv",
+      "input_sha256": "49f4b52b57e9da2ab157b4a6af3b1925b26d215a4bb8b75990ae6c20fc8dec20",
+      "raw": "raw/franklin-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "f829bd9239ca59d9a6b49127ece484e0f6d9d9144acd4e9115f422ca66c5e85a",
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
@@ -5966,6 +6613,19 @@
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
+      "place": "garfield-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/garfield-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:35.3501337Z",
+      "input": "input/garfield-county/2026-11-30-1506.csv",
+      "input_sha256": "cd85072451c5dfca0fcbcbe3356ae7645f12463b68ad002903ed31f21ed26a37",
+      "raw": "raw/garfield-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "910875f6c3d6a2a115891322b5cd25e40946315a4af0196f3969ceabd566ce03",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
       "place": "grant-county",
       "snapshot": "2026-11-03-2010",
       "kind": "votewa-json",
@@ -6343,6 +7003,19 @@
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
+      "place": "grant-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/grant-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:33.2619717Z",
+      "input": "input/grant-county/2026-11-30-1506.csv",
+      "input_sha256": "458cf27671fc4b3b1f60ba40740d766b5c415bc27609ed34ff3338e85f96287b",
+      "raw": "raw/grant-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "ccfc5d5817a04305a023ad165f8b571018a702276d66af724f4656210656418f",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
       "place": "grays-harbor-county",
       "snapshot": "2026-11-03-2032",
       "kind": "votewa-json",
@@ -6704,6 +7377,19 @@
       "input_sha256": "d16a6dc3573c3693ddc74069503d899e40dcdf7b3f2457d3663367cdabe82a86",
       "raw": "raw/grays-harbor-county/2026-11-25-0000.json.gz",
       "raw_sha256": "a5bf496675729923eaf8c55f45cae515ec5d45186df45c985cb50fa01e7bcc52",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
+      "place": "grays-harbor-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/grays-harbor-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:40.5484897Z",
+      "input": "input/grays-harbor-county/2026-11-30-1506.csv",
+      "input_sha256": "e32a62b07859842f3629e9b8c60c0fd926cd075d4aedbed0c17cd21dbb7f82ce",
+      "raw": "raw/grays-harbor-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "33d0e043f8442a52ea4a4cbf35709cbbadf4e592cc1058200505adf8f22160a0",
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
@@ -7071,6 +7757,19 @@
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
+      "place": "island-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/island-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:36.0239728Z",
+      "input": "input/island-county/2026-11-30-1506.csv",
+      "input_sha256": "057bd87a958f3e1c9eeb1d20de1e3ebb03a8cf595a6fa2b8d3a86ba99f51e4fe",
+      "raw": "raw/island-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "6e13dc5e917a1f79d8196d94f5136e6016636bdaa942d7783a77e46ab30687ce",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
       "place": "jefferson-county",
       "snapshot": "2026-11-03-2029",
       "kind": "votewa-json",
@@ -7419,6 +8118,19 @@
       "input_sha256": "c1581549675f199e9ae392a4e1adc02a7dbdbf2514feeff5e50d369731fa2b12",
       "raw": "raw/jefferson-county/2026-11-24-2359.json.gz",
       "raw_sha256": "d23ac37b34a40241a48528189d560f88a0f7f7e32c847f7e73d8f834f82b0f47",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
+      "place": "jefferson-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/jefferson-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:36.1281221Z",
+      "input": "input/jefferson-county/2026-11-30-1506.csv",
+      "input_sha256": "e733201a824075e1192953cd738d13a8fdbc2eeeb9c945a2d211bcef2698e11c",
+      "raw": "raw/jefferson-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "f622cc1b1aaf201e383b3495c6e87a607eb8bd7b8f9f45bcb99c2e192301f98f",
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
@@ -8020,6 +8732,19 @@
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
+      "place": "kitsap-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/kitsap-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:36.9812063Z",
+      "input": "input/kitsap-county/2026-11-30-1506.csv",
+      "input_sha256": "fc9166be060937f4d082f890e89987d4cf54f3f456d5d8909a28cfc8a30a1dfd",
+      "raw": "raw/kitsap-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "73e3da8cba8eec5a2a9c24542e95c00e9471b6a9d753c1aa13fa413653baf8c2",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
       "place": "kittitas-county",
       "snapshot": "2026-11-03-2007",
       "kind": "votewa-json",
@@ -8410,6 +9135,19 @@
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
+      "place": "kittitas-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/kittitas-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:36.8287019Z",
+      "input": "input/kittitas-county/2026-11-30-1506.csv",
+      "input_sha256": "8a7d0709bb0faada72b9002b6a825dad0710437c3735b3b98044eb87ac61534b",
+      "raw": "raw/kittitas-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "6e88af9aa8f05bd01c1cabaeeb42af84233623a6a8006827ff4493daacf5d3b2",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
       "place": "klickitat-county",
       "snapshot": "2026-11-03-2030",
       "kind": "votewa-json",
@@ -8771,6 +9509,19 @@
       "input_sha256": "97731d497d0943ba9b0d4104353e4f2f51c70d4c477c4a1171a97e4ecadf687e",
       "raw": "raw/klickitat-county/2026-11-25-0000.json.gz",
       "raw_sha256": "05579613e98776791bc62131397ad1bbedb1270ae0699a2aeff8fba52725eb27",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
+      "place": "klickitat-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/klickitat-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:36.8482461Z",
+      "input": "input/klickitat-county/2026-11-30-1506.csv",
+      "input_sha256": "be20dcc64d400e85a7ed92b6b1c0431ba12c268b71ef116d120ce1841affd668",
+      "raw": "raw/klickitat-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "8c04b3e1e761fbf09e3e4b954f4be242ad348551371218c03966617f842ede4d",
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
@@ -9151,6 +9902,19 @@
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
+      "place": "lewis-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/lewis-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:36.925757Z",
+      "input": "input/lewis-county/2026-11-30-1506.csv",
+      "input_sha256": "39bb0675d65b29c8beb209f0655be8696d7f25bb13d0c356788af43209c12c7d",
+      "raw": "raw/lewis-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "93c9dd0d3aa96955716841609fb8adbb6844c64cc05100069bc1adb866cc2f4b",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
       "place": "lincoln-county",
       "snapshot": "2026-11-03-2011",
       "kind": "votewa-json",
@@ -9525,6 +10289,19 @@
       "input_sha256": "25c9a49e4003141cfe663c8e35f464725afb076fa1f6209a167e34c676bd1621",
       "raw": "raw/lincoln-county/2026-11-25-0000.json.gz",
       "raw_sha256": "c21ba3f86f92f64c48b55713bbb24dff88940177d5742ebe7ea0e9ffebaa1642",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
+      "place": "lincoln-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/lincoln-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:36.8600958Z",
+      "input": "input/lincoln-county/2026-11-30-1506.csv",
+      "input_sha256": "5e8644ba185640dfccc4c5a9e4492ed1f8fa951eb7ab7aec1544764d2db525bb",
+      "raw": "raw/lincoln-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "150d1c3e1a8fb02a59ba2c504a7a6f5d7d263ef393d723de30d4f3e7f7707044",
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
@@ -9905,6 +10682,19 @@
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
+      "place": "mason-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/mason-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:36.9865827Z",
+      "input": "input/mason-county/2026-11-30-1506.csv",
+      "input_sha256": "7edde9e086bcc0cd39375a582a7e0475bd879f6afbd10196e34a8e250d9fe6a0",
+      "raw": "raw/mason-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "e2dc2429abd0440971c45c0f09132a9d0cf3ec3ae1594e4e76c0aadc5e44634c",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
       "place": "okanogan-county",
       "snapshot": "2026-11-03-2110",
       "kind": "votewa-json",
@@ -10266,6 +11056,19 @@
       "input_sha256": "8f52013940d125dedb213788df055ae64a178625d64e7f88afd3e75225c98142",
       "raw": "raw/okanogan-county/2026-11-25-0000.json.gz",
       "raw_sha256": "ced3bbec6c883b36e46265901c6440eb86ecb5845c202376030f07200ad8af8e",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
+      "place": "okanogan-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/okanogan-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:37.0764212Z",
+      "input": "input/okanogan-county/2026-11-30-1506.csv",
+      "input_sha256": "80f15524208ca6bc16cbf5ab0b27b6b5dcfe867eadf3282a9d99e5c6dcb8c2b5",
+      "raw": "raw/okanogan-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "8092795f6b8b08a46ffeb455ebcf17da3dc5c9dc205b4da50d05e67fddfb07f9",
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
@@ -10646,6 +11449,19 @@
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
+      "place": "pacific-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/pacific-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:37.7364002Z",
+      "input": "input/pacific-county/2026-11-30-1506.csv",
+      "input_sha256": "18b45ab40f3b40adf5513425b048e11bd712f98ca96b549f96e7bda46b97c324",
+      "raw": "raw/pacific-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "5c497c59103a216bd1a8ecf4ab18c21adebedd402f525cef07610d1ec11fa9d6",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
       "place": "pend-oreille-county",
       "snapshot": "2026-11-03-2009",
       "kind": "votewa-json",
@@ -11023,6 +11839,19 @@
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
+      "place": "pend-oreille-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/pend-oreille-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:37.4784558Z",
+      "input": "input/pend-oreille-county/2026-11-30-1506.csv",
+      "input_sha256": "67d0482348b761be99a9932c7ebc136a6b9e27180cd891eb6b67408fbac9a8e6",
+      "raw": "raw/pend-oreille-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "ad7019cb78f197a2982c42c757959381856a3936d48307b1eb2bfbee26915e48",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
       "place": "pierce-county",
       "snapshot": "2026-11-03-2016",
       "kind": "votewa-json",
@@ -11387,6 +12216,19 @@
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
+      "place": "pierce-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/pierce-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:41.1514319Z",
+      "input": "input/pierce-county/2026-11-30-1506.csv",
+      "input_sha256": "17cbe0e5927384de380739d3731c9843e76e1e9d20f47a941272611ac636846a",
+      "raw": "raw/pierce-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "1e8797a87a41634698a79d04074d0e687a5e5a57ccb256feddc9e3112b1e7921",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
       "place": "san-juan-county",
       "snapshot": "2026-11-03-2005",
       "kind": "votewa-json",
@@ -11748,6 +12590,19 @@
       "input_sha256": "db6a661a1f80123d25151579fa52b54fa7c712290965a890f8c1cf83ed0cc35b",
       "raw": "raw/san-juan-county/2026-11-25-0000.json.gz",
       "raw_sha256": "d0ec527a6f28e539967be9ea6bb89967acdf810524f4852ec759f16b7eb56c0d",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
+      "place": "san-juan-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/san-juan-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:37.4826071Z",
+      "input": "input/san-juan-county/2026-11-30-1506.csv",
+      "input_sha256": "e0145e0a58d7f9453e6befcc84e9faa168e0044dc6ed4c72ec2b44aa3f23f66a",
+      "raw": "raw/san-juan-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "6f0272d77e63751ba0a39ca8ae59308be19e8a9e135990d2b1c8e672a6a3e90b",
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
@@ -12128,6 +12983,19 @@
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
+      "place": "skagit-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/skagit-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:38.5087431Z",
+      "input": "input/skagit-county/2026-11-30-1506.csv",
+      "input_sha256": "85434afbcb7e501e14bb9c8b4be5c0e2501804bdd5de624a53d55e62b87fb2c7",
+      "raw": "raw/skagit-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "af01cc15918cc75c89ab628cea4bb2a5559f814f22adc8e481c89d45bdb5d596",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
       "place": "skamania-county",
       "snapshot": "2026-11-03-2011",
       "kind": "votewa-json",
@@ -12489,6 +13357,19 @@
       "input_sha256": "3587778f70f29be09e913d03e2e8dbfe7802ebe489ae93855bcc71bc59b15687",
       "raw": "raw/skamania-county/2026-11-25-0000.json.gz",
       "raw_sha256": "d44f522511ea6d4070c01be5296ea0ad4f8c3e749fa4a0af038f4cc1dcdb5546",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
+      "place": "skamania-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/skamania-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:39.2520031Z",
+      "input": "input/skamania-county/2026-11-30-1506.csv",
+      "input_sha256": "cbbb54a2851e62903f67354d1311c716593be4d114aa71cefdff795ac3f959a5",
+      "raw": "raw/skamania-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "8f30f40a433f0c286ff6eed4abe48630c48b5b0898fac4b7a5172c4b68aaf398",
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
@@ -12869,6 +13750,19 @@
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
+      "place": "snohomish-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/snohomish-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:41.248043Z",
+      "input": "input/snohomish-county/2026-11-30-1506.csv",
+      "input_sha256": "de33d3207bc73c214b037d17b4ec7174d5ab1096295b0457ea9623a8d0c85413",
+      "raw": "raw/snohomish-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "dce5a4bfcb9a8cd2613574641425a038c1896e26a0e2c00b4bae9e44befba224",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
       "place": "spokane-county",
       "snapshot": "2026-11-03-2020",
       "kind": "votewa-json",
@@ -13230,6 +14124,19 @@
       "input_sha256": "3fd02124bcb5bea8ea362dc18afb9307ae5fe75dab2a56c9716d86a5338e0bce",
       "raw": "raw/spokane-county/2026-11-25-0000.json.gz",
       "raw_sha256": "4e5a198352e34434c79c034e131dffe90e54e8f3c6867409e31e6e1ae3fabe90",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
+      "place": "spokane-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/spokane-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:39.4261047Z",
+      "input": "input/spokane-county/2026-11-30-1506.csv",
+      "input_sha256": "d2bf6a4ddeddd1947f4d3711a74683133eed87f5be89aea9bc7e2bb5f0b493fc",
+      "raw": "raw/spokane-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "26f889f2c00c9ebd836483e9a476b041c0d6f8dbdcc0474857279278a1285d8f",
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
@@ -13610,6 +14517,19 @@
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
+      "place": "stevens-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/stevens-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:39.1005Z",
+      "input": "input/stevens-county/2026-11-30-1506.csv",
+      "input_sha256": "5030515b3acf6595cbc23c603b585e206e40fc6722dd504fb099ef1b9547109d",
+      "raw": "raw/stevens-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "ae300c27886331f2d2517be3b756fe7f7288b809d6bc45a01991e49195e23f72",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
       "place": "thurston-county",
       "snapshot": "2026-11-03-2022",
       "kind": "votewa-json",
@@ -13984,6 +14904,19 @@
       "input_sha256": "264cee5e59178d3ac0ee879826efe4481434e0ed454d7e9fff31577683a7a402",
       "raw": "raw/thurston-county/2026-11-24-2359.json.gz",
       "raw_sha256": "c07d185d801cd33feb90910fdea320dfb6e9d0c43c520172e0a0347bebd5ef7c",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
+      "place": "thurston-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/thurston-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:39.1754079Z",
+      "input": "input/thurston-county/2026-11-30-1506.csv",
+      "input_sha256": "f7f64d6cdd7297648c539bf751496581d81748ee675e2569dfa41a606ce5dfc7",
+      "raw": "raw/thurston-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "329d5ae30c6247e67ce4fc03be9345044bc633f6a698c64cc5dcd36a405fa6f5",
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
@@ -14364,6 +15297,19 @@
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
+      "place": "wahkiakum-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/wahkiakum-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:38.1756574Z",
+      "input": "input/wahkiakum-county/2026-11-30-1506.csv",
+      "input_sha256": "6ac1ece065b3ddeeeae2aafc4758376b4728383c12ed4a6afb45c8d47f187c88",
+      "raw": "raw/wahkiakum-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "c8466c31248420a0b0fd5cdd7f92b304c0557c3eeac56ad88191acf90a4b3e2c",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
       "place": "walla-walla-county",
       "snapshot": "2026-11-03-2039",
       "kind": "votewa-json",
@@ -14741,6 +15687,19 @@
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
+      "place": "walla-walla-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/walla-walla-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:39.4366349Z",
+      "input": "input/walla-walla-county/2026-11-30-1506.csv",
+      "input_sha256": "3674032dddfd1a4a61381c8d33e14f1ae00b0c3cbfc2b904761d280ab2227765",
+      "raw": "raw/walla-walla-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "68c99b1863d94b268a8b26faaeb815ab6d301f5657cfba61e1615ed222eb28c1",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
       "place": "washington",
       "snapshot": "2026-11-03-2153",
       "kind": "state-xlsx",
@@ -15089,6 +16048,19 @@
       "input_sha256": "cb6a767fd0131d49935146cfad719be61db279bb6f785a26a3bcc9a89bdef508",
       "raw": "raw/washington/2026-11-25-0001.xlsx",
       "raw_sha256": "57783b0197bd9a7a5480d90a1048beeaa74372851d4851afc9ce2c68e355c558",
+      "note": ""
+    },
+    {
+      "place": "washington",
+      "snapshot": "2026-11-30-1507",
+      "kind": "state-xlsx",
+      "source_url": "https://results.votewa.gov/cdn/results/01000000-f977-1a83-1ed4-08ddd69e9e69/All%20Results_4faa9f5f-d02f-4a72-865d-8c190729c22a.xlsx",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "Mon, 30 Nov 2026 23:07:22 GMT",
+      "input": "input/washington/2026-11-30-1507.csv",
+      "input_sha256": "eedc1b1094fdc321686ceb91c0b2746cfecf125d68b43587f941b0b7eea955a4",
+      "raw": "raw/washington/2026-11-30-1507.xlsx",
+      "raw_sha256": "8c25a7e20710fdd922f1c5822050d40d13c3d4bd9797fe0def9a0f9daf9b2a89",
       "note": ""
     },
     {
@@ -15755,6 +16727,19 @@
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
+      "place": "whatcom-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/whatcom-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:39.2046041Z",
+      "input": "input/whatcom-county/2026-11-30-1506.csv",
+      "input_sha256": "8589a435a19d4b37a53a080bdcd2e511a47712799b24c8ce3ba9810c4b67b9da",
+      "raw": "raw/whatcom-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "1db771fc62d0101f578e7dd9e658b398da564eaa1e5f407f832f6f226bb224b5",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
       "place": "whitman-county",
       "snapshot": "2026-11-03-2018",
       "kind": "votewa-json",
@@ -16116,6 +17101,19 @@
       "input_sha256": "30b8cde56041245308deb032878c41461d8449ac4b32dc97e36807354f21b721",
       "raw": "raw/whitman-county/2026-11-24-2359.json.gz",
       "raw_sha256": "8a7267da0b77326d87b99f0aa52c9d9076a7687a2e4e9038da50e4f5e1a9779b",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
+      "place": "whitman-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/whitman-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:39.213122Z",
+      "input": "input/whitman-county/2026-11-30-1506.csv",
+      "input_sha256": "24505db2db6cb5eb0447e4bee56dd4aa7fe22b5c3b95321a208ed26cf8025745",
+      "raw": "raw/whitman-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "0ba3aac4f831bdd1307033a8c955d7546cf4d924c489e3a3b9d72af9baf25253",
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     },
     {
@@ -16493,6 +17491,19 @@
       "input_sha256": "61fbc7e70e3321baed6a710061700b48313ba46bc56752140320bbdb41ab803f",
       "raw": "raw/yakima-county/2026-11-25-0000.json.gz",
       "raw_sha256": "0b4ed415afbc18945f93314f66b2670433f429d1750838a5eaee62c981ea5366",
+      "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
+    },
+    {
+      "place": "yakima-county",
+      "snapshot": "2026-11-30-1506",
+      "kind": "votewa-json",
+      "source_url": "https://results.votewa.gov/results/public/api/elections/yakima-county-wa/20261103/data",
+      "retrieved_at": "2026-12-01T02:28:43+00:00",
+      "source_timestamp": "2026-11-30T23:06:40.5343418Z",
+      "input": "input/yakima-county/2026-11-30-1506.csv",
+      "input_sha256": "70f398c354fb55f65176fe9ffe41ff282c40504a5247ad3a869113569f3a94bd",
+      "raw": "raw/yakima-county/2026-11-30-1506.json.gz",
+      "raw_sha256": "fe29b9860e819489a8b2e8962906acced5b0cff1df51ed83257942b9ad351a0c",
       "note": "Ballots are votes plus any reported overvotes and undervotes; the results API does not report ballots cast."
     }
   ]
