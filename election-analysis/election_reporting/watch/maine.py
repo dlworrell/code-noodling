@@ -96,6 +96,7 @@ _QUESTION = re.compile(r"\bquestion\s*(\d+)\b", re.IGNORECASE)
 _DECLARED = re.compile(r"\s*\(declared write-?in\)", re.IGNORECASE)
 _NUMBER = re.compile(r"^\d+(?:\.0+)?$")
 _DECIMAL = re.compile(r"^\d*\.\d+(?:E-?\d+)?$", re.IGNORECASE)
+_US_SENATE = re.compile(r"\b(?:united states|u\.?s\.?)\s+senat(?:e|or)\b", re.IGNORECASE)
 
 
 def _nth_weekday(year: int, month: int, weekday: int, n: int) -> date:
@@ -309,14 +310,66 @@ def _key_columns(header_rows: list[list[str]]) -> dict[str, int]:
     return keys
 
 
-def _blocks(rows: list[list[str]], where: str):
+def _county_at_subtotal(
+    row: list[str], following: list[str], body: list[list[str]], keys: dict[str, int]
+) -> str:
+    """Recover one blank county only where the labelled subtotal proves it."""
+    county, place = keys.get("county"), keys.get("municipality")
+    if county is None or place is None or not body or not following:
+        return ""
+    if max(county, place) >= min(len(row), len(following)):
+        return ""
+    if row[county].strip() or not row[place].strip():
+        return ""
+    match = re.fullmatch(r"([A-Z]{3})\s+Totals?", following[place].strip(), re.IGNORECASE)
+    if not match or (code := match[1].upper()) not in COUNTIES:
+        return ""
+    if following[county].strip().upper() not in ("", code):
+        return ""
+    # Only the contiguous, explicitly coded county rows directly preceding
+    # the blank code are in scope. A header or subtotal terminates the run.
+    preceding = []
+    for prior in reversed(body):
+        if len(prior) <= county or prior[county].strip().upper() != code or _row_kind(prior, keys) != "data":
+            break
+        preceding.append(prior)
+    if not preceding:
+        return ""
+    inferred = row.copy()
+    inferred[county] = code
+    if _row_kind(inferred, keys) != "data":
+        return ""
+    key_indices = set(keys.values())
+    indices = {i for values in (row, following, *preceding) for i, value in enumerate(values)
+               if i not in key_indices and value.strip()}
+    if not indices or any(i >= len(following) or not following[i].strip() for i in indices):
+        return ""
+
+    def count(values: list[str], index: int) -> int:
+        return _number(values[index] if index < len(values) else "", "county subtotal")
+
+    try:
+        if all(count(following, i) == count(row, i) + sum(count(r, i) for r in preceding) for i in indices):
+            return code
+    except ElectionReportError:
+        pass
+    return ""
+
+
+def _blocks(rows: list[list[str]], where: str, *, recover_senate_county: bool = False):
     """Split a worksheet into (header rows, body rows) blocks."""
     keys: dict[str, int] = {}
     header: list[list[str]] = []
     body: list[list[str]] = []
     blocks = []
-    for row in rows:
+    for index, row in enumerate(rows):
         kind = _row_kind(row, keys or {"county": 0, "municipality": 1})
+        if recover_senate_county and kind == "header" and index + 1 < len(rows):
+            code = _county_at_subtotal(row, rows[index + 1], body, keys)
+            if code:
+                row = row.copy()
+                row[keys["county"]] = code
+                kind = "data"
         if kind in {"blank", "percent"}:
             continue
         if kind == "header":
@@ -364,7 +417,9 @@ def parse_workbook(raw: bytes, *, label: str, rcv: bool, url: str) -> tuple[list
     problems: list[str] = []
     for sheet, rows in xlsx_worksheets(Path(url.rsplit("/", 1)[-1]), raw):
         where = f"{label} ({sheet})"
-        for number, (header, body, keys) in enumerate(_blocks(rows, where), start=1):
+        recover_county = bool(_US_SENATE.search(label))
+        blocks = _blocks(rows, where, recover_senate_county=recover_county)
+        for number, (header, body, keys) in enumerate(blocks, start=1):
             try:
                 if "county" not in keys:
                     raise ElectionReportError(f"{where} block {number}: no CTY column")
@@ -400,6 +455,14 @@ def _parse_block(header, body, keys, label, rcv, where) -> list[Contest]:
         declared = any("write-in" in x.casefold() for x in names)
         candidates = [_DECLARED.sub("", x) for x in names if x != party and not x.startswith("(")]
         name = next((x for x in candidates if "," in x), candidates[0] if candidates else "")
+        if _is_county_office(label) and label.casefold().endswith(" referendum"):
+            # The upper county question title can occupy the same column as
+            # the explicit choice in the next header row.
+            choices = {value.upper() for value in values if value.casefold() in {"yes", "no"}}
+            if len(choices) > 1:
+                raise ElectionReportError(f"{where}: column {index + 1} has ambiguous referendum choices")
+            if choices:
+                name = choices.pop()
         if others:
             name = "Write-in"
         if not name:
@@ -542,7 +605,10 @@ def governing_rcv(office: str, election_day: date) -> bool:
     Authority: Maine SOS RCV resources; historical rules must be pinned for replay.
     """
     name = office.casefold()
-    federal = any(x in name for x in ("president", "united states senator", "u.s. senator", "united states representative", "u.s. representative", "representative to congress", "rep. to congress"))
+    federal = bool(_US_SENATE.search(name)) or any(x in name for x in (
+        "president", "united states representative", "u.s. representative",
+        "representative to congress", "rep. to congress",
+    ))
     state = any(x in name for x in ("governor", "state senator", "state representative"))
     if election_day.year < 2020:
         return False  # outside the reviewed adapter version
