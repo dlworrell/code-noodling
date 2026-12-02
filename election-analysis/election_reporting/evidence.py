@@ -192,11 +192,35 @@ def identity(config, source, contest):
             "finding": "No reviewed election/jurisdiction/office/source-ID crosswalk."}
 
 
+# Maine's archived York County Referendum workbook, audited for #302.
+# Pin to source bytes, not a normalized CSV or filename: parser-corrected
+# replays still need this finding, but a replacement workbook does not inherit it.
+_YORK_REFERENDUM_WORKBOOK = "387af30dafc13f6d45fd5b300421a199004f35ab9dd3b2a814fe365dd7daea20"
+_YORK_REFERENDUM_FINDING = (
+    "Source discrepancy unresolved: the York County Referendum workbook reports 22,538 ballots "
+    "for Saco (row 25), versus 11,269 in the Governor and Sheriff workbooks. "
+    "The referendum's municipal rows total 126,156 versus 114,887 for Governor; "
+    "all other municipality ballot counts match Governor. "
+    "The printed referendum total is 126,824, including 668 UOCAVA ballots. "
+    "The source counts are preserved; the reason for the discrepancy is not established."
+)
+
+
 def source_facts(snapshot, contest, information_time):
     facts = dict(snapshot.source_metadata)
     supplemental = contest.metadata.get("source_evidence", {})
     facts.update(supplemental)
     facts["coverage_complete"] = snapshot.source_metadata.get("coverage_complete") is True and supplemental.get("coverage_complete", True) is True
+    if (snapshot.source_id in {"maine", "york-county"}
+            and contest.contest_id == "york-county-referendum-york"
+            and supplemental.get("workbook_sha256") == _YORK_REFERENDUM_WORKBOOK):
+        facts["coverage_complete"] = False
+        previous_findings = facts.get("coverage_findings")
+        if not isinstance(previous_findings, (list, tuple)):
+            previous_findings = ()
+        facts["coverage_findings"] = [
+            _YORK_REFERENDUM_FINDING, *(item for item in previous_findings if isinstance(item, str)),
+        ]
     moment = timestamp(facts.get("count_updated_at") or facts.get("source_published_at"))
     facts["freshness_basis"] = "explicit count-update time" if facts.get("count_updated_at") else "source publication proxy; count-update time unknown"
     facts["source_age_hours"] = ((information_time - moment).total_seconds() / 3600

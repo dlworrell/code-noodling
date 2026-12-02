@@ -687,8 +687,9 @@ def _fetch_maine(store, config, plan_, fetch, now, result) -> None:
         seen.add(contest.contest_id)
         unique.append(contest)
     store.coverage["maine"]["parsed_contests"] = [c.name for c in unique]
-    store.coverage["maine"]["missing_expected_offices"] = [office for office in maine.expected_offices(plan_.election.day)
-        if not any(office.casefold() in c.name.casefold() for c in unique)]
+    store.coverage["maine"]["missing_expected_offices"] = maine.missing_expected_offices(
+        plan_.election.day, (contest.name for contest in unique)
+    )
     outputs = maine.convert(unique, list(plan_.places))
     if "maine" not in outputs:
         result.skipped.append("maine: no readable results yet")
