@@ -30,6 +30,7 @@ from __future__ import annotations
 import html
 import re
 import urllib.parse
+from collections.abc import Iterable
 from dataclasses import dataclass, field
 from datetime import date, timedelta
 from pathlib import Path
@@ -617,10 +618,51 @@ def governing_rcv(office: str, election_day: date) -> bool:
     return election_day.month == 11 and federal
 
 
+# These are whole-title office-family patterns, not a district or municipality
+# inventory. Optional suffixes cover districts and named primary ballots.
+_DISTRICT_SUFFIX = r"(?:,?\s+District\s+[0-9]+)?"
+_PRIMARY_SUFFIX = r"(?:\s+-\s+(?:Democratic|Republican|Green Independent|Libertarian))?"
+_OFFICE_FAMILIES = {
+    "United States Representative": rf"(?:United States Representative|U\.?\s*S\.? Representative|(?:Representative|Rep\.) to Congress){_DISTRICT_SUFFIX}{_PRIMARY_SUFFIX}",
+    "State Senator": rf"(?:State Senator|State Senate){_DISTRICT_SUFFIX}{_PRIMARY_SUFFIX}",
+    "State Representative": rf"(?:State Representative|Representative to the Legislature){_DISTRICT_SUFFIX}{_PRIMARY_SUFFIX}",
+    "United States Senator": rf"(?:United States|U\.?\s*S\.?) Senat(?:e|or){_PRIMARY_SUFFIX}",
+    "Governor": r"Governor",
+}
+
+
 def expected_offices(election_day: date) -> list[str]:
-    # A minimal expected inventory, not a completeness certification. Districts,
-    # county offices and referendum questions require the reviewed full inventory.
-    offices = ["United States Representative", "State Senator", "State Representative"] if election_day.year % 2 == 0 else ["Question"]
-    if election_day.month == 11 and election_day.year % 4 == 0:
-        offices.append("President")
+    """Minimal regular office families, not proof of contest completeness."""
+    year = election_day.year
+    if year % 2:
+        return ["Question"]
+    offices = ["United States Representative", "State Senator", "State Representative"]
+    if election_day.month == 11:
+        # Maine's U.S. Senate seats are Class I (2024) and II (2026).
+        # https://www.senate.gov/states/ME/senators.shtml
+        # https://www.senate.gov/about/origins-foundations/senate-and-constitution/senate-classes.htm
+        if (year - 2024) % 6 in (0, 2):
+            offices.append("United States Senator")
+        # Maine Constitution, Article V, Part First, Section 2; 2022 returns
+        # anchor the four-year Governor cycle.
+        # https://legislature.maine.gov/9197
+        # https://www.maine.gov/legis/lawlib/lldl/elections/20221108.html
+        if (year - 2022) % 4 == 0:
+            offices.append("Governor")
+        if year % 4 == 0:
+            offices.append("President")
     return offices
+
+
+def missing_expected_offices(election_day: date, contest_names: Iterable[str]) -> list[str]:
+    """List absent office families without establishing full office coverage."""
+    titles = tuple(contest_names)
+
+    def matches(office: str, title: str) -> bool:
+        pattern = _OFFICE_FAMILIES.get(office)
+        if pattern is None:
+            return office.casefold() in title.casefold()  # Existing President / Question behavior.
+        return re.fullmatch(pattern, " ".join(title.split()), flags=re.IGNORECASE) is not None
+
+    return [office for office in expected_offices(election_day)
+            if not any(matches(office, title) for title in titles)]
