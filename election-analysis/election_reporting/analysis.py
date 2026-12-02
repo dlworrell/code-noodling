@@ -22,6 +22,7 @@ from .model import (
     ElectionConfig,
     ElectionReportError,
     RaceAnalysis,
+    ResultStatus,
     RiskAssessment,
     Snapshot,
     SourceConfig,
@@ -594,6 +595,15 @@ def _scope_status(source: SourceConfig, contest: ContestResult) -> tuple[bool, s
     return True, "This source is treated as controlling for the reported contest."
 
 
+def _election_status_for_report(config: ElectionConfig) -> ResultStatus:
+    """Do not disclose lifecycle evidence before an explicit replay clock."""
+    status = config.election_status
+    if (config.information_time is not None and status.evidence_as_of is not None
+            and status.evidence_as_of > config.information_time):
+        return ResultStatus()
+    return status
+
+
 def _overall_risk(decisions: tuple[DecisionAnalysis, ...]) -> str:
     if not decisions:
         return "not_applicable"
@@ -835,7 +845,7 @@ def analyze_election(config: ElectionConfig) -> ElectionAnalysis:
         report_mode=config.report_mode,
         forecast_target=config.forecast_target,
         information_time=config.information_time.isoformat() if config.information_time else None,
-        election_status=config.election_status,
+        election_status=_election_status_for_report(config),
         generated_at=datetime.now(timezone.utc).isoformat(timespec="seconds"),
         source_summary=summarize_sources(race_tuple),
         coverage_summary={"configured_sources_without_snapshots": [s.source_id for s in config.sources if not history_map[s.source_id]],
