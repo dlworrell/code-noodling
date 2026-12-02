@@ -14,10 +14,12 @@ from dataclasses import replace
 from datetime import datetime
 from unittest import mock
 from pathlib import Path
+from shutil import copyfile
 from xml.sax.saxutils import escape
 
 from election_reporting.analysis import analyze_election
 from election_reporting.config import load_config
+from election_reporting.evidence import source_facts
 from election_reporting.ingest import normalize_contest_key, read_snapshot
 from election_reporting.model import ElectionReportError, ResultStatus, ResultStatusRecord
 from election_reporting.publish import analysis_payload, facebook_summary, publish
@@ -37,6 +39,63 @@ def result_rows(contest: str, contest_id: str, ballots: int, choices: list[tuple
             f'"{choice}","{ballots:,}","{votes:,}"'
         )
     return HEADER + "\n".join(lines) + "\n"
+
+
+class YorkSourceAdvisoryTests(unittest.TestCase):
+    def test_archived_york_referendum_retains_counts_and_flags_pinned_source(self) -> None:
+        directory = (Path(__file__).resolve().parents[1]
+                     / "data/elections/maine/2026-11-03")
+        config = load_config(directory / "election.toml")
+        with tempfile.TemporaryDirectory() as tmp:
+            pinned = Path(tmp) / "pinned"
+            sources = []
+            for source in config.sources:
+                if source.source_id not in {"maine", "york-county"}:
+                    continue
+                target = pinned / source.source_id
+                target.mkdir(parents=True)
+                filename = "2026-11-24-1621.csv"
+                copyfile(source.path / filename, target / filename)
+                sources.append(replace(source, path=target))
+            analysis = analyze_election(replace(config, sources=tuple(sources)))
+            rendered = Path(tmp) / "report"
+            publish(analysis, rendered)
+            for filename in ("analysis.json", "election-analysis.md", "election-analysis.html"):
+                self.assertEqual((rendered / filename).read_text().count(
+                    "Source discrepancy unresolved: the York County Referendum"
+                ), 2, filename)
+        york_races = [race for race in analysis.races
+                      if race.contest == "York County Referendum - York"]
+        self.assertEqual({race.source_id: race.ballots for race in york_races},
+                         {"maine": 126824, "york-county": 126156})
+        for race in york_races:
+            source = race.evidence["source"]
+            self.assertFalse(source["coverage_complete"])
+            finding = source["coverage_findings"][0]
+            for phrase in ("Saco", "22,538", "11,269", "126,156", "114,887",
+                           "preserved", "unresolved"):
+                self.assertIn(phrase, finding)
+
+        county_csv = directory / "input/york-county/2026-11-24-1621.csv"
+        snapshot = read_snapshot(county_csv, "york-county")
+        contest = next(c for c in snapshot.contests.values()
+                       if c.contest_id == "york-county-referendum-york")
+        evidence = contest.metadata["source_evidence"]
+        replacement = replace(contest, metadata={"source_evidence": {
+            **evidence, "workbook_sha256": "a" * 64,
+        }})
+        unrelated = replace(contest, contest_id="unrelated-contest")
+        for snap, result in ((snapshot, replacement), (snapshot, unrelated),
+                             (replace(snapshot, source_id="oxford-county"), contest)):
+            self.assertEqual(source_facts(snap, result, None)["coverage_findings"],
+                             evidence["coverage_findings"])
+        for malformed in (None, "not a list", [None]):
+            irregular = replace(contest, metadata={"source_evidence": {
+                **evidence, "coverage_findings": malformed,
+            }})
+            findings = source_facts(snapshot, irregular, None)["coverage_findings"]
+            self.assertEqual(len(findings), 1)
+            self.assertIn("Source discrepancy unresolved", findings[0])
 
 
 def counting_config(path: Path):
