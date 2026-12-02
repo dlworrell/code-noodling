@@ -7,15 +7,95 @@
 
 from __future__ import annotations
 
+import hashlib
+import json
 import tempfile
 import unittest
+from dataclasses import replace
 from pathlib import Path
+from shutil import copyfile
 from unittest import mock
+from zipfile import ZipFile
 
-from election_reporting.analysis import analyze_election
+from election_reporting.analysis import analyze_election, _scope_maine_sheriff_findings
+from election_reporting.config import load_config
+from election_reporting.ingest import read_snapshot
 from election_reporting.publish import publish
+from election_reporting.watch.maine import parse_workbook
 
 from test_election_reporting import counting_config, result_rows
+
+
+class MaineSheriffCoverageTests(unittest.TestCase):
+    def test_archived_sheriff_warning_is_scoped_and_missing_contest_is_visible(self) -> None:
+        directory = (Path(__file__).resolve().parents[1]
+                     / "data/elections/maine/2026-11-03")
+        config = load_config(directory / "election.toml")
+        workbook_path = directory / "raw/maine/2026-11-24-1621.zip"
+        workbook_name = "10-Sheriff_-_FINAL.xlsx"
+        with ZipFile(workbook_path) as archive:
+            workbook = archive.read(workbook_name)
+            url = archive.read("SOURCES.txt").decode().splitlines()[10].split("\t")[0]
+        parsed, errors = parse_workbook(workbook, label="Sheriff", rcv=False, url=url)
+        self.assertFalse(any(c.name == "Sheriff - Androscoggin" for c in parsed))
+        self.assertEqual(len(errors), 1)
+        observation = {"url": url, "sha256": hashlib.sha256(workbook).hexdigest(), "findings": errors}
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            sources = []
+            for source in config.sources:
+                if source.source_id not in {
+                    "maine", "androscoggin-county", "oxford-county",
+                    "penobscot-county", "piscataquis-county",
+                }:
+                    continue
+                target = root / source.source_id
+                target.mkdir()
+                filename = "2026-11-24-1621.csv"
+                copyfile(source.path / filename, target / filename)
+                sources.append(replace(source, path=target))
+            def replay(observation):
+                ledger = {"coverage": {"maine": {"workbook_observations": [observation]}}}
+                (root / "SOURCES.json").write_text(json.dumps(ledger))
+                return analyze_election(replace(config, directory=root, sources=tuple(sources)))
+
+            analysis = replay(observation)
+            text = "Androscoggin County Sheriff results were withheld"
+            output = root / "report"
+            publish(analysis, output)
+            for name in ("analysis.json", "election-analysis.md", "election-analysis.html"):
+                self.assertIn(text, (output / name).read_text(), name)
+            corrected = replay({**observation, "sha256": "a" * 64, "findings": []})
+            self.assertNotIn("withheld_contests", corrected.coverage_summary)
+            newer_output = root / "report-replacement"
+            publish(corrected, newer_output)
+            for name in ("analysis.json", "election-analysis.md", "election-analysis.html"):
+                self.assertNotIn(text, (newer_output / name).read_text(), name)
+        problems = analysis.coverage_summary["withheld_contests"]
+        self.assertEqual(len(problems), 1)
+        self.assertEqual(problems[0]["source_ids"], ["maine", "androscoggin-county"])
+        self.assertIn("30,928", problems[0]["finding"])
+        self.assertIn("39,406", problems[0]["finding"])
+        self.assertIn("8,478", problems[0]["finding"])
+        self.assertNotIn("Auburn", problems[0]["finding"])
+        self.assertFalse(any(r.contest == "Sheriff - Androscoggin" for r in analysis.races))
+        for county in ("Oxford", "Penobscot", "Piscataquis"):
+            race = next(r for r in analysis.races if r.source_id == f"{county.lower()}-county"
+                        and r.contest == f"Sheriff - {county}")
+            if county == "Oxford":
+                self.assertEqual(race.ballots, 29656)
+            self.assertFalse(any("30,928" in f for f in race.evidence["source"]["coverage_findings"]))
+            self.assertFalse(race.evidence["source"]["coverage_complete"])
+
+        archived = read_snapshot(directory / "input/oxford-county/2026-11-24-1621.csv", "oxford-county")
+        contest = next(c for c in archived.contests.values() if c.name == "Sheriff - Oxford")
+        unrelated = "Independently reported Oxford locality uncertainty."
+        facts = {"workbook_sha256": observation["sha256"], "coverage_findings": [*errors, unrelated]}
+        _scope_maine_sheriff_findings(contest, facts)
+        self.assertEqual(facts["coverage_findings"], [unrelated])
+        facts = {**facts, "workbook_sha256": "a" * 64, "coverage_findings": [*errors, unrelated]}
+        _scope_maine_sheriff_findings(contest, facts)
+        self.assertEqual(facts["coverage_findings"], [*errors, unrelated])
 
 
 class PublicationPrecisionAndStalenessTests(unittest.TestCase):
