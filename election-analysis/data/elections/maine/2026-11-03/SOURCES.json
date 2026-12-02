@@ -306,12 +306,165 @@
       "source_url": "https://www.maine.gov/sos/elections-voting/election-results-data",
       "raw_sha256": null,
       "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "maine",
+      "input_sha256": "e3e4d6e6754e05cd960988c5b04ca311fcee5633ae5dad8ab781b6846006fbe5",
+      "retrieved_at": "2026-12-02T02:28:52+00:00",
+      "source_published_at": "2026-11-24T21:21:52+00:00",
+      "source_url": "https://www.maine.gov/sos/elections-voting/election-results-data",
+      "raw_sha256": "8d0dc52d584a5677acfaf359d7709dc9845e39070f5af7098f6838f7f4fdb5e8",
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "androscoggin-county",
+      "input_sha256": "622053ea48262a14076b1e06aa5a9860e371039c9c9e56d07ca9cd3d91cf2b20",
+      "retrieved_at": "2026-12-02T02:28:52+00:00",
+      "source_published_at": "2026-11-24T21:21:52+00:00",
+      "source_url": "https://www.maine.gov/sos/elections-voting/election-results-data",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "aroostook-county",
+      "input_sha256": "e40bd826f0f2d6047467b452386fd97d2821c074d5ad119b42176130d2917b36",
+      "retrieved_at": "2026-12-02T02:28:52+00:00",
+      "source_published_at": "2026-11-24T21:21:52+00:00",
+      "source_url": "https://www.maine.gov/sos/elections-voting/election-results-data",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "cumberland-county",
+      "input_sha256": "4387876e4949cf2aad82526e8341c562841a790d5e7dc05f05737826ed35fd13",
+      "retrieved_at": "2026-12-02T02:28:52+00:00",
+      "source_published_at": "2026-11-24T21:21:52+00:00",
+      "source_url": "https://www.maine.gov/sos/elections-voting/election-results-data",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "franklin-county",
+      "input_sha256": "367c5fab0e5a1615dcfa813f8b81a3dae26517b8587b4cb6f473b1a9c5e10b5c",
+      "retrieved_at": "2026-12-02T02:28:52+00:00",
+      "source_published_at": "2026-11-24T21:21:52+00:00",
+      "source_url": "https://www.maine.gov/sos/elections-voting/election-results-data",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "hancock-county",
+      "input_sha256": "6ef48377a859564db99d5ba555ff68b108a43e08abb58d3a344e4cfc507a2f86",
+      "retrieved_at": "2026-12-02T02:28:52+00:00",
+      "source_published_at": "2026-11-24T21:21:52+00:00",
+      "source_url": "https://www.maine.gov/sos/elections-voting/election-results-data",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "kennebec-county",
+      "input_sha256": "18a443e514577164decfae645f60db4106d5309becf7d10a32d368645ba68e29",
+      "retrieved_at": "2026-12-02T02:28:52+00:00",
+      "source_published_at": "2026-11-24T21:21:52+00:00",
+      "source_url": "https://www.maine.gov/sos/elections-voting/election-results-data",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "knox-county",
+      "input_sha256": "247d90fe3a453513fae686ec65d15effd4c47d4141a98cf7c2dbf2b752f9ddac",
+      "retrieved_at": "2026-12-02T02:28:52+00:00",
+      "source_published_at": "2026-11-24T21:21:52+00:00",
+      "source_url": "https://www.maine.gov/sos/elections-voting/election-results-data",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "lincoln-county",
+      "input_sha256": "e3a81514c2ce90bf7536f4e6807322de561ea726ce7a61dfec9dddccfff2c3a1",
+      "retrieved_at": "2026-12-02T02:28:52+00:00",
+      "source_published_at": "2026-11-24T21:21:52+00:00",
+      "source_url": "https://www.maine.gov/sos/elections-voting/election-results-data",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "oxford-county",
+      "input_sha256": "51388865a757abd03f6f46e39f7551722c3489fce3eee73b0dc49c98eceef2f7",
+      "retrieved_at": "2026-12-02T02:28:52+00:00",
+      "source_published_at": "2026-11-24T21:21:52+00:00",
+      "source_url": "https://www.maine.gov/sos/elections-voting/election-results-data",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "penobscot-county",
+      "input_sha256": "f07b56d77fd3ef1d6d4b3e01c6f31012517864976c149484613c17c2c31e3116",
+      "retrieved_at": "2026-12-02T02:28:52+00:00",
+      "source_published_at": "2026-11-24T21:21:52+00:00",
+      "source_url": "https://www.maine.gov/sos/elections-voting/election-results-data",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "piscataquis-county",
+      "input_sha256": "891b8b2e6f94c10eb579fbb1a7e7df546e2899dd80f40b11a3c56e94ab722457",
+      "retrieved_at": "2026-12-02T02:28:52+00:00",
+      "source_published_at": "2026-11-24T21:21:52+00:00",
+      "source_url": "https://www.maine.gov/sos/elections-voting/election-results-data",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "sagadahoc-county",
+      "input_sha256": "27cb80935cc1bb728133b1c43efd439ee9433e6eff36b16bb0352d5a8f2e8776",
+      "retrieved_at": "2026-12-02T02:28:52+00:00",
+      "source_published_at": "2026-11-24T21:21:52+00:00",
+      "source_url": "https://www.maine.gov/sos/elections-voting/election-results-data",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "somerset-county",
+      "input_sha256": "151643f98d3493b7155cba1bc7f481a2af75f8e17dd34ce654b9f5accdce4661",
+      "retrieved_at": "2026-12-02T02:28:52+00:00",
+      "source_published_at": "2026-11-24T21:21:52+00:00",
+      "source_url": "https://www.maine.gov/sos/elections-voting/election-results-data",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "waldo-county",
+      "input_sha256": "f05f2b913cff677554a803c34a29d8281a18f8f3bffde047c235907aac99c01e",
+      "retrieved_at": "2026-12-02T02:28:52+00:00",
+      "source_published_at": "2026-11-24T21:21:52+00:00",
+      "source_url": "https://www.maine.gov/sos/elections-voting/election-results-data",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "washington-county",
+      "input_sha256": "c0d4a036a562bea774e25edf56be8667dfc96c987f9cf87a102e381779eee971",
+      "retrieved_at": "2026-12-02T02:28:52+00:00",
+      "source_published_at": "2026-11-24T21:21:52+00:00",
+      "source_url": "https://www.maine.gov/sos/elections-voting/election-results-data",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
+    },
+    {
+      "place": "york-county",
+      "input_sha256": "e849428f9e242caaaa2940981102f80bb561858d9f7a9aa397613b816e172a1a",
+      "retrieved_at": "2026-12-02T02:28:52+00:00",
+      "source_published_at": "2026-11-24T21:21:52+00:00",
+      "source_url": "https://www.maine.gov/sos/elections-voting/election-results-data",
+      "raw_sha256": null,
+      "interpretation": "retrieval is not a count update; identical bytes do not advance the count clock"
     }
   ],
   "coverage": {
     "maine": {
       "status": "incomplete_or_unreviewed",
-      "observed_at": "2026-12-01T02:28:43.985965+00:00",
+      "observed_at": "2026-12-02T02:28:52.267140+00:00",
       "discovered_workbooks": [
         "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/US%20Senate%20-%20FINAL.xlsx",
         "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/Rep%20to%20Congress%20District%201%20-%20FINAL.xlsx",
@@ -351,7 +504,7 @@
         {
           "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/US%20Senate%20-%20FINAL.xlsx",
           "sha256": "d2bdced144e80007dd32ed19ac206469d367b2fbec19cb56cedba3467fe80101",
-          "retrieved_at": "2026-12-01T02:28:43.985965+00:00",
+          "retrieved_at": "2026-12-02T02:28:52.267140+00:00",
           "source_published_at": "2026-11-23T17:30:43+00:00",
           "parsed_blocks": [],
           "findings": [
@@ -362,7 +515,7 @@
         {
           "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/Rep%20to%20Congress%20District%201%20-%20FINAL.xlsx",
           "sha256": "faf7a1011bdb3bcd64f4ad2f510b3d94be967cf05f54c9324cc4bd1b6dea995a",
-          "retrieved_at": "2026-12-01T02:28:43.985965+00:00",
+          "retrieved_at": "2026-12-02T02:28:52.267140+00:00",
           "source_published_at": "2026-11-23T17:31:11+00:00",
           "parsed_blocks": [
             "Representative to Congress, District 1"
@@ -372,7 +525,7 @@
         {
           "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/Governor%20-%20FINAL.xlsx",
           "sha256": "0fdf9afe68695154394f3cd9e10d8de758f396a3490eae715816b95412347a5d",
-          "retrieved_at": "2026-12-01T02:28:43.985965+00:00",
+          "retrieved_at": "2026-12-02T02:28:52.267140+00:00",
           "source_published_at": "2026-11-23T17:32:09+00:00",
           "parsed_blocks": [
             "Governor"
@@ -382,7 +535,7 @@
         {
           "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/State%20Senate%20-%20FINAL.xlsx",
           "sha256": "845ed3b7b2826ee6c3262a3edc3e0cc967783c11df91ee6d4bdf90ef20f5c4b1",
-          "retrieved_at": "2026-12-01T02:28:43.985965+00:00",
+          "retrieved_at": "2026-12-02T02:28:52.267140+00:00",
           "source_published_at": "2026-11-23T17:32:57+00:00",
           "parsed_blocks": [
             "State Senate District 1",
@@ -426,7 +579,7 @@
         {
           "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/Representative%20to%20the%20Legislature%20-%20FINAL.xlsx",
           "sha256": "9aa2892688e5d8a94e93f90d93619929ba57e2e431d4e5bcd960a2fbc02f8c57",
-          "retrieved_at": "2026-12-01T02:28:43.985965+00:00",
+          "retrieved_at": "2026-12-02T02:28:52.267140+00:00",
           "source_published_at": "2026-11-24T21:21:52+00:00",
           "parsed_blocks": [
             "Representative to the Legislature District 1",
@@ -586,7 +739,7 @@
         {
           "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/Judge%20of%20Probate%20-%20FINAL.xlsx",
           "sha256": "60a9686d0791ee93c874557f1e81dcd76ae20f2c9532779849b41a68b2f12265",
-          "retrieved_at": "2026-12-01T02:28:43.985965+00:00",
+          "retrieved_at": "2026-12-02T02:28:52.267140+00:00",
           "source_published_at": "2026-11-23T17:34:02+00:00",
           "parsed_blocks": [
             "Judge of Probate - Androscoggin",
@@ -602,7 +755,7 @@
         {
           "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/Register%20of%20Probate%20-%20FINAL_0.xlsx",
           "sha256": "f0c2baf91cbbb65c992bc313a4b3be3a9c15093cbd7b09cd2be62227d09da5b4",
-          "retrieved_at": "2026-12-01T02:28:43.985965+00:00",
+          "retrieved_at": "2026-12-02T02:28:52.267140+00:00",
           "source_published_at": "2026-11-23T17:34:28+00:00",
           "parsed_blocks": [
             "Register of Probate - Lincoln",
@@ -615,7 +768,7 @@
         {
           "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/County%20Treasurer%20-%20FINAL.xlsx",
           "sha256": "a2a06bffd6b348832941e3fe05d9994cf6c5386c8cc7217cd1912de3da14fe65",
-          "retrieved_at": "2026-12-01T02:28:43.985965+00:00",
+          "retrieved_at": "2026-12-02T02:28:52.267140+00:00",
           "source_published_at": "2026-11-23T17:36:05+00:00",
           "parsed_blocks": [
             "County Treasurer - Aroostook",
@@ -636,7 +789,7 @@
         {
           "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/Register%20of%20Deeds%20-%20FINAL.xlsx",
           "sha256": "90e8539b2d4d9624ef8bc08f27bfd795f5cdd421a4d57fb0c28f8520f6fec612",
-          "retrieved_at": "2026-12-01T02:28:43.985965+00:00",
+          "retrieved_at": "2026-12-02T02:28:52.267140+00:00",
           "source_published_at": "2026-11-23T17:36:41+00:00",
           "parsed_blocks": [
             "Register of Deeds - Aroostook District North",
@@ -659,7 +812,7 @@
         {
           "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/Sheriff%20-%20FINAL.xlsx",
           "sha256": "654bc869fe0aa465c088528200803e557ab4dfb9cb646cbabf34382cacbd4894",
-          "retrieved_at": "2026-12-01T02:28:43.985965+00:00",
+          "retrieved_at": "2026-12-02T02:28:52.267140+00:00",
           "source_published_at": "2026-11-23T17:37:11+00:00",
           "parsed_blocks": [
             "Sheriff - Cumberland",
@@ -681,7 +834,7 @@
         {
           "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/District%20Attorney%20-%20FINAL.xlsx",
           "sha256": "a15e96d9b280791f90b9b39d6216685081d0c7eb35c5c0e6b8cf00d4c6705a4c",
-          "retrieved_at": "2026-12-01T02:28:43.985965+00:00",
+          "retrieved_at": "2026-12-02T02:28:52.267140+00:00",
           "source_published_at": "2026-11-23T17:38:02+00:00",
           "parsed_blocks": [
             "District Attorney - York District 1",
@@ -698,7 +851,7 @@
         {
           "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/County%20Commissioner%20-%20FINAL.xlsx",
           "sha256": "ec41ded3f0963523f92ed6c8c1a1649b27bad4fd195acd91876f456056f19df2",
-          "retrieved_at": "2026-12-01T02:28:43.985965+00:00",
+          "retrieved_at": "2026-12-02T02:28:52.267140+00:00",
           "source_published_at": "2026-11-23T17:38:41+00:00",
           "parsed_blocks": [
             "County Commissioner - Androscoggin District 2",
@@ -735,7 +888,7 @@
         {
           "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/Aroostook%20County%20Charter%20Commission%20-%20FINAL.xlsx",
           "sha256": "24655c64821d04f4d2077544264cdcbc7112e085b10e8174ac4deccea130ece8",
-          "retrieved_at": "2026-12-01T02:28:43.985965+00:00",
+          "retrieved_at": "2026-12-02T02:28:52.267140+00:00",
           "source_published_at": "2026-11-23T17:39:34+00:00",
           "parsed_blocks": [
             "Aroostook County Charter Commission District 1"
@@ -745,7 +898,7 @@
         {
           "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/Knox%20County%20Budget%20Committee%20-%20FINAL.xlsx",
           "sha256": "4a5bacf069694b6e5a6843fa58af17e4dcdb3f5e7334c6716943ba96cc18aa9a",
-          "retrieved_at": "2026-12-01T02:28:43.985965+00:00",
+          "retrieved_at": "2026-12-02T02:28:52.267140+00:00",
           "source_published_at": "2026-11-23T17:40:27+00:00",
           "parsed_blocks": [
             "Knox County Budget Committee - Knox District 6",
@@ -756,7 +909,7 @@
         {
           "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/Rep%20to%20Congress%20District%202.xlsx",
           "sha256": "75081dc2c67b7a9b777e3d6e528df5aec26f8f52f8412ee0533e5d4f6ab00efd",
-          "retrieved_at": "2026-12-01T02:28:43.985965+00:00",
+          "retrieved_at": "2026-12-02T02:28:52.267140+00:00",
           "source_published_at": "2026-11-23T20:16:09+00:00",
           "parsed_blocks": [
             "Representative to Congress, District 2"
@@ -770,7 +923,7 @@
         {
           "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/Franklin%20County%20Referendum_0.xlsx",
           "sha256": "16d683dce5b005c3f9869f283a57df971906b3a8528afcd9f43ddef4b06fe237",
-          "retrieved_at": "2026-12-01T02:28:43.985965+00:00",
+          "retrieved_at": "2026-12-02T02:28:52.267140+00:00",
           "source_published_at": "2026-11-23T18:17:15+00:00",
           "parsed_blocks": [
             "Franklin County Referendum - Franklin"
@@ -780,7 +933,7 @@
         {
           "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/Penobscot%20County%20Referendum_0.xlsx",
           "sha256": "caa5d0e910716f44018d34fb9d20d0fb3de23cd0bfa76abef63b76c0cc655d13",
-          "retrieved_at": "2026-12-01T02:28:43.985965+00:00",
+          "retrieved_at": "2026-12-02T02:28:52.267140+00:00",
           "source_published_at": "2026-11-23T18:17:24+00:00",
           "parsed_blocks": [
             "Penobscot County Referendum - Penobscot"
@@ -790,7 +943,7 @@
         {
           "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/Washington%20County%20Referendum_0.xlsx",
           "sha256": "56fecff849017e1e643389c3081e98ba4defbba9806b9d872cef2d38593c4fd0",
-          "retrieved_at": "2026-12-01T02:28:43.985965+00:00",
+          "retrieved_at": "2026-12-02T02:28:52.267140+00:00",
           "source_published_at": "2026-11-23T18:17:32+00:00",
           "parsed_blocks": [
             "Washington County Referendum - Washington"
@@ -800,7 +953,7 @@
         {
           "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/York%20County%20Referendum_0.xlsx",
           "sha256": "387af30dafc13f6d45fd5b300421a199004f35ab9dd3b2a814fe365dd7daea20",
-          "retrieved_at": "2026-12-01T02:28:43.985965+00:00",
+          "retrieved_at": "2026-12-02T02:28:52.267140+00:00",
           "source_published_at": "2026-11-23T18:17:39+00:00",
           "parsed_blocks": [
             "York County Referendum - York"
