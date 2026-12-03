@@ -148,10 +148,15 @@ The publishing job runs `python -m election_reporting.ci.publish_reports`. It
 builds the commits on `automation/election-reports-staging` from the analyzed
 commit using GitHub's GraphQL `createCommitOnBranch` mutation. GitHub signs the
 commits, so they show **Verified**. A timed-out create request (HTTP 504) may
-already have landed: the publisher does not retry it. It continues only if
-the staging tip remains stable and GitHub verifies the exact commit identity,
-its sole expected parent, and the full repository tree for that batch. An
-unchanged, missing, or mismatched tip stops the job before publication. After
+already have landed. If the staging tip moved, the publisher continues only if
+the tip remains stable and GitHub verifies the exact commit identity, its sole
+expected parent, and the full repository tree for that batch. If the tip is
+still the expected parent, the write did not land: the publisher retries it up
+to three times (after 15, 30 and 60 seconds) with the same `expectedHeadOid`.
+A late-landing original therefore makes the retry fail instead of creating a
+second commit, and the landed commit is verified as above. A missing or
+mismatched tip, any other error, or a fourth timeout stops the job before
+publication. After
 the complete tree is verified, the publisher promotes the last commit to the
 workflow-owned `automation/election-reports` branch, with a lease if the branch
 already exists. If the branch already carries the exact verified reports on the

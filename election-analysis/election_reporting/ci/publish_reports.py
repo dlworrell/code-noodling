@@ -27,7 +27,13 @@ branch and requires automation-produced commits to be GitHub-verified. A plain
    the chain must be verified, and the last one must carry the complete tree.
    A create request can report HTTP 504 after GitHub wrote its commit. Recover
    only from a stable staging tip with the expected parent, signature status,
-   and exact intermediate tree; never blindly repeat the write.
+   and exact intermediate tree. If the staging tip is still the expected
+   parent, the write did not land (yet): retry it a bounded number of times
+   (``GATEWAY_RETRIES``, with backoff). Each retry carries the same
+   ``expectedHeadOid``, so a late-landing original makes the retry fail
+   instead of creating a second commit, and the landed commit is then
+   verified like any other recovery. A write is never repeated against a
+   moved or unknown tip.
 4. Opens a pull request from the automation branch to the base branch, or updates
    the existing one.
 
@@ -55,6 +61,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import time
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Callable, Sequence
@@ -72,6 +79,10 @@ ALLOWED_BASES = frozenset({"dev-daily"})  # ADR-0013: automation -> dev-daily ->
 MAX_BATCH_BYTES = 8 * 1024 * 1024
 MAX_FILE_BYTES = 40 * 1024 * 1024  # one file's encoded size; above this no request can carry it
 MAX_CHAIN = 50  # commits walked back when checking an existing branch
+# Retries of a create request whose HTTP 504 left the staging tip unchanged.
+# Run 47060819296 (2026-12-03) stopped after 7 of 12 commits on such a 504.
+GATEWAY_RETRIES = 3
+GATEWAY_BACKOFF_SECONDS = (15.0, 30.0, 60.0)
 
 CREATE_COMMIT_MUTATION = """
 mutation($input: CreateCommitOnBranchInput!) {
@@ -499,6 +510,7 @@ def publish(
     run_url: str,
     summary: str = DEFAULT_SUMMARY,
     log: Callable[[str], None] = print,
+    sleep: Callable[[float], None] = time.sleep,
 ) -> str | None:
     if os.environ.get("GITHUB_EVENT_NAME") == "pull_request_target":
         raise PublishError("refusing publishing from pull_request_target")
@@ -553,22 +565,37 @@ def publish(
             changes=batch,
             read_bytes=lambda path: (repo_root / path).read_bytes(),
         )
-        try:
-            oid = github.create_commit(build_graphql_request(commit_input))["oid"]
-        except GatewayTimeout:
-            # The request might have completed on GitHub. Do not replay or move
-            # the public ref if staging is unchanged, unreadable, or ambiguous.
-            observed = github.branch_head(staging)
-            if observed is None or observed == parent:
-                raise
-            github.require_verified_commit(observed, parent, expected_trees[number - 1])
-            if github.branch_head(staging) != observed:
-                raise PublishError(f"{staging} moved while verifying the timed-out report commit")
-            oid = observed
-            log(f"Recovered verified commit {oid} on {staging}{part} after HTTP 504.")
-        else:
-            github.require_verified_commit(oid, parent, tree if last else None)
-            log(f"Created verified commit {oid} on {staging}{part}.")
+        request = build_graphql_request(commit_input)
+        timeouts = 0
+        while True:
+            try:
+                oid = github.create_commit(request)["oid"]
+            except PublishError as error:
+                timed_out = isinstance(error, GatewayTimeout)
+                if not timed_out and timeouts == 0:
+                    raise
+                # After a 504 the request might have completed on GitHub. Never
+                # replay or move the public ref if staging is unreadable,
+                # ambiguous, or holds anything but the exact expected commit.
+                observed = github.branch_head(staging)
+                if observed is not None and observed != parent:
+                    github.require_verified_commit(observed, parent, expected_trees[number - 1])
+                    if github.branch_head(staging) != observed:
+                        raise PublishError(f"{staging} moved while verifying the timed-out report commit")
+                    oid = observed
+                    log(f"Recovered verified commit {oid} on {staging}{part} after HTTP 504.")
+                    break
+                if not timed_out or observed is None or timeouts >= GATEWAY_RETRIES:
+                    raise
+                delay = GATEWAY_BACKOFF_SECONDS[min(timeouts, len(GATEWAY_BACKOFF_SECONDS) - 1)]
+                timeouts += 1
+                log(f"::warning::HTTP 504 left {staging} at {parent}{part}; "
+                    f"retry {timeouts}/{GATEWAY_RETRIES} in {delay:g}s with the same expected head.")
+                sleep(delay)
+            else:
+                github.require_verified_commit(oid, parent, tree if last else None)
+                log(f"Created verified commit {oid} on {staging}{part}.")
+                break
         parent = oid
     github.point_branch(branch, parent, exists=head is not None, expected_head=head)
     log(f"Moved {branch} to {parent}.")
