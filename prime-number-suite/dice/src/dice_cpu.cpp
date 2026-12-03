@@ -104,11 +104,15 @@ static bool parse_spec(const std::string& s, RollSpec& out){
     // formats: "d6", "1d20", "3d6+2", "4d8-1"
     int N=1, M=6, K=0;
     size_t i=0;
+    // Unsigned decimal digits only; fails instead of overflowing int.
     auto read_int = [&](int& v)->bool{
-        bool neg=false; if (i<s.size() && (s[i]=='+'||s[i]=='-')) { neg = (s[i]=='-'); ++i; }
         if (i>=s.size() || !std::isdigit((unsigned char)s[i])) return false;
-        long val=0; while(i<s.size() && std::isdigit((unsigned char)s[i])) { val = val*10 + (s[i]-'0'); ++i; }
-        v = neg? -(int)val : (int)val; return true;
+        long long val=0;
+        while(i<s.size() && std::isdigit((unsigned char)s[i])) {
+            val = val*10 + (s[i]-'0'); ++i;
+            if (val > 2147483647LL) return false;
+        }
+        v = (int)val; return true;
     };
     // optional N
     size_t save=i;
@@ -120,6 +124,7 @@ static bool parse_spec(const std::string& s, RollSpec& out){
         if (s[i]=='+'){ ++i; if (!read_int(K)) return false; }
         else if (s[i]=='-'){ ++i; int t=0; if(!read_int(t)) return false; K=-t; }
     }
+    if (i != s.size()) return false;  // nothing may follow NdM[+K|-K]
     if (N<1 || M<2) return false;
     out.N=N; out.M=M; out.K=K; return true;
 }
