@@ -15,6 +15,8 @@ SL-3 areas._votes refuses non-finite and fractional counts, and reads large
 SL-4 ingest._parse_float refuses non-finite numbers.
 SL-5 a malformed or entity-bearing xl/sharedStrings.xml refuses the workbook
      in both XLSX readers.
+SL-6 watch.http.check_url refuses capture-prefix URLs whose percent-decoded
+     path leaves the prefix.
 """
 
 from __future__ import annotations
@@ -26,6 +28,7 @@ from pathlib import Path
 
 from election_reporting import areas, ingest
 from election_reporting.model import ElectionReportError
+from election_reporting.watch.http import check_url
 
 
 class AreaVoteCountTests(unittest.TestCase):
@@ -98,6 +101,34 @@ class SharedStringsTests(unittest.TestCase):
     def test_well_formed_shared_strings_still_read(self):
         raw = workbook_with_shared_strings(f'<sst xmlns="{MAIN}"><si><t>Candidate</t></si></sst>')
         self.assertEqual(list(ingest.iter_xlsx_sheet_rows(Path("ok.xlsx"), raw, "Summary Results")), [["Candidate"]])
+
+
+class CapturePrefixTests(unittest.TestCase):
+    """SL-6."""
+
+    def test_encoded_traversal_out_of_a_prefix_is_refused(self):
+        for url in (
+            "https://results.sos.ga.gov/results/public/%2e%2e/%2e%2e/etc/passwd",
+            "https://results.sos.ga.gov/results/public/%2E%2E/admin",
+            "https://results.sos.ga.gov/cdn/results/%252e%252e%252fetc/passwd",
+            "https://results.sos.ga.gov/results/public//%2e%2e/boot.ini",
+            "https://results.sos.ga.gov/results/public/..%2fadmin",
+            "https://results.sos.ga.gov/results/public/..%5cadmin",
+            "https://results.sos.ga.gov/results/public/a/../../admin",
+            "https://results.sos.ga.gov/results/public/./x",
+            "https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/%2e%2e/%2e%2e/other-bucket/key",
+        ):
+            with self.subTest(url=url), self.assertRaises(ElectionReportError):
+                check_url(url)
+
+    def test_ordinary_capture_urls_are_accepted(self):
+        for url in (
+            "https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip",
+            "https://results.enr.clarityelections.com/IA/127077/current_ver.txt",
+            "https://results.sos.ga.gov/results/public/api/elections/2026-11-03%20General",
+        ):
+            with self.subTest(url=url):
+                self.assertEqual(check_url(url), url)
 
 
 if __name__ == "__main__":
