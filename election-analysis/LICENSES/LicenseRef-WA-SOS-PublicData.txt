@@ -1,6 +1,6 @@
 LicenseRef-WA-SOS-PublicData
 
-Status: Draft. Recorded licensing decision (PRM-0011 Slice 0), applied to
+Status: Adopted. Recorded licensing decision (PRM-0011 Slice 0), applied to
 files by election-analysis/REUSE.toml (election slice, step 2).
 
 Copyright text: Washington Secretary of State

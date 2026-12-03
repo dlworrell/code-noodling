@@ -78,6 +78,7 @@ section.
 | Election Result Reports | election data and reporting code; report updates arrive as a verified automation pull request |
 | election-analysis Provenance (report-only) | `election-analysis/`: REUSE, Catalyst-File-ID and scope-manifest checks and test results, never failing the pull request; on pushes to main, signs and verifies the scope manifest and test results |
 | AES-SEC-001 Governance | repository-wide C/C++ secure-coding scan |
+| SecLists Security Checks (report-only) | commit scan for secrets, weak credentials and sensitive files; workflow security lint; SecLists fuzzing of CI helpers, election-analysis inputs, the crypto ctypes binding and `dice_cpu` ([ADR-0001](docs/adr/ADR-0001-seclists-security-assessment-corpus.md), [checks and findings](docs/engineering/SECLISTS-SECURITY-CHECKS.md)) |
 
 ## Engineering Governance
 

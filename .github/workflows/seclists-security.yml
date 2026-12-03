@@ -1,0 +1,147 @@
+# SPDX-FileCopyrightText: 2026 Donovan Worrell
+#
+# SPDX-License-Identifier: Apache-2.0
+# Catalyst-File-ID: urn:uuid:086e52f3-04f5-4678-a249-01826abf5dc8
+
+# SecLists security checks, report-only pilot (Catylist ADR-0007 §2.5).
+# ADR: docs/adr/ADR-0001-seclists-security-assessment-corpus.md
+#
+# Every job fetches the pinned, digest-verified SecLists subset
+# (scripts/ci/seclists.toml) and runs one check through
+# scripts/ci/seclists_run.sh, which reports pass, violation or indeterminate.
+# While SECLISTS_MODE is report-only no job fails on a finding; promote to
+# "enforce" only after AES adopts the checks and the owner approves.
+#
+# Never add pull_request_target or workflow_run: pull requests, including
+# from forks, run here with a read-only token and no secrets (Catylist
+# ADR-0004 rule 4, ADR-0009 decision 9). This file only picks triggers and
+# permissions; scope logic lives in each scope's ci/ (ADR-0004).
+name: SecLists security checks (report-only)
+
+on:
+  pull_request:
+  push:
+    branches: [main, dev-daily, fitment]
+  workflow_dispatch:
+  schedule:
+    - cron: '17 6 * * 1'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: seclists-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  SECLISTS_MODE: report-only
+
+jobs:
+  commit-scan:
+    name: Commit scan (secrets, weak credentials, sensitive files)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Fetch the pinned SecLists corpus
+        run: |
+          scripts/ci/seclists_run.sh corpus python scripts/ci/seclists.py fetch
+          echo "SECLISTS_DIR=$(python scripts/ci/seclists.py path)" >> "$GITHUB_ENV"
+      - name: Scan what this change adds
+        env:
+          EVENT: ${{ github.event_name }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          BEFORE: ${{ github.event.before }}
+        run: scripts/ci/seclists_commit_scan.sh
+
+  ci-infrastructure:
+    name: CI infrastructure (workflow lint, hostile inputs)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - run: python -m pip install PyYAML==6.0.2
+      - name: Fetch the pinned SecLists corpus
+        run: |
+          scripts/ci/seclists_run.sh corpus python scripts/ci/seclists.py fetch
+          echo "SECLISTS_DIR=$(python scripts/ci/seclists.py path)" >> "$GITHUB_ENV"
+      - name: Workflow security lint
+        run: scripts/ci/seclists_run.sh "workflow lint" python scripts/ci/workflow_security_lint.py
+      - name: CI tool and hostile-input tests
+        env:
+          SECLISTS_REQUIRED: '1'
+        run: >-
+          scripts/ci/seclists_run.sh "CI tests" python -m unittest -v
+          tests.ci.test_seclists_corpus tests.ci.test_commit_secret_scan
+          tests.ci.test_workflow_security_lint tests.ci.test_ci_hostile_inputs
+
+  election-fuzz:
+    name: election-analysis input fuzzing
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Fetch the pinned SecLists corpus
+        run: |
+          scripts/ci/seclists_run.sh corpus python scripts/ci/seclists.py fetch
+          echo "SECLISTS_DIR=$(python scripts/ci/seclists.py path)" >> "$GITHUB_ENV"
+      - run: scripts/ci/seclists_run.sh "election-analysis fuzz" election-analysis/ci/seclists.sh
+
+  crypto-fuzz:
+    name: crypto_pipeline binding fuzzing
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Fetch the pinned SecLists corpus
+        run: |
+          scripts/ci/seclists_run.sh corpus python scripts/ci/seclists.py fetch
+          echo "SECLISTS_DIR=$(python scripts/ci/seclists.py path)" >> "$GITHUB_ENV"
+      - run: scripts/ci/seclists_run.sh "crypto_pipeline fuzz" crypto_pipeline/ci/seclists.sh
+
+  dice-fuzz:
+    name: dice_cpu command-line fuzzing
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Fetch the pinned SecLists corpus
+        run: |
+          scripts/ci/seclists_run.sh corpus python scripts/ci/seclists.py fetch
+          echo "SECLISTS_DIR=$(python scripts/ci/seclists.py path)" >> "$GITHUB_ENV"
+      - name: Build dice_cpu
+        run: |
+          cmake -S prime-number-suite -B build -DBUILD_CUDA_SIEVE_MGPU=OFF -DBUILD_PHYSX_DICE=OFF
+          cmake --build build --target dice_cpu --parallel
+      - name: Fuzz the command line
+        env:
+          SECLISTS_REQUIRED: '1'
+        run: |
+          DICE_CPU="$PWD/build/dice_cpu" scripts/ci/seclists_run.sh "dice_cpu fuzz" \
+            python prime-number-suite/tests/seclists_fuzz_dice.py -v

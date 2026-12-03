@@ -9,6 +9,7 @@ import csv
 import json
 import hashlib
 import io
+import math
 import posixpath
 import re
 import xml.etree.ElementTree as ET
@@ -108,10 +109,14 @@ def _parse_optional_int(value: str, location: str) -> int | None:
 
 
 def _parse_float(value: str, location: str) -> float:
+    """A finite number; "inf", "Infinity" and "NaN" are refused (SecLists finding SL-4)."""
     try:
-        return float(value.strip())
+        result = float(value.strip())
     except ValueError as exc:
         raise ElectionReportError(f"{location} must be numeric; got {value!r}") from exc
+    if not math.isfinite(result):
+        raise ElectionReportError(f"{location} must be a finite number; got {value!r}")
+    return result
 
 
 def _snapshot_timestamp(path: Path) -> datetime:
@@ -139,7 +144,12 @@ def _xlsx_shared_strings(archive: zipfile.ZipFile) -> list[str]:
         payload = archive.read(XLSX_SHARED_STRINGS)
     except KeyError:
         return []
-    root = ET.fromstring(payload)
+    try:
+        root = ET.fromstring(payload)
+    except ET.ParseError as exc:
+        # Malformed or entity-bearing XML (SecLists finding SL-5): refuse the
+        # workbook like the other parts, instead of escaping as ParseError.
+        raise ElectionReportError(f"XLSX {XLSX_SHARED_STRINGS} is not well-formed XML: {exc}") from exc
     return [
         "".join(node.text or "" for node in item.iter(_xlsx_name("t")))
         for item in root.iter(_xlsx_name("si"))

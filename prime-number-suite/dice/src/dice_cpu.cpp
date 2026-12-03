@@ -9,6 +9,7 @@
 
 #include <algorithm>
 #include <cctype>
+#include <charconv>
 #include <cinttypes>
 #include <cmath>
 #include <cstdint>
@@ -19,6 +20,26 @@
 #include <vector>
 
 struct RollSpec { int N=1, M=6, K=0; }; // N dice (M faces) + K
+
+// Input limits. Every count from the command line is checked against these
+// before anything is allocated or looped over: `counts` holds one entry per
+// face, `each` one per die, and the run does count*N rolls.
+static constexpr int MAX_FACES = 1 << 20;          // 8 MiB tally
+static constexpr int MAX_DICE = 1000;              // dice per trial
+static constexpr int MAX_COUNT = 10'000'000;       // trials
+static constexpr long long MAX_ROLLS = 100'000'000; // count * dice
+
+// Strict decimal integer: the whole string, optional leading '-', in [lo, hi].
+// Replaces std::stoi, which accepts trailing text and throws on bad input.
+static bool parse_bounded_int(const std::string& s, int lo, int hi, int& out) {
+    long long value = 0;
+    const char* first = s.data();
+    const char* last = s.data() + s.size();
+    auto [end, ec] = std::from_chars(first, last, value);
+    if (ec != std::errc() || end != last || first == last || value < lo || value > hi) return false;
+    out = (int)value;
+    return true;
+}
 
 // -------- tiny JSON loader for ["primes": [...]] without dependencies -----------
 static std::vector<uint64_t> load_primes_json(const std::string& path) {
@@ -83,11 +104,15 @@ static bool parse_spec(const std::string& s, RollSpec& out){
     // formats: "d6", "1d20", "3d6+2", "4d8-1"
     int N=1, M=6, K=0;
     size_t i=0;
+    // Unsigned decimal digits only; fails instead of overflowing int.
     auto read_int = [&](int& v)->bool{
-        bool neg=false; if (i<s.size() && (s[i]=='+'||s[i]=='-')) { neg = (s[i]=='-'); ++i; }
         if (i>=s.size() || !std::isdigit((unsigned char)s[i])) return false;
-        long val=0; while(i<s.size() && std::isdigit((unsigned char)s[i])) { val = val*10 + (s[i]-'0'); ++i; }
-        v = neg? -(int)val : (int)val; return true;
+        long long val=0;
+        while(i<s.size() && std::isdigit((unsigned char)s[i])) {
+            val = val*10 + (s[i]-'0'); ++i;
+            if (val > 2147483647LL) return false;
+        }
+        v = (int)val; return true;
     };
     // optional N
     size_t save=i;
@@ -99,6 +124,7 @@ static bool parse_spec(const std::string& s, RollSpec& out){
         if (s[i]=='+'){ ++i; if (!read_int(K)) return false; }
         else if (s[i]=='-'){ ++i; int t=0; if(!read_int(t)) return false; K=-t; }
     }
+    if (i != s.size()) return false;  // nothing may follow NdM[+K|-K]
     if (N<1 || M<2) return false;
     out.N=N; out.M=M; out.K=K; return true;
 }
@@ -145,8 +171,16 @@ int main(int argc, char** argv){
     for(int i=1;i<argc;++i){
         std::string a = argv[i];
         auto need = [&](const char* flag){ if (i+1>=argc){ std::cerr<<"Missing value for "<<flag<<"\n"; std::exit(2);} return std::string(argv[++i]); };
-        if (a=="--faces") { faces = std::stoi(need("--faces")); }
-        else if (a=="--count") { count = std::stoi(need("--count")); }
+        if (a=="--faces") {
+            if (!parse_bounded_int(need("--faces"), 2, MAX_FACES, faces)) {
+                std::cerr << "--faces must be an integer from 2 to " << MAX_FACES << "\n"; return 2;
+            }
+        }
+        else if (a=="--count") {
+            if (!parse_bounded_int(need("--count"), 1, MAX_COUNT, count)) {
+                std::cerr << "--count must be an integer from 1 to " << MAX_COUNT << "\n"; return 2;
+            }
+        }
         else if (a=="--spec") { spec_str = need("--spec"); }
         else if (a=="--use-prime-seeds") { primes_path = need("--use-prime-seeds"); }
         else if (a=="--log-json") { json_log_path = need("--log-json"); }
@@ -168,8 +202,10 @@ int main(int argc, char** argv){
         if (faces <= 0) faces = 6;
         spec = RollSpec{1, faces, 0}; // roll one die per trial if --faces/--count mode
     }
-    if (faces < 2) { std::cerr<<"faces must be >= 2\n"; return 2; }
-    if (count < 1) { std::cerr<<"count must be >= 1\n"; return 2; }
+    if (faces < 2 || faces > MAX_FACES) { std::cerr<<"faces must be from 2 to "<<MAX_FACES<<"\n"; return 2; }
+    if (count < 1 || count > MAX_COUNT) { std::cerr<<"count must be from 1 to "<<MAX_COUNT<<"\n"; return 2; }
+    if (spec.N < 1 || spec.N > MAX_DICE) { std::cerr<<"dice per trial must be from 1 to "<<MAX_DICE<<"\n"; return 2; }
+    if ((long long)count * spec.N > MAX_ROLLS) { std::cerr<<"count * dice must not exceed "<<MAX_ROLLS<<"\n"; return 2; }
 
     // Load primes (optional)
     std::vector<uint64_t> primes;
@@ -206,7 +242,7 @@ int main(int argc, char** argv){
             if (seed_per_bundle && !primes.empty()) {
                 seed_from_prime(prime_at(trial_idx), trial_idx);
             }
-            int total = spec.K;
+            long long total = spec.K;  // N*M + K can exceed int
             std::vector<int> each; each.reserve(spec.N);
             for (int d=0; d<spec.N; ++d) {
                 if (seed_per_roll && !primes.empty()) {
