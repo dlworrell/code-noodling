@@ -82,10 +82,31 @@ class Response:
 Fetch = Callable[[str], Response]
 
 
+def _within_prefix(url: str, parts: urllib.parse.SplitResult) -> bool:
+    """True when ``url``'s path stays under the capture prefix it starts with.
+
+    Servers decode percent-escapes before resolving a path, so ``%2e%2e/``
+    climbs out of a prefix just as ``../`` does (SecLists finding SL-6).
+    The path is decoded once and refused if it still holds an escape (double
+    encoding such as ``%252e``), a backslash, an encoded or empty segment
+    separator, or a ``.``/``..`` segment.
+    """
+    prefix = next(p for p in CAPTURE_PREFIXES if url.startswith(p))
+    base = urllib.parse.urlsplit(prefix).path
+    raw = parts.path
+    if any(token in raw.lower() for token in ("%2f", "%5c")):
+        return False
+    decoded = urllib.parse.unquote(raw)
+    if "%" in decoded or "\\" in decoded or "\x00" in decoded or not decoded.startswith(base):
+        return False
+    segments = decoded[len(base):].split("/")
+    return all(segment not in (".", "..") for segment in segments) and "//" not in decoded
+
+
 def check_url(url: str) -> str:
     parts = urllib.parse.urlsplit(url)
-    if (parts.scheme == "https" and url.startswith(CAPTURE_PREFIXES) and ".." not in parts.path
-            and "@" not in parts.netloc):
+    if (parts.scheme == "https" and url.startswith(CAPTURE_PREFIXES) and "@" not in parts.netloc
+            and _within_prefix(url, parts)):
         return url
     if parts.scheme != "https" or parts.hostname not in ALLOWED_HOSTS:
         raise ElectionReportError(f"refusing to fetch outside the official result hosts: {url}")

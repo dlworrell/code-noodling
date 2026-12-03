@@ -1,6 +1,6 @@
 LicenseRef-AK-DOE-PublicData
 
-Status: Draft. Recorded licensing decision (owner, 2026-10-23: data from a
+Status: Adopted. Recorded licensing decision (owner, 2026-10-23: data from a
 publisher takes a LicenseRef in the King County form), applied to files by
 election-analysis/REUSE.toml (election slice, step 2).
 

@@ -6,6 +6,7 @@ TESTS = \
 	tests/spec_parsing.sh \
 	tests/determinism.sh \
 	tests/range.sh \
+	tests/limits.sh \
 	tests/chi_square.sh
 
 AM_TESTS_ENVIRONMENT = \

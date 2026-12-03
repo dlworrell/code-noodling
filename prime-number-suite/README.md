@@ -201,7 +201,5 @@ control boundary before any future automated enrollment.
   statistics need review on an installed PhysX SDK. CI cannot build or run it.
 - `physx/maya_dice.py` is guarded against running on import but must still be
   run inside Maya.
-- The dice parser accepts trailing characters after a valid spec (`2d6*` reads
-  as `2d6`). This is long-standing behavior.
 - `README.legacy.txt` is the original readme, kept for history. Its paths
   describe the old root-level layout.
