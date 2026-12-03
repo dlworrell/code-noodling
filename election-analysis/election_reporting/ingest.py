@@ -144,7 +144,12 @@ def _xlsx_shared_strings(archive: zipfile.ZipFile) -> list[str]:
         payload = archive.read(XLSX_SHARED_STRINGS)
     except KeyError:
         return []
-    root = ET.fromstring(payload)
+    try:
+        root = ET.fromstring(payload)
+    except ET.ParseError as exc:
+        # Malformed or entity-bearing XML (SecLists finding SL-5): refuse the
+        # workbook like the other parts, instead of escaping as ParseError.
+        raise ElectionReportError(f"XLSX {XLSX_SHARED_STRINGS} is not well-formed XML: {exc}") from exc
     return [
         "".join(node.text or "" for node in item.iter(_xlsx_name("t")))
         for item in root.iter(_xlsx_name("si"))
