@@ -1,0 +1,20 @@
+# SPDX-FileCopyrightText: 2026 Donovan Worrell
+#
+# SPDX-License-Identifier: Apache-2.0
+# Catalyst-File-ID: urn:uuid:b6e2c0f4-1a7d-4c39-8e55-2f9d7a0c3e18
+
+# Accepted SecLists commit-scan findings (docs/adr/ADR-0001-seclists-security-assessment-corpus.md).
+#
+# Each waiver needs every field below. An entry past its expiry date, or one
+# missing a field, is reported as an `expired-waiver` violation (Catylist Code
+# of Conduct, Law 2). A waiver covers only paths in the scope that owns them
+# (Catylist ADR-0004 rule 6). `detail` is optional and must be a substring of
+# the finding's detail text.
+#
+# [[waivers]]
+# rule = "sensitive-file"            # token | secret-assignment | weak-credential | sensitive-file
+# path = "election-analysis/tests/fixtures/*.pem"   # fnmatch pattern
+# detail = "key-store extension"
+# owner = "dlworrell"
+# reason = "public test certificate, no private key"
+# expires = 2027-06-30

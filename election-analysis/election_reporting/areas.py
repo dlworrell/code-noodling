@@ -33,6 +33,7 @@ from __future__ import annotations
 import csv
 import gzip
 import io
+import math
 import re
 import zipfile
 from collections import defaultdict
@@ -87,14 +88,26 @@ def choice_key(label: str) -> str:
 
 
 def _votes(value: str, where: str) -> int:
+    """A non-negative whole vote count, or ``ElectionReportError``.
+
+    Workbooks store counts as "1234" or as a float such as "1234.0", so both
+    are read. Integers are parsed exactly; the float path accepts only finite
+    whole numbers, so "inf" and "NaN" are refused rather than raising
+    ``OverflowError`` or ``ValueError`` from ``int()`` (SecLists finding SL-3).
+    """
     text = value.strip().replace(",", "")
     if not text:
         return 0
     try:
-        number = float(text)
-    except ValueError as exc:
-        raise ElectionReportError(f"{where}: {value!r} is not a vote count") from exc
-    if number < 0 or number != int(number):
+        number: int | float = int(text)
+    except ValueError:
+        try:
+            number = float(text)
+        except ValueError as exc:
+            raise ElectionReportError(f"{where}: {value!r} is not a vote count") from exc
+        if not math.isfinite(number) or not number.is_integer():
+            raise ElectionReportError(f"{where}: {value!r} is not a non-negative whole number")
+    if number < 0:
         raise ElectionReportError(f"{where}: {value!r} is not a non-negative whole number")
     return int(number)
 

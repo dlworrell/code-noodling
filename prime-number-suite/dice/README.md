@@ -57,16 +57,28 @@ because the unbiased Lemire sampler needs a 128-bit product.
 Without a primes file, `dice_cpu` uses a fixed built-in seed, so repeated runs
 print identical output. Invalid specs and unknown flags exit with status 2.
 
+Numbers must be plain decimal integers within these limits; anything else
+exits with status 2 before any memory is allocated:
+
+| Value | Range |
+|-------|-------|
+| faces (`--faces M`, or M in a spec) | 2 to 1,048,576 |
+| dice per trial (N in a spec) | 1 to 1,000 |
+| `--count` | 1 to 10,000,000 |
+| count × dice | at most 100,000,000 |
+
 ## Tests
 
 `make check` runs the shell tests in `tests/`:
 
 | Test | Checks |
 |------|--------|
-| `spec_parsing.sh` | `d6`, `3d6+2`, `4d8-1` succeed; malformed specs and unknown flags exit 2 |
+| `spec_parsing.sh` | `d6`, `3d6+2`, `4d8-1` succeed; malformed specs (trailing text, oversized numbers) and unknown flags exit 2 |
 | `determinism.sh` | Two runs with the same fixed seed (built-in or primes file) match |
 | `range.sh` | Every `--faces 20` roll is in 1..20 |
+| `limits.sh` | Non-numeric, out-of-range and oversized sizes exit 2 instead of crashing |
 | `chi_square.sh` | `--faces 6 --count 60000 --chi` gives p > 1e-6 (loose, to avoid flaky CI) |
 
-The parser accepts trailing characters after a valid spec (for example `2d6*`
-is read as `2d6`). That is existing behavior and is not covered as an error.
+A spec must be exactly `[N]dM[+K|-K]` with decimal numbers: trailing
+characters (for example `2d6*` or `3d6;id`) and numbers too large for an `int`
+exit with status 2.
