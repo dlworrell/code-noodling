@@ -198,6 +198,8 @@ class PublishFlowTests(unittest.TestCase):
         (self.root / "README.md").write_text("unrelated local edit\n")
 
     def run_publish(self, fake: FakeGh):
+        if not hasattr(self, "sleeps"):
+            self.sleeps: list[float] = []
         # Successful API fixtures include the separate, observed signature evidence.
         _, tree = detect_changes(self.root, "election-analysis/reports")
         fake.responses.setdefault(("GET", f"repos/{REPO}"),
@@ -222,6 +224,7 @@ class PublishFlowTests(unittest.TestCase):
             title="reports: update election result analysis",
             run_url="https://example.invalid/run/1",
             log=self.logs.append,
+            sleep=self.sleeps.append,
         )
 
     def test_detect_changes_does_not_touch_real_index(self) -> None:
@@ -623,15 +626,31 @@ class PublishFlowTests(unittest.TestCase):
         create = fake.responses[("POST", "graphql")]
         first, second = "1" * 40, "2" * 40
         staging = None
+        first_batch_attempts = 0
 
         def ref(_payload):
             return [{"ref": f"refs/heads/{STAGING}", "object": {"sha": staging}}] if staging else []
 
         def graphql(payload):
-            nonlocal staging
+            nonlocal staging, first_batch_attempts
             parent = payload["variables"]["input"]["expectedHeadOid"]
             if parent == self.base_sha:
-                staging = self.base_sha if outcome == "no-write" else first
+                first_batch_attempts += 1
+                if outcome == "missing":
+                    staging = None
+                    return RuntimeError("gh: HTTP 504")
+                if outcome == "retry-ok" and first_batch_attempts > 1:
+                    staging = first
+                    return create(payload)
+                if outcome == "late-landing" and first_batch_attempts > 1:
+                    # The timed-out original lands; the guarded retry is refused.
+                    staging = first
+                    return {"errors": [{"message": "expectedHeadOid mismatch"}]}
+                if outcome == "retry-then-other-error" and first_batch_attempts > 1:
+                    staging = self.base_sha
+                    return RuntimeError("gh: HTTP 502")
+                staging = first if outcome not in (
+                    "no-write", "missing", "retry-ok", "late-landing", "retry-then-other-error") else self.base_sha
                 return RuntimeError("gh: HTTP 504")
             if parent != staging:
                 return {"errors": [{"message": "expectedHeadOid mismatch"}]}
@@ -662,12 +681,45 @@ class PublishFlowTests(unittest.TestCase):
         created_refs = [p["ref"] for m, e, p in fake.calls if (m, e) == ("POST", f"repos/{REPO}/git/refs")]
         self.assertEqual(created_refs, [f"refs/heads/{STAGING}", f"refs/heads/{BRANCH}"])
 
-    def test_504_without_write_does_not_retry_or_publish(self) -> None:
+    def first_batch_heads(self, fake: FakeGh) -> list[str]:
+        inputs = [p["variables"]["input"] for _, e, p in fake.calls if e == "graphql"]
+        return [i["expectedHeadOid"] for i in inputs]
+
+    def test_504_without_write_retries_with_the_same_expected_head(self) -> None:
+        fake = self.gateway_timeout_fake("retry-ok")
+        with mock.patch("election_reporting.ci.publish_reports.MAX_BATCH_BYTES", 4):
+            self.assertEqual(self.run_publish(fake), "https://pr/2")
+        self.assertEqual(self.first_batch_heads(fake), [self.base_sha, self.base_sha, "1" * 40])
+        self.assertEqual(self.sleeps, [15.0])
+        self.assertTrue(any("retry 1/3" in line for line in self.logs))
+
+    def test_504_without_write_stops_after_bounded_retries(self) -> None:
         fake = self.gateway_timeout_fake("no-write")
         with mock.patch("election_reporting.ci.publish_reports.MAX_BATCH_BYTES", 4), \
                 self.assertRaisesRegex(PublishError, "HTTP 504"):
             self.run_publish(fake)
-        self.assert_504_did_not_publish(fake)
+        self.assertEqual(self.first_batch_heads(fake), [self.base_sha] * 4)
+        self.assertEqual(self.sleeps, [15.0, 30.0, 60.0])
+        self.assert_504_did_not_publish(fake, attempts=4)
+
+    def test_late_landing_write_is_recovered_not_duplicated(self) -> None:
+        fake = self.gateway_timeout_fake("late-landing")
+        with mock.patch("election_reporting.ci.publish_reports.MAX_BATCH_BYTES", 4):
+            self.assertEqual(self.run_publish(fake), "https://pr/2")
+        self.assertEqual(self.first_batch_heads(fake), [self.base_sha, self.base_sha, "1" * 40])
+        self.assertTrue(any("Recovered verified commit " + "1" * 40 in line for line in self.logs))
+
+    def test_504_with_unreadable_staging_or_other_retry_error_does_not_publish(self) -> None:
+        for outcome, attempts, message in (("missing", 1, "HTTP 504"), ("retry-then-other-error", 2, "HTTP 502")):
+            with self.subTest(outcome=outcome):
+                run_git(self.root, "restore", ".")
+                (self.root / "election-analysis/reports/edt/new.bin").unlink(missing_ok=True)
+                self.sleeps = []
+                fake = self.gateway_timeout_fake(outcome)
+                with mock.patch("election_reporting.ci.publish_reports.MAX_BATCH_BYTES", 4), \
+                        self.assertRaisesRegex(PublishError, message):
+                    self.run_publish(fake)
+                self.assert_504_did_not_publish(fake, attempts=attempts)
 
     def test_504_with_mismatched_remote_commit_does_not_publish(self) -> None:
         for outcome in ("wrong-tree", "wrong-parent", "unsigned"):
@@ -682,10 +734,10 @@ class PublishFlowTests(unittest.TestCase):
                     self.run_publish(fake)
                 self.assert_504_did_not_publish(fake)
 
-    def assert_504_did_not_publish(self, fake: FakeGh) -> None:
+    def assert_504_did_not_publish(self, fake: FakeGh, attempts: int = 1) -> None:
         writes = [(m, e, p) for m, e, p in fake.calls if m != "GET"]
         self.assertEqual([(m, e) for m, e, _ in writes],
-                         [("POST", f"repos/{REPO}/git/refs"), ("POST", "graphql")])
+                         [("POST", f"repos/{REPO}/git/refs")] + [("POST", "graphql")] * attempts)
         self.assertEqual(writes[0][2]["ref"], f"refs/heads/{STAGING}")
 
     def test_b5_large_change_is_published_as_a_verified_chain(self) -> None:
