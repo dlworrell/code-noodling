@@ -12,13 +12,14 @@ must be refused with ElectionReportError, never another exception.
 
 SL-3 areas._votes refuses non-finite and fractional counts, and reads large
      integers exactly.
+SL-4 ingest._parse_float refuses non-finite numbers.
 """
 
 from __future__ import annotations
 
 import unittest
 
-from election_reporting import areas
+from election_reporting import areas, ingest
 from election_reporting.model import ElectionReportError
 
 
@@ -35,6 +36,19 @@ class AreaVoteCountTests(unittest.TestCase):
         self.assertEqual(areas._votes("1,234", "row 2"), 1234)
         self.assertEqual(areas._votes("1234.0", "row 2"), 1234)
         self.assertEqual(areas._votes("12345678901234567891", "row 2"), 12345678901234567891)
+
+
+class FiniteFloatTests(unittest.TestCase):
+    """SL-4."""
+
+    def test_non_finite_numbers_are_refused(self):
+        for value in ("inf", "-inf", "Infinity", "-Infinity", "NaN", "nan", "1e309"):
+            with self.subTest(value=value), self.assertRaises(ElectionReportError):
+                ingest._parse_float(value, "Contest Order")
+
+    def test_finite_numbers_are_read(self):
+        self.assertEqual(ingest._parse_float(" 2.5 ", "Contest Order"), 2.5)
+        self.assertEqual(ingest._parse_float("-3", "Contest Order"), -3.0)
 
 
 if __name__ == "__main__":

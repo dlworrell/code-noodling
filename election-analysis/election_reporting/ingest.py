@@ -9,6 +9,7 @@ import csv
 import json
 import hashlib
 import io
+import math
 import posixpath
 import re
 import xml.etree.ElementTree as ET
@@ -108,10 +109,14 @@ def _parse_optional_int(value: str, location: str) -> int | None:
 
 
 def _parse_float(value: str, location: str) -> float:
+    """A finite number; "inf", "Infinity" and "NaN" are refused (SecLists finding SL-4)."""
     try:
-        return float(value.strip())
+        result = float(value.strip())
     except ValueError as exc:
         raise ElectionReportError(f"{location} must be numeric; got {value!r}") from exc
+    if not math.isfinite(result):
+        raise ElectionReportError(f"{location} must be a finite number; got {value!r}")
+    return result
 
 
 def _snapshot_timestamp(path: Path) -> datetime:
