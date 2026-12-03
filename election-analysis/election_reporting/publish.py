@@ -101,12 +101,14 @@ def _source_coverage_text(analysis: ElectionAnalysis) -> str:
     publication_range = f"{publications[0]} to {publications[-1]}" if publications else "unknown"
     age_range = f"{min(ages):.1f} to {max(ages):.1f} hours at information time" if ages else "unknown"
     missing_sources = analysis.coverage_summary.get("configured_sources_without_snapshots", [])
+    withheld = analysis.coverage_summary.get("withheld_contests", [])
     return (f"Source publication range: {publication_range}; known source-age range: {age_range}. "
             f"Unknown source age: {sum(f.get('source_age_hours') is None for f in facts)} contest record(s); "
             f"unknown count-update time: {sum(not f.get('count_updated_at') for f in facts)}; "
             f"incomplete/unverified coverage: {sum(f.get('coverage_complete') is not True for f in facts)}. "
             f"Configured sources without snapshots: {', '.join(missing_sources) or 'none'}. "
-            "Retrieval and report generation times do not advance a source's count clock.")
+            "Retrieval and report generation times do not advance a source's count clock."
+            + (" Coverage findings: " + " ".join(entry["finding"] for entry in withheld) if withheld else ""))
 
 
 def _source_context(race: RaceAnalysis) -> str:

@@ -15,6 +15,7 @@ import unittest
 import zipfile
 from datetime import date, datetime
 from pathlib import Path
+from unittest.mock import patch
 from xml.sax.saxutils import escape
 from zoneinfo import ZoneInfo
 
@@ -36,6 +37,8 @@ STATE_SENATE = FILES + "State%20Senator%20FINAL.xlsx"
 REFERENDUM = FILES + "State%20Referendum%20FINAL.xlsx"
 CG2 = FILES + "Nov26%20CG2%201st%20Choices.xlsx"
 CVR = FILES + "Nov26%20CVR%20Export%201.xlsx"
+ARCHIVED_GENERAL = (Path(__file__).resolve().parents[1]
+                    / "data/elections/maine/2026-11-03/raw/maine/2026-11-24-1621.zip")
 
 
 def column(index: int) -> str:
@@ -278,6 +281,50 @@ class MaineWorkbookTests(unittest.TestCase):
         self.assertEqual(problems, [])
         self.assertEqual(sorted(contests), ["County Commissioner - Androscoggin District 2", "County Commissioner - York District 2"])
 
+    def test_archived_2026_general_workbooks_reconcile(self) -> None:
+        with zipfile.ZipFile(ARCHIVED_GENERAL) as sources:
+            senate, problems = parse(sources.read("01-US_Senate_-_FINAL.xlsx"), "U.S. Senate")
+            self.assertEqual(problems, [])
+            contest = senate["U.S. Senate"]
+            self.assertEqual([choice[0] for choice in contest.choices],
+                             ["Collins, Susan M.", "Jackson, Troy D.", "Write-in"])
+            self.assertEqual([sum(row[1][index] for row in contest.rows) for index in range(3)],
+                             [338596, 379629, 527])
+            self.assertEqual(sum(row[3] for row in contest.rows), 731486)
+            self.assertIn(("OXF", [466, 309, 0], 19, 794), contest.rows)
+            for name, filename, expected in (
+                ("Franklin", "16-Franklin_County_Referendum_0.xlsx", [3556, 10985]),
+                ("Penobscot", "17-Penobscot_County_Referendum_0.xlsx", [32527, 32596]),
+                ("Washington", "18-Washington_County_Referendum_0.xlsx", [4299, 8998]),
+                ("York", "19-York_County_Referendum_0.xlsx", [35338, 74127]),
+            ):
+                with self.subTest(county=name):
+                    label = f"{name} County Referendum"
+                    contests, problems = parse(sources.read(filename), label)
+                    self.assertEqual(problems, [])
+                    contest = contests[f"{label} - {name}"]
+                    self.assertEqual([choice[0] for choice in contest.choices], ["YES", "NO"])
+                    self.assertEqual([sum(row[1][index] for row in contest.rows) for index in range(2)],
+                                     expected)
+
+    def test_missing_county_is_not_inferred_from_adjacency_alone(self) -> None:
+        rows = [
+            ["COUNTY", "MUNICIPALITY", "A, One", "B, Two", "BLANK", "TBC"],
+            ["OXF", "Paris", 5, 6, 1, 12],
+            ["", "Woodstock/Milton Twp", 2, 3, 0, 5],
+            ["", "OXF Total", 7, 9, 1, 17],
+            ["", "Statewide Total", 8, 9, 1, 18],
+        ]
+        contests, problems = parse(workbook(rows), "U.S. Senate")
+        self.assertFalse(contests)
+        self.assertEqual(len(problems), 1)
+        self.assertIn("column 3 sums to 7 but the total row says 8", problems[0])
+        rows[3] = ["", "OXF Total", 8, 8, 1, 17]
+        rows[4] = ["", "Statewide Total", 7, 9, 1, 17]
+        contests, problems = parse(workbook(rows), "U.S. Senate")
+        self.assertFalse(contests)
+        self.assertTrue(problems)
+
     def test_conversion_keeps_uocava_statewide_only(self) -> None:
         contests, _ = parse(SENATOR_XLSX, "United States Senator")
         places = maine.resolve_places(("Androscoggin", "York"), False)
@@ -348,6 +395,70 @@ class MaineFetchTests(unittest.TestCase):
             again = fetch_snapshots(config, maine_web(), now, log=lambda _: None)
             self.assertEqual(again.added, [])
             self.assertEqual(election, (directory / "election.toml").read_text())
+
+    def test_same_workbooks_append_corrected_normalization_without_rewriting_history(self) -> None:
+        offices = {
+            "01-US_Senate_-_FINAL.xlsx": "U.S. Senate",
+            "16-Franklin_County_Referendum_0.xlsx": "Franklin County Referendum",
+            "17-Penobscot_County_Referendum_0.xlsx": "Penobscot County Referendum",
+            "18-Washington_County_Referendum_0.xlsx": "Washington County Referendum",
+            "19-York_County_Referendum_0.xlsx": "York County Referendum",
+        }
+        links = []
+        responses = {}
+        with zipfile.ZipFile(ARCHIVED_GENERAL) as archive:
+            manifest = archive.read("SOURCES.txt").decode().splitlines()[1:]
+            for filename, label in offices.items():
+                url, modified, _ = manifest[int(filename[:2]) - 1].split("\t")
+                links.append(maine.Link(url, label, False))
+                responses[url] = Response(url, archive.read(filename), {"last-modified": modified})
+
+        parse_unchanged_workbook = maine.parse_workbook
+
+        def old_normalization(raw, *, label, rcv, url):
+            # Model the prior observed normalization while keeping the same
+            # downloaded bytes and all watcher recording logic.
+            if label == "U.S. Senate":
+                return [], ["prior parser omitted Senate"]
+            parsed, problems = parse_unchanged_workbook(raw, label=label, rcv=rcv, url=url)
+            for contest in parsed:
+                title = label.replace("Referendum", "Question")
+                contest.choices = [(title if name == "YES" else name, party, write_in)
+                                   for name, party, write_in in contest.choices]
+            return parsed, problems
+
+        now = datetime(2026, 11, 24, 20, 7, tzinfo=EASTERN)
+        with tempfile.TemporaryDirectory() as tmp, patch.object(maine, "discover", return_value=maine.Discovery(links, [])):
+            config = load_watch_settings(write_watch(Path(tmp))).watches[0]
+            web = FakeWeb(responses)
+            with patch.object(maine, "parse_workbook", side_effect=old_normalization):
+                before = fetch_snapshots(config, web, now, force=True, log=lambda _: None)
+            directory = config.elections_root / "2026-11-03"
+            old = next(record for record in before.added if record.place == "maine")
+            original = (directory / old.input).read_bytes()
+            self.assertNotIn(b"U.S. Senate", original)
+            self.assertIn(b"York County Question", original)
+            after = fetch_snapshots(config, web, now, force=True, log=lambda _: None)
+            self.assertEqual(after.errors, [])
+            new = next(record for record in after.added if record.place == "maine")
+            self.assertNotEqual(old.input_sha256, new.input_sha256)
+            self.assertEqual(old.raw_sha256, new.raw_sha256)
+            self.assertEqual(old.source_timestamp, new.source_timestamp)
+            self.assertGreater(new.snapshot, old.snapshot)
+            self.assertEqual((directory / old.input).read_bytes(), original)
+            recovered = read_rows((directory / new.input).read_text())
+            self.assertEqual(votes(recovered, "U.S. Senate")["Collins, Susan M."], 338596)
+            for county, expected in (
+                ("Franklin", {"YES": 3556, "NO": 10985}),
+                ("Penobscot", {"YES": 32527, "NO": 32596}),
+                ("Washington", {"YES": 4299, "NO": 8998}),
+                ("York", {"YES": 35338, "NO": 74127}),
+            ):
+                self.assertEqual(votes(recovered, f"{county} County Referendum - {county}"), expected)
+            election = (directory / "election.toml").read_text()
+            self.assertIn('contest_id = "u-s-senate"\nrule = "rcv"', election)
+            repeat = fetch_snapshots(config, web, now, force=True, log=lambda _: None)
+            self.assertEqual(repeat.added, [])
 
     def test_nothing_posted_yet(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

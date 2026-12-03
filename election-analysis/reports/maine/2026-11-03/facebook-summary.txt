@@ -1,0 +1,31 @@
+🗳️ ELECTION RESULTS — FORECASTS WITHHELD
+
+2026 General Election (November 3, 2026)
+Results status not recorded. 280 contests, latest source update 2026-11-24T21:21:52+00:00. No forecasts are published for this report; the margins below are counts, not predictions.
+
+CLOSEST RACES (CURRENT COUNT)
+• Penobscot County Referendum - Penobscot: NO leads Penobscot County Question by 69 votes (0.1% of 65,123 votes counted).
+• County Commissioner - Kennebec District 2: Madore, Noel leads Pietroski, Joseph J. by 45 votes (0.2% of 22,789 votes counted).
+• Sheriff - Oxford: Holland, Timothy leads Wainwright, Christopher R. by 70 votes (0.2% of 28,944 votes counted).
+• State Senate District 18: Bosworth, Elizabeth D. leads Andrews, John E. by 53 votes (0.3% of 20,773 votes counted).
+• Representative to the Legislature District 96: Clement, Kerryl Lee leads Jensen, Luke Dylan by 24 votes (0.5% of 4,440 votes counted).
+• County Commissioner - Somerset District 4: Johnson, Cyprien J. leads Alsop, John D. by 32 votes (0.8% of 3,834 votes counted).
+
+WHY FORECASTS ARE WITHHELD
+Forecasts are switched off for this report (report mode: descriptive); even a contest that passed every check below would show counts only.
+• 280 contest(s): the contest has not been matched to a reviewed contest list.
+• 280 contest(s): the count time is unknown or more than 48 hours old.
+• 280 contest(s): the file covers only part of the contest, or its scope is unreviewed.
+• 280 contest(s): the office's winning rule has not been reviewed.
+• Other reasons are listed on each race in the full report.
+
+ABOUT THIS DATA
+Report mode: descriptive. Forecast target: none. Information time: unknown. Election lifecycle: unknown. Experimental and uncalibrated. A versioned evidence gate checks lifecycle, source freshness, coverage, provenance, contest identity, rules and remaining-pool basis. No held-out calibration has validated predictive accuracy. Source publication range: 2026-11-23T17:31:11+00:00 to 2026-11-24T21:21:52+00:00; known source-age range: unknown. Unknown source age: 651 contest record(s); unknown count-update time: 651; incomplete/unverified coverage: 651. Configured sources without snapshots: none. Retrieval and report generation times do not advance a source's count clock.
+Latest input label: 2026-11-24T16:21; individual sources may be older.
+Lifecycle: unknown; tabulation stage: unknown.
+Reviewed 651 source representations of contests; overlapping jurisdictions may appear separately. Unestimated probabilities are not numerical zero; no numerical risk ranking is published.
+
+Descriptive counts retain their source limits; this is not an official result, a race call, or a validated forecast. Recount and litigation probabilities are unestimated.
+
+Full race-by-race report and methodology:
+https://github.com/dlworrell/code-noodling/blob/main/election-analysis/reports/maine/2026-11-03/election-analysis.md

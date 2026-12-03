@@ -5,6 +5,7 @@
 
 from __future__ import annotations
 
+import json
 import math
 from collections import Counter
 from dataclasses import replace
@@ -22,6 +23,7 @@ from .model import (
     ElectionConfig,
     ElectionReportError,
     RaceAnalysis,
+    ResultStatus,
     RiskAssessment,
     Snapshot,
     SourceConfig,
@@ -594,10 +596,63 @@ def _scope_status(source: SourceConfig, contest: ContestResult) -> tuple[bool, s
     return True, "This source is treated as controlling for the reported contest."
 
 
+def _election_status_for_report(config: ElectionConfig) -> ResultStatus:
+    """Do not disclose lifecycle evidence before an explicit replay clock."""
+    status = config.election_status
+    if (config.information_time is not None and status.evidence_as_of is not None
+            and status.evidence_as_of > config.information_time):
+        return ResultStatus()
+    return status
+
+
 def _overall_risk(decisions: tuple[DecisionAnalysis, ...]) -> str:
     if not decisions:
         return "not_applicable"
     return max((decision.risk.level for decision in decisions), key=RISK_ORDER.get)
+
+
+# #300: bind the archived Sheriff block's disposition to the source bytes,
+# not its filename, the publication clock, or any inferred row geography.
+_MAINE_SHERIFF_HASH = "654bc869fe0aa465c088528200803e557ab4dfb9cb646cbabf34382cacbd4894"
+_MAINE_SHERIFF_BLOCK_FINDING = "Sheriff (Sheriff) block 1: column 3 sums to 30,928 but the total row says 39,406"
+_MAINE_SHERIFF_ANDROSCOGGIN_FINDING = (
+    "Androscoggin County Sheriff results were withheld: the labeled rows plus the statewide UOCAVA "
+    "row sum to 30,928 votes, below the printed AND total of 39,406. "
+    "Unlabeled row 4 contains the exact difference (8,478 votes, 2,093 blank and 10,571 ballots), "
+    "but has neither county nor municipality labels. Its geography is unverified; it was not assigned "
+    "or included in report counts."
+)
+
+
+def _scope_maine_sheriff_findings(contest: ContestResult, facts: dict) -> None:
+    """Remove only the confirmed Androscoggin diagnostic from surviving Sheriff rows."""
+    if (facts.get("workbook_sha256") != _MAINE_SHERIFF_HASH
+            or not contest.name.startswith("Sheriff - ")
+            or contest.contest_id == "sheriff-androscoggin"):
+        return
+    findings = facts.get("coverage_findings")
+    if isinstance(findings, list) and _MAINE_SHERIFF_BLOCK_FINDING in findings:
+        facts["coverage_findings"] = [
+            entry for entry in findings if entry != _MAINE_SHERIFF_BLOCK_FINDING
+        ] or ["Workbook block reconciled; complete election coverage has not been reviewed."]
+
+
+def _withheld_maine_sheriff_contests(coverage: dict) -> list[dict]:
+    """Surface the scoped failure even though the affected race has no row."""
+    observations = (coverage.get("maine") or {}).get("workbook_observations") or []
+    for observation in observations:
+        findings = observation.get("findings")
+        if (observation.get("sha256") == _MAINE_SHERIFF_HASH and isinstance(findings, list)
+                and _MAINE_SHERIFF_BLOCK_FINDING in findings):
+            return [{
+                "contest_id": "sheriff-androscoggin",
+                "source_ids": ["maine", "androscoggin-county"],
+                "workbook_sha256": _MAINE_SHERIFF_HASH,
+                "source_url": observation.get("url"),
+                "status": "withheld_unreconciled_source",
+                "finding": _MAINE_SHERIFF_ANDROSCOGGIN_FINDING,
+            }]
+    return []
 
 
 def analyze_election(config: ElectionConfig) -> ElectionAnalysis:
@@ -669,6 +724,7 @@ def analyze_election(config: ElectionConfig) -> ElectionAnalysis:
         else:
             scope_note = scope_note + " Unreviewed identity and jurisdiction coverage; descriptive source record only."
         facts = source_facts(latest, contest, config.information_time)
+        _scope_maine_sheriff_findings(contest, facts)
         if latest is not source_history[-1]:
             facts["coverage_complete"] = False
             facts["coverage_findings"] = ["Contest omitted from the latest source; last-known descriptive version retained."]
@@ -823,6 +879,17 @@ def analyze_election(config: ElectionConfig) -> ElectionAnalysis:
     from .areas import analyze_areas
 
     race_tuple = tuple(races)
+    watcher_coverage = {}
+    if config.directory and (ledger_path := config.directory / "SOURCES.json").exists():
+        watcher_coverage = json.loads(ledger_path.read_text()).get("coverage") or {}
+    coverage_summary = {
+        "configured_sources_without_snapshots": [s.source_id for s in config.sources if not history_map[s.source_id]],
+        "watcher_coverage": watcher_coverage,
+        "missing_or_incomplete": sum(not r.evidence["source"].get("coverage_complete") for r in race_tuple),
+        "status": "explicit_per_contest; missing sources never imply zero risk",
+    }
+    if withheld := _withheld_maine_sheriff_contests(watcher_coverage):
+        coverage_summary["withheld_contests"] = withheld
     return ElectionAnalysis(
         official_versions=load_versions(config),
         title=config.title,
@@ -835,13 +902,10 @@ def analyze_election(config: ElectionConfig) -> ElectionAnalysis:
         report_mode=config.report_mode,
         forecast_target=config.forecast_target,
         information_time=config.information_time.isoformat() if config.information_time else None,
-        election_status=config.election_status,
+        election_status=_election_status_for_report(config),
         generated_at=datetime.now(timezone.utc).isoformat(timespec="seconds"),
         source_summary=summarize_sources(race_tuple),
-        coverage_summary={"configured_sources_without_snapshots": [s.source_id for s in config.sources if not history_map[s.source_id]],
-                          "watcher_coverage": __import__("json").loads((config.directory/"SOURCES.json").read_text()).get("coverage", {}) if config.directory and (config.directory/"SOURCES.json").exists() else {},
-                          "missing_or_incomplete": sum(not r.evidence["source"].get("coverage_complete") for r in race_tuple),
-                          "status": "explicit_per_contest; missing sources never imply zero risk"},
+        coverage_summary=coverage_summary,
     )
 
 

@@ -396,6 +396,27 @@ every_minutes = 1440
 Every workbook of the 2024 general election (14 files, 262 contests) and the
 2026 primary (29 files, 418 contests) parses and reconciles to its totals.
 
+For the 2026 general election, the archived November 24 Maine workbook bundle
+(SHA-256 `8d0dc52d584a5677acfaf359d7709dc9845e39070f5af7098f6838f7f4fdb5e8`)
+is regression evidence. In the U.S. Senate workbook (SHA-256
+`d2bdced144e80007dd32ed19ac206469d367b2fbec19cb56cedba3467fe80101`), the
+Woodstock/Milton Twp municipality row has a blank county cell. For U.S. Senate
+workbooks, the parser attributes a row like this only when adjacent explicitly coded rows and the
+following labeled county subtotal reconcile in every numeric column.
+The workbook's overall total still has to reconcile separately. The office label
+`U.S. Senate` uses the same federal RCV rule as `United States Senator`. In county
+referendum workbooks, an explicit YES or NO takes precedence over a question
+title stacked in the same choice column.
+
+After the parser fix lands on `dev-daily`, rerun **Election Source Watch** and
+review its source snapshot PR before merging. When the upstream bytes are
+unchanged but the normalized output changes, the watcher appends a uniquely
+named CSV and keeps earlier snapshots and raw evidence. It retains the
+original source publication timestamp: this is a normalization correction,
+not a new vote count. Confirm the new snapshots against the workbook totals
+before merging the regenerated **Election Result Reports** PR. This correction
+does not waive coverage or ballot-count reconciliation for other findings.
+
 Locally:
 
 ```bash
