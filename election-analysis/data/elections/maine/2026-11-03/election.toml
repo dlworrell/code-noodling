@@ -219,3 +219,7 @@ rule = "rcv"
 [[contest_rules]]
 contest_id = "representative-to-congress-district-2"
 rule = "rcv"
+
+[[contest_rules]]
+contest_id = "u-s-senate"
+rule = "rcv"
