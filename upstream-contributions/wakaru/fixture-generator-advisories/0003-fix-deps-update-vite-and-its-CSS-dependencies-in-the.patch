@@ -1,0 +1,112 @@
+From 65ccf10438c7a1f8576afbe355aa4ecfdf6781c4 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Fri, 4 Dec 2026 00:19:53 +0000
+Subject: [PATCH 3/3] fix(deps): update vite and its CSS dependencies in the
+ Vite fixture generator
+
+npm audit reported four high-severity packages in
+crates/core/tests/bundles/vite-gen/package-lock.json. All are fixed
+within the existing ranges, so only the lockfile changes:
+
+- vite 6.3.5 -> 6.4.6 (GHSA-4w7w-66w2-5vf9, GHSA-587h-7wmj-h5pm,
+  GHSA-698v-4r3x-3vcv, GHSA-93m4-6634-74q7, GHSA-9jrq-w75r-8gcw,
+  GHSA-fx2h-pf6j-xcff, GHSA-g4jq-h2w9-997c, GHSA-jqfw-vq24-v9c3,
+  GHSA-p9ff-h696-f583, GHSA-r825-w8mm-5pxw, GHSA-rq7h-c2jc-7f22,
+  GHSA-v6wh-96g9-6wx3)
+- postcss 8.5.14 -> 8.5.34 (GHSA-fxqj-rqcc-2cmp, GHSA-r28c-9q8g-f849)
+- nanoid 3.3.12 -> 3.3.20 (GHSA-28wg-ghj8-5hjv, GHSA-2v37-7h3g-55p8)
+- source-map-js 1.2.1 -> 1.3.0 (GHSA-68fv-2mgg-jv7q)
+
+`npm audit` now reports no vulnerabilities, and `bash generate.sh`
+reproduces dist/es and dist/es-min byte for byte.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01J5U3mrnD83y7gHWSnFNh8N
+---
+ .../tests/bundles/vite-gen/package-lock.json  | 31 +++++++++----------
+ 1 file changed, 15 insertions(+), 16 deletions(-)
+
+diff --git a/crates/core/tests/bundles/vite-gen/package-lock.json b/crates/core/tests/bundles/vite-gen/package-lock.json
+index a48a5c4..4ce4ac7 100644
+--- a/crates/core/tests/bundles/vite-gen/package-lock.json
++++ b/crates/core/tests/bundles/vite-gen/package-lock.json
+@@ -883,9 +883,9 @@
+       }
+     },
+     "node_modules/nanoid": {
+-      "version": "3.3.12",
+-      "resolved": "https://registry.npmjs.org/nanoid/-/nanoid-3.3.12.tgz",
+-      "integrity": "sha512-ZB9RH/39qpq5Vu6Y+NmUaFhQR6pp+M2Xt76XBnEwDaGcVAqhlvxrl3B2bKS5D3NH3QR76v3aSrKaF/Kiy7lEtQ==",
++      "version": "3.3.20",
++      "resolved": "https://registry.npmjs.org/nanoid/-/nanoid-3.3.20.tgz",
++      "integrity": "sha512-uKdg2G3GNCKQn9byYOpxbGqrT2fGO5KRt5J/8b3pok8rT6qxGWF6hxMyJiEYtAf+FVyYuD9hRaDqX5uPFYJ4ZQ==",
+       "dev": true,
+       "funding": [
+         {
+@@ -914,7 +914,6 @@
+       "integrity": "sha512-QP88BAKvMam/3NxH6vj2o21R6MjxZUAd6nlwAS/pnGvN9IVLocLHxGYIzFhg6fUQ+5th6P4dv4eW9jX3DSIj7A==",
+       "dev": true,
+       "license": "MIT",
+-      "peer": true,
+       "engines": {
+         "node": ">=12"
+       },
+@@ -923,9 +922,9 @@
+       }
+     },
+     "node_modules/postcss": {
+-      "version": "8.5.14",
+-      "resolved": "https://registry.npmjs.org/postcss/-/postcss-8.5.14.tgz",
+-      "integrity": "sha512-SoSL4+OSEtR99LHFZQiJLkT59C5B1amGO1NzTwj7TT1qCUgUO6hxOvzkOYxD+vMrXBM3XJIKzokoERdqQq/Zmg==",
++      "version": "8.5.34",
++      "resolved": "https://registry.npmjs.org/postcss/-/postcss-8.5.34.tgz",
++      "integrity": "sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==",
+       "dev": true,
+       "funding": [
+         {
+@@ -943,9 +942,9 @@
+       ],
+       "license": "MIT",
+       "dependencies": {
+-        "nanoid": "^3.3.11",
++        "nanoid": "^3.3.20",
+         "picocolors": "^1.1.1",
+-        "source-map-js": "^1.2.1"
++        "source-map-js": "^1.2.4"
+       },
+       "engines": {
+         "node": "^10 || ^12 || >=14"
+@@ -997,13 +996,13 @@
+       }
+     },
+     "node_modules/source-map-js": {
+-      "version": "1.2.1",
+-      "resolved": "https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.1.tgz",
+-      "integrity": "sha512-UXWMKhLOwVKb728IUtQPXxfYU+usdybtUrK/8uGE8CQMvrhOpwvzDBwj0QhSL7MQc7vIsISBG8VQ8+IDQxpfQA==",
++      "version": "1.3.0",
++      "resolved": "https://registry.npmjs.org/source-map-js/-/source-map-js-1.3.0.tgz",
++      "integrity": "sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==",
+       "dev": true,
+       "license": "BSD-3-Clause",
+       "engines": {
+-        "node": ">=0.10.0"
++        "node": ">=6.0.0"
+       }
+     },
+     "node_modules/tinyglobby": {
+@@ -1024,9 +1023,9 @@
+       }
+     },
+     "node_modules/vite": {
+-      "version": "6.3.5",
+-      "resolved": "https://registry.npmjs.org/vite/-/vite-6.3.5.tgz",
+-      "integrity": "sha512-cZn6NDFE7wdTpINgs++ZJ4N49W2vRp8LCKrn3Ob1kYNtOo21vfDoaV5GzBfLU4MovSAB8uNRm4jgzVQZ+mBzPQ==",
++      "version": "6.4.6",
++      "resolved": "https://registry.npmjs.org/vite/-/vite-6.4.6.tgz",
++      "integrity": "sha512-RtsraAwEG68idOA6iUOoIpOlcSKROnf815aIq9qHTSrDNpLoBrBa12suyfcEd8qn0xwOVQI1Yhm1GbmTjF600A==",
+       "dev": true,
+       "license": "MIT",
+       "dependencies": {
+-- 
+2.43.0
+
