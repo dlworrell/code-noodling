@@ -115,11 +115,16 @@ int main(void) {
     assert(verify(bad_kind, 1, 0, 0, 0, &failed) == EINVAL && failed == 0);
     crypto_mixed_node null_ecpp[1] = {{CRYPTO_MIXED_ECPP, -1, NULL, NULL}};
     assert(verify(null_ecpp, 1, 0, 0, 0, &failed) == EINVAL && failed == 0);
+    /* errno is cleared before every call, so each assert shows that call set
+     * EINVAL itself rather than reading a value left by the previous one. */
     failed = 5;
     errno = 0;
     assert(crypto_mixed_verify(NULL, 1, 0, 0, 0, &failed) == -1 && errno == EINVAL);
+    errno = 0;
     assert(crypto_mixed_verify(graph_a, 0, 0, 0, 0, &failed) == -1 && errno == EINVAL);
+    errno = 0;
     assert(crypto_mixed_verify(graph_a, 2, 2, 0, 0, &failed) == -1 && errno == EINVAL);
+    errno = 0;
     assert(crypto_mixed_verify(graph_a, CRYPTO_MIXED_MAX_NODES + 1u, 0, 0, 0, &failed) == -1 &&
            errno == EINVAL);
     assert(failed == 5);
