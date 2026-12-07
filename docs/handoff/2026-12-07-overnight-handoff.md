@@ -1,0 +1,252 @@
+# Overnight handoff: 2026-12-07
+
+Written at about 08:00 UTC on 2026-12-07 by the Claude Code cloud session that has worked on the owner's repositories since 2026-12-03. The owner has gone to bed. These notes are for whoever comes next, human or agent. They assume you know nothing about the work so far.
+
+The same text is in Notion, as a private page titled "Overnight handoff 2026-12-07: llm.asm K80 port and repo stewardship".
+
+---
+
+## 1. The job
+
+The owner is `dlworrell` on GitHub. The standing instruction, in their words: *"Using coding agents to monitor and resolve problems across various project repos: iterate until all are resolved and merged back into main. Commit, push, whatever it takes."*
+
+- **Repositories in scope:**
+  - `dlworrell/aes`
+  - `dlworrell/aems`
+  - `dlworrell/atarix`
+  - `dlworrell/evo`
+  - `dlworrell/code-noodling`
+  - `dlworrell/llm.asm`, a fork of `alesha-pro/llm.asm`
+- **Third-party components are forked.** Fixes for them are prepared on branches of the forks. **The owner submits every upstream PR.** Agents never open PRs, issues or comments on upstream projects.
+- **The main project is the Tesla K80 port of llm.asm.** The K80 is NVIDIA Kepler GK210, `sm_37`. This is where nearly all the recent work went.
+
+### Rules carried forward
+
+Follow these. They come from the owner, or from checks in this environment.
+
+1. **The owner does the merging on `llm.asm`.** Agents open PRs and get them green, then tell the owner the PR is final. Never merge one yourself.
+2. **Never merge a bot's PR** (`catylist-ring-0[bot]`, `dependabot[bot]`), in any repository.
+3. **No force-push.** It is blocked. Undo mistakes with revert commits, and fix conflicts with a merge.
+4. **Never skip or disable a test.** No empty commits, and never close and reopen a PR to restart CI.
+5. **The hardware gate** (`00-engine/PORTING_SM37.md` §6): no K80 may be powered or loaded until the owner's build plan clears it. It is **not cleared**. Any kit or script must enforce it.
+6. **Never publish or upload the K80 live ISO** (`k80-live.iso`). It contains NVIDIA's driver and CUDA runtime. That means no CI artifacts of the image and no Dropbox copy.
+7. **Never commit NVIDIA's code**, or a Ghidra project that contains it.
+   - Disassembling NVIDIA's closed binaries is an **open decision for the owner** (see §6). The recommendation is no, because NVIDIA's licences forbid reverse engineering.
+8. **Do not run NVIDIA's `.run` installer.** The session's permission check refused it, and that must not be worked around. Debian's `nvidia-tesla-470` packages are used instead.
+9. **Privacy.** Never put the owner's name, email or project details into requests to outside services.
+10. **Dropbox.** After each merged K80 PR, add a new dated backup folder (see §4). Never change or delete an earlier backup. The owner already authorized this routine refresh. Any other Dropbox change needs their explicit OK.
+11. **Commit trailers.** End every commit message with:
+    ```
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: <the session URL of the agent doing the work>
+    ```
+    End every PR body with `🤖 Generated with [Claude Code](https://claude.com/claude-code)`, a blank line, then the session URL. Never put a model ID in commits or PRs.
+12. **The `llm.asm` PR template** (`.github/PULL_REQUEST_TEMPLATE.md`) has three sections:
+    - `## Summary`;
+    - ``## Policy Check (`One PR = One Feature`)``, with four checkboxes: Single scope, Linear history, No bloat / duplication, Untouched targets preserved;
+    - `## Verification`, with a bash block.
+13. **Every K80 PR updates the record.**
+    - `00-engine/PORTING_SM37.md`: §2 is the plan and progress, §7 the credits (every outside source used and how), and §8 the work log, with dated entries, findings and negative controls.
+    - The progress table in the root `README.md`.
+    - The owner asked for every step, and every inspiration or help from other repositories, to be documented.
+14. **Tell the owner when a branch is final**, before they merge it.
+15. **GitHub access goes through `gh api` (REST) only.** GraphQL, `gh pr` and `gh issue` are refused. Repository settings writes, such as the About text, are refused through the proxy. The owner does those by hand.
+
+---
+
+## 2. State of the K80 port (`dlworrell/llm.asm`)
+
+`main` is at **`719bb44`**. PRs #1 to #13 are merged, and **no PR is open**. CI on `main` is green; the long QEMU/KVM benchmark job was still running at handoff.
+
+| Step | What | State |
+|---|---|---|
+| 1 | Engine host code without AVX (`make SSE2=1`) | Done (#2) |
+| 2 | Kepler SASS toolchain (`tools/sass-toolchain`, `--arch SM37`), checked against CUDA 11.4 `nvdisasm` | Done (#5) |
+| 3 | `nvidia-gk210` target and its NASM kernel pack | Done (#6) |
+| 4a | SM37 functional emulator (`kepler_emu.py`), checked against `ptxas` | Done (#8) |
+| 4b | First inference kernels on the emulator | **Done (#13, merged 2026-12-07 07:54 UTC)** |
+| 4c | `k_rope`, `k_swiglu`, `k_attn` | **Next** |
+| 4d | `k_gemv_q4k` and the prefill GEMM | Planned |
+| 4e | Virtual K80: a whole small model through the pack on the emulator, layer by layer against the CPU engine | Planned (added in #13) |
+| 5 | Hardware validation | Test image ready (#11); waits for the gate |
+| 6 | Driver path (R470 from a static Linux binary). A second route through nouveau is planned (#12) | Not started |
+| 7 | One model split by layers over 8 GPUs | Not started |
+| 8 | Bare metal (UEFI) | Last. The Ghidra full-stack option (#12) follows it |
+
+### What PR #13 (step 4b) delivered
+
+These are in `00-engine/kernels/sm37/`.
+
+- **`kernels_sm37.ptx`**: five kernels in PTX.
+  - `k_embed_dequant`, `k_rmsnorm`, `k_matvec_q8_0`, `k_argmax_p1` and `k_argmax_p2`.
+  - Each takes the parameters of its SM86 counterpart, at `c[0x0][0x140]` instead of `0x160`.
+- **`kernels_sm37.asm`**: the pack. `k_smoke` comes first, then the five kernels, each after `K_ALIGN 256`. They are written with the macros in `sass_sm37.inc`. **The pack is byte-identical to the output of CUDA 11.4 `ptxas -arch=sm_37`.**
+- **`sass2nasm.py`**: takes a `ptxas` cubin and prints a kernel as macro calls.
+- **`reference_sm37.py`**: NumPy replicas that do the same FP32 operations in the same order. The emulator's results must equal them bit for bit.
+- **`test_kernels_sm37.py`**, run by `make test`:
+  - the pack against `ptxas`, when `PTXAS_SM37` is set;
+  - each kernel on the emulator against its replica, and against float64 within a tolerance;
+  - argmax ties at every reduction step;
+  - 32 bad operands that must stop NASM;
+  - `test_sass_sm37.asm`/`.sass`, where every macro appears with edge-case operands.
+- **Toolchain** (`tools/sass-toolchain`):
+  - `kepler.py` gained the `F2F.F32.F16` form (with `.H1`) and `BFI` with an immediate operand; the codec now has 946 forms.
+  - `kepler_emu.py` gained handlers for both.
+  - `sm37_semantics.ptx` and `test_kepler_emu.py` gained the `half_bits` test.
+
+---
+
+## 3. How to continue: step 4c
+
+### Set up the environment (cloud container, no GPU)
+
+```sh
+sudo apt-get install -y nasm python3-numpy binutils      # or use the system nasm at /usr/bin/nasm
+# CUDA 11.4.152 nvdisasm and ptxas, the last release that targets sm_37.
+# The exact commands and SHA-256 sums are in .github/workflows/ci.yml, job engine-sm37, step "Fetch CUDA 11.4.152 nvdisasm and ptxas".
+base=https://developer.download.nvidia.com/compute/cuda/redist
+curl -fsSLO "$base/cuda_nvdisasm/linux-x86_64/cuda_nvdisasm-linux-x86_64-11.4.152-archive.tar.xz"
+curl -fsSLO "$base/cuda_nvcc/linux-x86_64/cuda_nvcc-linux-x86_64-11.4.152-archive.tar.xz"
+# check the sha256 against ci.yml, then extract bin/nvdisasm and bin/ptxas
+export PTXAS_SM37=/path/to/ptxas NVDISASM_SM37=/path/to/nvdisasm
+```
+
+Never commit these tools. They are only downloaded to run tests.
+
+### Run the checks (all on the CPU)
+
+```sh
+make -C 00-engine/kernels/sm37 test                       # pack; with PTXAS_SM37: also the comparison with ptxas
+(cd 00-engine/tools/sass-toolchain && python3 -B -m unittest test_kepler_emu)
+(cd 00-engine/tools/sass-toolchain && python3 -B -m unittest test_toolchain.KeplerTests)
+make -C 00-engine TARGET=nvidia-gk210 verify-sass NVDISASM=$NVDISASM_SM37
+```
+
+### The SM86 counterparts to follow
+
+They are in `00-engine/kernels/sm86/dense/kernels_sm86.asm`. Each kernel's header lists its parameters at `c0[0x160...]`; on SM37 the same parameters start at `0x140`.
+
+| SM86 kernel | Grid, block | Notes |
+|---|---|---|
+| `k_matvec_q8_0_4w` | M, 128 | A four-warp variant of the mat-vec |
+| `k_matvec_swiglu_q8_0` | FF/4, 128 | The fused gate/up mat-vec with SwiGLU: this is "k_swiglu" |
+| `k_qk_norm_rope_kv` | 24, 32 | Q/K norm, RoPE and the KV-cache write: this is "k_rope" |
+| `k_gqa_attention` | 16, 512, 9216 bytes of shared memory | GQA attention: this is "k_attn" |
+
+The plan's names (`k_rope`, `k_swiglu`, `k_attn`) are placeholders. 4b kept the SM86 names, so 4c should do the same.
+
+### Workflow for each kernel
+
+This is how 4b was done. `kernels/sm37/README.md` has the details.
+
+1. **Write it in PTX** in `kernels_sm37.ptx`:
+   - `.rn` on every FP32 operation, so that `ptxas` neither fuses nor reorders them;
+   - `.pragma "nounroll";` on every loop. Without it `ptxas` unrolls: the mat-vec grew from 832 to 2,944 bytes;
+   - `.reqntid` for the block size;
+   - `shfl.sync.bfly.b32 ... , 0xffffffff`. Plain `shfl` is deprecated; the `.sync` form gives the same SASS;
+   - the `.ftz` forms of the approximate functions (`ex2.approx.ftz`, `rsqrt.approx.ftz`, `sin.approx.ftz`, `cos.approx.ftz`), so that each is one `MUFU`.
+2. **Compile it:** `ptxas -arch=sm_37 kernels_sm37.ptx -o /tmp/k.cubin`.
+3. **Run the cubin on the emulator** (`kepler_emu.load_cubin`, `Emulator(mem).run(...)`) against a new replica in `reference_sm37.py`. Iterate until they agree bit for bit.
+   - The emulator computes `MUFU` exactly: the float64 function, rounded to FP32, with denormals flushed. The replicas must do the same.
+   - On the card, `MUFU` is approximate. Step 5 measures the difference.
+4. **Transcribe it:** `python3 sass2nasm.py /tmp/k.cubin <kernel>`, then paste the output after a `K_ALIGN 256` in `kernels_sm37.asm`. Add a header comment that gives the parameters, the grid, the block and the shared memory.
+   - **If `sass2nasm.py` stops with "no macro"**, add the macro to `sass_sm37.inc`, add it to `MACROS` in `sass2nasm.py`, and add one line for it to both `test_sass_sm37.asm` and `test_sass_sm37.sass`.
+   - **If `kepler.py` lacks the form**, find it with the bit-flip probe: flip each bit of a word `ptxas` emitted and read `nvdisasm`'s text for each, one word per call. A batch aborts on the first invalid word. `PORTING_SM37.md` §8 (steps 2 and 4b) describes the method.
+5. **Update the tests** in `test_kernels_sm37.py`: the `STEP_4B` list (rename it, or add a 4c list), the `SHARED` dict of static shared memory per kernel, and a run test per kernel that covers the edge cases.
+6. **Run negative controls.** Break something on purpose and check that a test fails. 4b did four. One of them found a gap in the argmax tie test, which was then fixed.
+7. **Update the docs:**
+   - in `PORTING_SM37.md`, the step 4 progress in §2, the credits in §7, and a §8 entry, which must begin by recording "The owner merged PR #13 (`719bb44`)";
+   - the table in `kernels/sm37/README.md`;
+   - the toolchain README, if forms were added;
+   - row 4 of the root `README.md`.
+8. **Open the PR.** Branch from `main`, use the template, subscribe to the PR's activity, get CI green, and tell the owner it is final. **Do not merge.**
+
+### Pitfalls learned in 4b
+
+- **Labels in a `.sass` listing are global.** Every `test_sass_sm37.sass` label must be unique across kernels: `mid`, `mid_d`, and so on.
+- **A label just before a group's first instruction names the group's address**, which is its control word. That is how `ptxas` branches. `sass2nasm.py` refuses a branch to `group + 8`.
+- **`K_NOP_S` used to OR its guard into `K_NOP_WORD`**, which already holds PT's guard bits. It is fixed. Watch for the same mistake in any macro built on a base word that already carries a guard.
+- **64-bit register pairs must start at an even register**, and 128-bit quads at a multiple of 4, below `RZ`. `K_CHECK_VEC` enforces both.
+- **Some `ptxas` choices to expect:**
+  - `ptxas` widens int8 with `I2F.F32.S8` and a byte select (`.B1`–`.B3`), plus `PRMT` with sign replication for the fourth byte. It does not use `BFE`.
+  - `bfi(0, 32)` compiles to a move.
+  - `nvdisasm` prints `.H1` inside an absolute value's bars: `|R5.H1|`.
+- **Comparisons do not flush denormals.** `ptxas` drops `.ftz` from them, so a kernel must not rely on `.ftz` in a comparison.
+- **Constant bank 0 layout:** `ntid` at `0x28`, `nctaid` at `0x34`, the stack top at `0x44`, the parameters from `0x140`. `ptxas` puts large constants in bank 2. The emulator's `load_cubin` reads that bank, and the pack's tests require it to be empty (`banks == {}`) for each kernel. If a 4c kernel needs one, design how the host provides it.
+
+### Step 4e, the virtual K80
+
+The full plan is in `PORTING_SM37.md` under step 4. Briefly: a test runs a small generated model's forward pass, with random Q8_0 and Q4_K weights and a few layers. It launches each kernel in the host's order, with the host's parameters, and compares each layer with the CPU engine. It needs 4c and 4d. Whether the launches are a Python replay of the host's sequence or go through a shim under the host code is decided in 4e.
+
+---
+
+## 4. Dropbox backups (owner's rule: a new dated folder after each merge)
+
+- **Location:** `/repo/cubix-project/`, in folders named `llm-asm-k80-backup-2026-12-07[-<main short sha>]`. There is one folder per merge, and earlier folders are never changed.
+- **Format:** a chain of `git format-patch --stdout <a>..<b>` mboxes, starting from upstream `4329d9d`.
+  - A patch larger than about 45 KB is split with `split -C 45000 -d -a 2 --numeric-suffixes=1 <patch> <patch>.part-`.
+  - Each folder also holds `SHA256SUMS`, `RESTORE.md` (how to restore, with the tested tree hash), `PORTING_SM37.md`, `README.md` and `sass-toolchain-README.md`.
+  - Unchanged patches are **copied server-side** from the previous folder; nothing is uploaded again.
+- **Merge commits carry no patch.** When a PR's commits do not apply on the previous `main`, replay them with the merged resolution, and check that the replayed tree equals `main`'s. PR #13 needed this because of PR #12:
+  ```sh
+  git worktree add --detach /tmp/lin 21c2b53 && cd /tmp/lin
+  git cherry-pick 7aa5350
+  git cherry-pick 3383659 || { git checkout 719bb44 -- 00-engine/PORTING_SM37.md README.md; git add -A; GIT_EDITOR=true git cherry-pick --continue; }
+  test "$(git rev-parse HEAD^{tree})" = "$(git rev-parse 719bb44^{tree})"
+  git format-patch --stdout 21c2b53..HEAD > llm-asm-k80-21c2b53..719bb44.patch
+  ```
+- **Always test the restore:** apply the whole chain to `4329d9d` in a scratch worktree, and compare the tree with `main`'s.
+
+**State at handoff:**
+
+| Folder | `main` | State |
+|---|---|---|
+| `llm-asm-k80-backup-2026-12-07` | `700e256` | Done. Its `part-02` is 2 bytes short; `part-02.retry1` is the correct part. The owner has not decided whether to clean it up, so leave it. |
+| `...-65b1e37`, `...-4a81ec4`, `...-b72103c` | | Done |
+| `...-21c2b53` (PR #12) | `21c2b53` | Upload started by a background agent of the handing-off session. Check that the folder holds 19 files and that the sizes match `SHA256SUMS`. If it is incomplete, rebuild it with the procedure above. 25 patches give tree `12b22938cb128278631571623622d5c3affefc8a`. |
+| `...-719bb44` (PR #13) | `719bb44` | Built and verified locally (27 patches give tree `4bf0993a2ae47d0192a3e53e15115f0fc66a39b6`). Its upload starts at handoff, in a second background agent. Check it the same way: 23 files, 14 of them copied from the `-21c2b53` folder. |
+
+---
+
+## 5. Other repositories
+
+| Repository | Open PRs at handoff | Action |
+|---|---|---|
+| `aes` | none | — |
+| `aems` | #227, a bot's dev-daily promotion | Leave it: bot PR |
+| `atarix` | #171, #172, #173, all from bots (dev-daily promotion, inventory, document-authority census) | Leave them: bot PRs |
+| `evo` | #266, a dependabot npm bump in a vendored `rea/third_party/wakaru/playground` | Leave it: bot PR |
+| `code-noodling` | #331, a bot's election-source snapshots | Leave it: bot PR |
+| `llm.asm` | none | — |
+
+- **`code-noodling`, branch `claude/vigilant-dirac-7szhwy`** (this session's working branch). It carries commit `b136f7c`, "docs: add prepared upstream contribution patches and index", which is pushed but **has no PR**. That commit adds `upstream-contributions/`: branches and PR descriptions prepared for `morluto/rea` (7 branches) and `pionxzh/wakaru` (3 branches). **The owner opens the upstream PRs.** `main` is 33 commits ahead of the branch, all from bot merges. This handoff note is committed on the same branch.
+- **`llm.asm` upstream branches** wait for the owner to open them against `alesha-pro/llm.asm`. All are on `dlworrell/llm.asm`:
+  - `upstream/sse2-baseline` (step 1);
+  - `upstream/sass-sm37` (step 2);
+  - `upstream/gk210-target` (step 3). It needs the two above, and should be opened after they merge;
+  - `upstream/sm37-emulator` (step 4a). It needs only `upstream/sass-sm37`.
+
+  4b has no upstream branch yet. If the owner wants one, base it the same way.
+
+---
+
+## 6. Open decisions for the owner
+
+1. **Disassembling NVIDIA's own closed binaries in Ghidra** (driver, `libcuda`, firmware). The recommendation is no: NVIDIA's licences forbid it. The Ghidra option covers only open components until the owner decides.
+2. **Cleaning up the first Dropbox backup's bad `part-02`.** Waiting on the owner.
+3. **Opening the upstream PRs** in §5. The owner does this.
+4. **The repository About text** for `llm.asm`. The owner sets it by hand, because the proxy refuses settings writes.
+5. **Whether `b136f7c` on code-noodling gets a PR.**
+6. **The hardware gate (§6 of `PORTING_SM37.md`)**: not cleared, and nothing has been powered.
+
+---
+
+## 7. What the overnight session was asked to do
+
+A new cloud session was started at handoff with this note as its brief:
+
+1. Check that both Dropbox backups (`-21c2b53` and `-719bb44`) are complete, and finish them if not.
+2. Start step 4c on a new branch of `llm.asm`, following §3. Open a PR, get CI green, and **do not merge**.
+3. Leave notes as it goes: in the PR, in `PORTING_SM37.md` §8, and in a follow-on file next to this one, `docs/handoff/` on `code-noodling` branch `claude/vigilant-dirac-7szhwy`.
+
+Nothing outward-facing beyond that, such as upstream PRs, settings or deletions, without the owner.
