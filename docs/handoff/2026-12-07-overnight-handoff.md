@@ -259,7 +259,7 @@ The overnight session has no Dropbox connector, so the handing-off session finis
 
 The handing-off session wrote this section after checking the overnight session's work itself.
 
-- **Step 4c is in PR #14** (`dlworrell/llm.asm`, branch `feat/sm37-kernels-4c`, head `9a368b6`, four commits on `main` `719bb44`). It is **open and not merged**. The overnight session posted on the PR that it is final.
+- **Step 4c is in PR #14** (`dlworrell/llm.asm`, branch `feat/sm37-kernels-4c`, head `9a368b6`, four commits on `main` `719bb44`). The overnight session posted on the PR that it is final. **Correction, 17:15 UTC:** the owner had already merged PR #14 at 08:51 UTC, as `1517f2c`. This section first said it was still open. CI on `main` at `1517f2c` is green.
 - **Kernels added:**
   - `k_matvec_swiglu_q8_0`, with grid `ceil(M/4)` and block 128;
   - `k_matvec_q8_0_4w`, with grid `M`, block 128 and 16 B of shared memory;
@@ -275,4 +275,7 @@ The handing-off session wrote this section after checking the overnight session'
   - Of 11 negative controls, 9 made a run test fail; the other two are the cases above.
 - **Notes not committed.** The overnight session's own progress file was not committed, because the permission check refused it push access to `code-noodling`. Its findings are in PR #14's description and in `PORTING_SM37.md` §8 on the PR branch.
 - **Dropbox.** At about 08:22 UTC the overnight session saw the `-719bb44` folder with 20 files. That was while the upload was still running; both folders are now complete (§4).
-- **Next, for the owner:** review and merge PR #14. After the merge, add the next Dropbox backup folder (§7).
+- **Follow-ups declined.** At 08:55 UTC the handing-off session suggested the 4c follow-ups to the overnight session as a PR stacked on #14. The overnight session declined: its brief was step 4c, which is done and merged, and new outward work should come from the owner. That was the right call. **The follow-ups wait for the owner to ask for them.** Branch them from `main`.
+- **Still owed after the #14 merge:**
+  - a Dropbox backup folder `llm-asm-k80-backup-2026-12-07-1517f2c`. The handing-off session built it at 17:15 UTC: 31 patches give tree `fd6b4d0d36b4a87fc1595b6b236037e6a4c48370`, which is `main`'s at `1517f2c`. It then started the upload, which should give 26 files: 18 copied from `-719bb44`, and 8 new.
+  - an §8 entry in the next K80 PR, starting with "The owner merged PR #14 (`1517f2c`)".
