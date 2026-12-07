@@ -346,6 +346,7 @@ int main(int argc, char **argv)
         puts("Not measured runtimes, calibrated costs, or finite-input guarantees.");
         return 0;
     }
-    fputs("Usage: paper_checks selftest | benchmark | aks N | verify N P1 [P2 ...] | estimate BITS\n", stderr);
+    fputs("Usage: research_paper_checks selftest | benchmark | aks N | verify N P1 [P2 ... P12] | estimate BITS\n"
+          "N and each P are at most 4096; verify takes 1 to 12 factors.\n", stderr);
     return 2;
 }
