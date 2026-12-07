@@ -197,14 +197,14 @@ The full plan is in `PORTING_SM37.md` under step 4. Briefly: a test runs a small
   ```
 - **Always test the restore:** apply the whole chain to `4329d9d` in a scratch worktree, and compare the tree with `main`'s.
 
-**State at handoff:**
+**State at handoff** (updated 08:50 UTC):
 
 | Folder | `main` | State |
 |---|---|---|
 | `llm-asm-k80-backup-2026-12-07` | `700e256` | Done. Its `part-02` is 2 bytes short; `part-02.retry1` is the correct part. The owner has not decided whether to clean it up, so leave it. |
 | `...-65b1e37`, `...-4a81ec4`, `...-b72103c` | | Done |
-| `...-21c2b53` (PR #12) | `21c2b53` | Upload started by a background agent of the handing-off session. Check that the folder holds 19 files and that the sizes match `SHA256SUMS`. If it is incomplete, rebuild it with the procedure above. 25 patches give tree `12b22938cb128278631571623622d5c3affefc8a`. |
-| `...-719bb44` (PR #13) | `719bb44` | Built and verified locally (27 patches give tree `4bf0993a2ae47d0192a3e53e15115f0fc66a39b6`). Its upload starts at handoff, in a second background agent. Check it the same way: 23 files, 14 of them copied from the `-21c2b53` folder. |
+| `...-21c2b53` (PR #12) | `21c2b53` | **Done, 08:06 UTC.** 18 files: 13 copied from `-b72103c`, 5 new. Checked: each file's size, and each new file read back from Dropbox with a matching SHA-256. 25 patches give tree `12b22938cb128278631571623622d5c3affefc8a`. |
+| `...-719bb44` (PR #13) | `719bb44` | **Done, 08:32 UTC.** 22 files: 13 copied from `-21c2b53`, 9 new. Checked the same way. The restore was tested before upload: 27 patches give tree `4bf0993a2ae47d0192a3e53e15115f0fc66a39b6`, which is `main`'s. |
 
 ---
 
@@ -251,4 +251,4 @@ A new cloud session, `session_01J5U3mq5doTkYEitckSgG6K` (titled "Overnight: llm.
 
 Nothing outward-facing beyond that, such as upstream PRs, settings or deletions, without the owner.
 
-The overnight session has no Dropbox connector, so the handing-off session finished both Dropbox uploads itself. Their results are in §4.
+The overnight session has no Dropbox connector, so the handing-off session finished both Dropbox uploads itself. Both are complete and checked (§4). The next backup is due when the owner merges the 4c PR: a folder `...-<new main sha>`, copying the 13 older patches, the `b72103c..21c2b53` patch and the four `21c2b53..719bb44` parts from `-719bb44`.
