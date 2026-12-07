@@ -23,9 +23,12 @@ B2 every non-integer is refused with ``TypeError`` and every out-of-range
    Python's ``(a * b) % m`` does; B2 does not list them.
 
 Needs ``make shared``. The corpus is read from ``SECLISTS_DIR``; without it a
-seed set runs unless ``SECLISTS_REQUIRED=1`` (set in CI). Not ``test_*.py``:
-it runs in ``ci/seclists.sh``, outside the required results, until AES adopts
-the checks (Catylist ADR-0007 §2.5). This is a robustness check of the
+seed set runs unless ``SECLISTS_REQUIRED=1`` (set in CI). Without a loadable
+library the tests skip, or fail under ``SECLISTS_REQUIRED=1``;
+``ci/seclists.sh`` first checks that the library loads and reports
+indeterminate (exit 2) if it does not. Not ``test_*.py``: it runs in
+``ci/seclists.sh``, outside the required results, until AES adopts the checks
+(Catylist ADR-0007 §2.5). This is a robustness check of the
 binding, not evidence of constant-time or side-channel resistance.
 """
 
@@ -84,7 +87,10 @@ class BindingBoundaryTests(unittest.TestCase):
         try:
             from linking_ctypes import secure_multiply_wrapper
         except OSError as exc:
-            raise unittest.SkipTest(f"libcryptomult.so is not built (make shared): {exc}") from exc
+            message = f"libcryptomult.so is not built or does not load (make shared): {exc}"
+            if os.environ.get("SECLISTS_REQUIRED") == "1":
+                raise AssertionError(message) from exc  # a required run never passes by skipping
+            raise unittest.SkipTest(message) from exc
         cls.multiply = staticmethod(secure_multiply_wrapper)
 
     def integers(self) -> list[int]:
