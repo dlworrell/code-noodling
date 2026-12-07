@@ -34,9 +34,16 @@ one into `main` whose head is not `fitment`.
 3. **Fitment review.** AEMS reviews what reached `fitment` and files each
    finding as an issue labelled `fitment` and its severity. Fix it on
    `fix/<issue>-<slug>` into `dev-daily` with `Fixes #<issue>` in the commit
-   message; the issue closes when that commit reaches `fitment`. The
-   `fitment` check fails while any test check fails or a `blocker` or `major`
-   fitment issue is open.
+   message, one `Fixes #N` line per issue. The AEMS fitment cycle closes the
+   issue, not GitHub: on its first run after that commit reaches `fitment`
+   (runs are every 30 minutes), it comments naming the commit and closes the
+   issue as completed. GitHub's own closing keywords act only when a commit
+   reaches the default branch (`main`), which here is release time. If a
+   finding is wrong, say why on the issue; the owner closes it as not
+   planned. AEMS documents the rules under "What closes a fitment issue" in
+   [fitment-cycle.md](https://github.com/dlworrell/AEMS/blob/main/docs/engineering/fitment-cycle.md).
+   The `fitment` check fails while any test check fails or a `blocker` or
+   `major` fitment issue is open.
 4. **Release candidate.** When the `fitment` check passes, AEMS opens the
    release candidate pull request `fitment` → `main`. The owner merges it.
 5. **Publish.** The owner runs the **Release** workflow
