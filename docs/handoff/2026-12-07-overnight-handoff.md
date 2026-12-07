@@ -252,3 +252,27 @@ A new cloud session, `session_01J5U3mq5doTkYEitckSgG6K` (titled "Overnight: llm.
 Nothing outward-facing beyond that, such as upstream PRs, settings or deletions, without the owner.
 
 The overnight session has no Dropbox connector, so the handing-off session finished both Dropbox uploads itself. Both are complete and checked (§4). The next backup is due when the owner merges the 4c PR: a folder `...-<new main sha>`, copying the 13 older patches, the `b72103c..21c2b53` patch and the four `21c2b53..719bb44` parts from `-719bb44`.
+
+---
+
+## 8. Update at 08:55 UTC: the overnight session's first result
+
+The handing-off session wrote this section after checking the overnight session's work itself.
+
+- **Step 4c is in PR #14** (`dlworrell/llm.asm`, branch `feat/sm37-kernels-4c`, head `9a368b6`, four commits on `main` `719bb44`). It is **open and not merged**. The overnight session posted on the PR that it is final.
+- **Kernels added:**
+  - `k_matvec_swiglu_q8_0`, with grid `ceil(M/4)` and block 128;
+  - `k_matvec_q8_0_4w`, with grid `M`, block 128 and 16 B of shared memory;
+  - `k_fused_qk_rope_gqa`, with grid `n_heads`, block 512 and 9,856 B of shared memory. This is the variant with an FP32 KV cache and no bias.
+- **My handoff named two kernels that do not exist.** §3 above lists `k_qk_norm_rope_kv` and `k_gqa_attention`, taken from an out-of-date header comment in the SM86 pack. The SM86 pack has fused them into `k_fused_qk_rope_gqa`, which is what the host launches, so that is what was ported.
+- **Not ported yet**, and recorded in `PORTING_SM37.md` §2 as follow-ups: the `_f16` and `_bias` variants of `k_fused_qk_rope_gqa`, and `k_swiglu_vec`.
+- **Checks:**
+  - All 11 CI checks on `9a368b6` are green.
+  - The handing-off session re-ran the suites on `9a368b6` with CUDA 11.4.152 `ptxas`/`nvdisasm`. `make -C 00-engine/kernels/sm37 test` ran 13 tests, OK, including `test_step_4b_4c_kernels_match_ptxas`, which was not skipped. `test_kepler_emu` ran 19 tests, OK. `verify-sass` found 9 kernels, 1001 slots and 0 errors.
+- **Findings** (in the PR and in §8 of `PORTING_SM37.md`):
+  - The emulator does not detect shared-memory races. With a barrier removed, only the `ptxas` byte comparison fails.
+  - Which head writes the KV cache cannot be observed, because every head in a group computes the same bits.
+  - Of 11 negative controls, 9 made a run test fail; the other two are the cases above.
+- **Notes not committed.** The overnight session's own progress file was not committed, because the permission check refused it push access to `code-noodling`. Its findings are in PR #14's description and in `PORTING_SM37.md` §8 on the PR branch.
+- **Dropbox.** At about 08:22 UTC the overnight session saw the `-719bb44` folder with 20 files. That was while the upload was still running; both folders are now complete (§4).
+- **Next, for the owner:** review and merge PR #14. After the merge, add the next Dropbox backup folder (§7).
