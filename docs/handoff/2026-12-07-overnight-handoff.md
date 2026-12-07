@@ -197,7 +197,7 @@ The full plan is in `PORTING_SM37.md` under step 4. Briefly: a test runs a small
   ```
 - **Always test the restore:** apply the whole chain to `4329d9d` in a scratch worktree, and compare the tree with `main`'s.
 
-**State at handoff** (updated 08:50 UTC):
+**State at handoff** (updated 21:30 UTC):
 
 | Folder | `main` | State |
 |---|---|---|
@@ -205,6 +205,7 @@ The full plan is in `PORTING_SM37.md` under step 4. Briefly: a test runs a small
 | `...-65b1e37`, `...-4a81ec4`, `...-b72103c` | | Done |
 | `...-21c2b53` (PR #12) | `21c2b53` | **Done, 08:06 UTC.** 18 files: 13 copied from `-b72103c`, 5 new. Checked: each file's size, and each new file read back from Dropbox with a matching SHA-256. 25 patches give tree `12b22938cb128278631571623622d5c3affefc8a`. |
 | `...-719bb44` (PR #13) | `719bb44` | **Done, 08:32 UTC.** 22 files: 13 copied from `-21c2b53`, 9 new. Checked the same way. The restore was tested before upload: 27 patches give tree `4bf0993a2ae47d0192a3e53e15115f0fc66a39b6`, which is `main`'s. |
+| `...-1517f2c` (PR #14) | `1517f2c` | **Done, 17:27 UTC.** 26 files: 18 copied from `-719bb44`, 8 new (`PORTING_SM37.md`, `README.md`, `RESTORE.md`, `SHA256SUMS`, and the 4 parts of `llm-asm-k80-719bb44..1517f2c.patch`). Checked: the listing shows exactly 26 files with no more pages; every copied file has its source's size; every new file has the local file's size. The new files were read back, and 7 of 8 match the local SHA-256 once the newline the reader appends is removed. `part-03` came back with each `§` as `Â§`, because the reader decodes Latin-1. Re-encoded, it equals the local bytes, so the stored file is correct. Restore tested before upload: 31 patches give tree `fd6b4d0d36b4a87fc1595b6b236037e6a4c48370`, which is `main`'s. |
 
 ---
 
@@ -277,5 +278,5 @@ The handing-off session wrote this section after checking the overnight session'
 - **Dropbox.** At about 08:22 UTC the overnight session saw the `-719bb44` folder with 20 files. That was while the upload was still running; both folders are now complete (§4).
 - **Follow-ups declined.** At 08:55 UTC the handing-off session suggested the 4c follow-ups to the overnight session as a PR stacked on #14. The overnight session declined: its brief was step 4c, which is done and merged, and new outward work should come from the owner. That was the right call. **The follow-ups wait for the owner to ask for them.** Branch them from `main`.
 - **Still owed after the #14 merge:**
-  - a Dropbox backup folder `llm-asm-k80-backup-2026-12-07-1517f2c`. The handing-off session built it at 17:15 UTC: 31 patches give tree `fd6b4d0d36b4a87fc1595b6b236037e6a4c48370`, which is `main`'s at `1517f2c`. It then started the upload, which should give 26 files: 18 copied from `-719bb44`, and 8 new.
+  - a Dropbox backup folder `llm-asm-k80-backup-2026-12-07-1517f2c`. The handing-off session built it at 17:15 UTC: 31 patches give tree `fd6b4d0d36b4a87fc1595b6b236037e6a4c48370`, which is `main`'s at `1517f2c`. The upload finished at 17:27 UTC with 26 files, all checked (see the table in §4).
   - an §8 entry in the next K80 PR, starting with "The owner merged PR #14 (`1517f2c`)".
