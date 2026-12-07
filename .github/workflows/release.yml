@@ -3,6 +3,27 @@
 # Catalyst-File-ID: urn:uuid:c27d4dbd-0920-4a13-8426-3c5b89a1d681
 name: Release
 
+# Catylist ADR-0013 section 5; release tags are immutable under ADR-0006.
+# Steps and one-time setup: docs/RELEASING.md. Dispatched by the owner on
+# main, after the release candidate pull request (fitment -> main) has
+# merged, with a project (prime-number-suite, crypto-pipeline or
+# election-analysis) and a version. Nothing is published unless every job
+# passes:
+#   verify   picks the tag <project>/v<version> and refuses unless the run is
+#            on main's live head, the tag does not exist, every check on that
+#            commit passed, and the protect-release-tags ruleset keeps the
+#            project's tag namespace immutable with no bypass;
+#   package  builds the project's deterministic source archive and scoped
+#            notes at that commit and attests the archive's provenance;
+#   publish  parks at the `release` environment until the owner approves,
+#            then rechecks the ruleset, the checks, main and both digests,
+#            creates the tag atomically on the tested commit and attaches the
+#            approved archive and notes. A created tag is never moved,
+#            deleted or reused.
+# The ruleset check reads with the optional RELEASE_RULESET_READ_TOKEN secret
+# when it is set (the stock token may not see bypass_actors) and fails closed
+# when it cannot verify the rules.
+
 on:
   workflow_dispatch:
     inputs:
