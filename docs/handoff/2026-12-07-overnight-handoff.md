@@ -243,10 +243,12 @@ The full plan is in `PORTING_SM37.md` under step 4. Briefly: a test runs a small
 
 ## 7. What the overnight session was asked to do
 
-A new cloud session was started at handoff with this note as its brief:
+A new cloud session, `session_01J5U3mq5doTkYEitckSgG6K` (titled "Overnight: llm.asm K80 port step 4c (from 2026-12-07 handoff)"), was started at 08:04 UTC with this note as its brief:
 
 1. Check that both Dropbox backups (`-21c2b53` and `-719bb44`) are complete, and finish them if not.
 2. Start step 4c on a new branch of `llm.asm`, following §3. Open a PR, get CI green, and **do not merge**.
 3. Leave notes as it goes: in the PR, in `PORTING_SM37.md` §8, and in a follow-on file next to this one, `docs/handoff/` on `code-noodling` branch `claude/vigilant-dirac-7szhwy`.
 
 Nothing outward-facing beyond that, such as upstream PRs, settings or deletions, without the owner.
+
+The overnight session has no Dropbox connector, so the handing-off session finished both Dropbox uploads itself. Their results are in §4.
