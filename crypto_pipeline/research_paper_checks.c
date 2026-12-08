@@ -105,6 +105,28 @@ static int congruence(unsigned *buf, unsigned r, unsigned n, unsigned a)
 }
 
 /*
+ * AKS §4, step 2: the smallest r with ord_r(n) > bits^2, where
+ * bits = bit_length(n) >= log2(n), so this order threshold is no weaker
+ * than the paper's. Returns 0 if no r <= n^2+1 qualifies; that cap is a
+ * resource guard, not an inference about compositeness. In practice the
+ * bounded test finds r quickly.
+ */
+static unsigned aks_r(unsigned n, unsigned bits)
+{
+    unsigned limit = bits * bits;
+    for (unsigned r = 2; r <= n * n + 1; ++r) {
+        if (gcd(n, r) != 1) continue;
+        unsigned v = 1, k;
+        for (k = 1; k <= limit; ++k) {
+            v = (unsigned)(((uint64_t)v * n) % r);
+            if (v == 1) break;
+        }
+        if (k > limit) return r;
+    }
+    return 0;
+}
+
+/*
  * Agrawal, Kayal and Saxena, PRIMES is in P (2004), §4, steps 1–6.
  * https://doi.org/10.4007/annals.2004.160.781
  * The input cap, conservative integer rounding and resource guard are local
@@ -115,23 +137,8 @@ static enum result aks(unsigned n, unsigned *tested)
     if (n < 2 || n > MAX_N) return ERROR;
     if (n == 2) return PRIME;
     if (perfect_power(n)) return COMPOSITE;
-    unsigned bits = bit_length(n), limit = bits * bits, r;
-
-    /*
-     * bit_length(n) >= log2(n), so this order threshold is no weaker
-     * than the paper's. r <= n^2+1 is a resource guard, not an inference
-     * about compositeness. In practice the bounded test finds r quickly.
-     */
-    for (r = 2; r <= n * n + 1; ++r) {
-        if (gcd(n, r) != 1) continue;
-        unsigned v = 1, k;
-        for (k = 1; k <= limit; ++k) {
-            v = (unsigned)(((uint64_t)v * n) % r);
-            if (v == 1) break;
-        }
-        if (k > limit) break;
-    }
-    if (r > n * n + 1) return ERROR;
+    unsigned bits = bit_length(n), r = aks_r(n, bits);
+    if (!r) return ERROR;
     for (unsigned a = 2; a <= r && a < n; ++a)
         if (gcd(a, n) != 1) return COMPOSITE;
     if (n <= r) return PRIME;
@@ -190,6 +197,34 @@ static double leading_term(unsigned bits, double alpha, double c)
     return c * pow(ln_n, alpha) * pow(log(ln_n), 1.0 - alpha) / log(10.0);
 }
 
+/*
+ * Step 5 on its own. aks() never reaches it for a composite in this input
+ * range: r > bits^2 exceeds sqrt(n), so step 3's gcd loop finds a factor
+ * first. Call congruence() directly, with the r that aks_r() picks, so the
+ * step is seen to reject composites, including Fermat pseudoprimes to base
+ * 2 (341, 2047, 4033) and Carmichael numbers (561, 1105, 1729), and to
+ * accept primes.
+ */
+static int selftest_congruence(void)
+{
+    static const unsigned composite[] = {341, 561, 1105, 1729, 2047, 4033};
+    static const unsigned prime[] = {1021, 4093};
+    unsigned buf[3 * MAX_N];
+    for (size_t i = 0; i < sizeof composite / sizeof composite[0]; ++i) {
+        unsigned n = composite[i], r = aks_r(n, bit_length(n));
+        if (!r || r >= n) return 0;
+        for (unsigned a = 1; a <= 3; ++a)
+            if (congruence(buf, r, n, a)) return 0;
+    }
+    for (size_t i = 0; i < sizeof prime / sizeof prime[0]; ++i) {
+        unsigned n = prime[i], r = aks_r(n, bit_length(n));
+        if (!r || r >= n) return 0;
+        for (unsigned a = 1; a <= 3; ++a)
+            if (!congruence(buf, r, n, a)) return 0;
+    }
+    return 1;
+}
+
 static int selftest(void)
 {
     unsigned tested = 0;
@@ -205,7 +240,7 @@ static int selftest(void)
         if (aks(n, &tested) != (nonprime[n] ? COMPOSITE : PRIME)) return 0;
     }
     unsigned a[] = {2, 2, 3, 3, 5}, b[] = {9, 20};
-    return tested && verify(180, a, 5) && !verify(180, a, 4) &&
+    return tested && selftest_congruence() && verify(180, a, 5) && !verify(180, a, 4) &&
            !verify(180, b, 2) && aks(1, NULL) == ERROR &&
            aks(MAX_N + 1, NULL) == ERROR &&
            fabs(leading_term(2048, 0.5, 1) -
@@ -276,7 +311,7 @@ int main(int argc, char **argv)
     if (argc == 2 && !strcmp(argv[1], "benchmark")) return benchmark();
     if (argc == 2 && !strcmp(argv[1], "selftest")) {
         int ok = selftest();
-        puts(ok ? "Self-tests passed (including the AKS polynomial step)." : "Self-test failed.");
+        puts(ok ? "Self-tests passed (including the AKS polynomial step on primes and composites)." : "Self-test failed.");
         return ok ? 0 : 1;
     }
     if (argc == 3 && !strcmp(argv[1], "aks") && parse(argv[2], MAX_N, &n)) {
@@ -311,6 +346,7 @@ int main(int argc, char **argv)
         puts("Not measured runtimes, calibrated costs, or finite-input guarantees.");
         return 0;
     }
-    fputs("Usage: paper_checks selftest | benchmark | aks N | verify N P1 [P2 ...] | estimate BITS\n", stderr);
+    fputs("Usage: research_paper_checks selftest | benchmark | aks N | verify N P1 [P2 ... P12] | estimate BITS\n"
+          "N and each P are at most 4096; verify takes 1 to 12 factors.\n", stderr);
     return 2;
 }
