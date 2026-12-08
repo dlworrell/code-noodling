@@ -503,3 +503,39 @@ The merge order keeps each release candidate to what fitment already held:
 
 **After the sweep:** if new release candidates open, merge them too while the waiver lasts. A merge into `main` triggers no release workflow in atarix or AEMS (checked 2026-12-08). Publishing a release stays with the owner.
 
+### Sweep, started 11:16 UTC (ADR-0019 accepted 11:15:51 UTC; expires 2026-12-09 11:15:51 UTC)
+
+The owner merged Catylist #89 at 11:15:51 UTC. Every merge below:
+
+- was checked by `docs/handoff/adr0019/adr19_merge.py`: every check the base ruleset requires succeeded on the head, and no person had requested changes;
+- was merged with `sha` pinned and the merge method;
+- got the attribution comment.
+
+atarix's `dev-daily` ruleset requires no checks, so for atarix #172 and #180 every check that ran on the head was confirmed green by hand. The record of use is `docs/handoff/adr0019/merges.tsv`.
+
+| Time (UTC) | PR | Branches | Head | Merge commit |
+|---|---|---|---|---|
+| 11:16:54 | atarix #174 | `fitment->main` | `961bd3f` | `ec077d6` |
+| 11:17:10 | AEMS #228 | `fitment->main` | `925a4d6` | `ae63c02` |
+| 11:18:04 | Catylist #84 | `dev-daily->fitment` | `b00a595` | `ca808c3` |
+| 11:18:11 | AEMS #233 | `dev-daily->fitment` | `a3fcba0` | `da2ecef` |
+| 11:18:18 | AES #39 | `dev-daily->fitment` | `585eff4` | `92431e6` |
+| 11:18:24 | atarix #176 | `dev-daily->fitment` | `5ed211f` | `024bf52` |
+| 11:18:31 | openCUDA #64 | `dev-daily->fitment` | `8644a65` | `15e6416` |
+| 11:18:37 | repo_templates #36 | `dev-daily->fitment` | `38642a8` | `deba50f` |
+| 11:18:44 | engineering-docs-toolkit #27 | `dev-daily->fitment` | `e7c6cd8` | `1c088ef` |
+| 11:18:51 | herkules-1934-english #24 | `dev-daily->fitment` | `88801d5` | `f4ffa42` |
+| 11:18:57 | Rocket_demo #15 | `dev-daily->fitment` | `c3cee17` | `a869ba1` |
+| 11:19:04 | P0 #31 | `dev-daily->fitment` | `ee36f5d` | `daff665` |
+| 11:19:10 | Just-a-Geek-LLC #17 | `dev-daily->fitment` | `a47d87e` | `36c3407` |
+| 11:19:17 | JAG #16 | `dev-daily->fitment` | `fa54a82` | `7b7001a` |
+| 11:19:23 | EWT #23 | `dev-daily->fitment` | `735f115` | `b34d1a4` |
+| 11:19:59 | atarix #172 | `automation/project-zero-inventory->dev-daily` | `8c5b4f4` | `9021491` |
+| 11:20:05 | atarix #180 | `automation/document-authority-census->dev-daily` | `6560a10` | `c183cc9` |
+| 11:21:27 | evo #280 | `fitment->main` | `8c1705c` | `b4b549b` |
+| 11:21:34 | engineering-docs-toolkit #29 | `fitment->main` | `1c088ef` | `ccf84e3` |
+
+**Release workflows.** Nothing in the merges to `main` published a release. evo `release-publish.yml`, engineering-docs-toolkit `release.yml` and code-noodling `release.yml` all run only on `workflow_dispatch`, behind the `release` environment. atarix and AEMS have no release workflow that runs on a push.
+
+**Still open.** code-noodling #339 (RC, 2026-12-08) is waiting for `audit-and-test`. A watcher merges it when every required check passes, and picks up any new release candidates.
+
