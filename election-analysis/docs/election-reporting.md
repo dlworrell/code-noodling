@@ -422,6 +422,41 @@ not a new vote count. Confirm the new snapshots against the workbook totals
 before merging the regenerated **Election Result Reports** PR. This correction
 does not waive coverage or ballot-count reconciliation for other findings.
 
+Two source advisories for this election mark contests incomplete without
+changing any count. Each is pinned to the SHA-256 of one archived workbook, so
+a corrected workbook with different bytes no longer carries it:
+
+- **York County Referendum (issue #302).** For contest
+  `york-county-referendum-york` from the `maine` and `york-county` sources,
+  when the workbook SHA-256 is
+  `387af30dafc13f6d45fd5b300421a199004f35ab9dd3b2a814fe365dd7daea20`,
+  `evidence.source_facts` sets `coverage_complete` to `false` and puts the
+  unresolved Saco ballot discrepancy first in `coverage_findings`. The
+  published counts stay as they are (126,824 ballots statewide, including
+  UOCAVA; 126,156 in the county's municipal rows).
+- **Androscoggin County Sheriff (issue #300).** When the Maine coverage record
+  in the election's `SOURCES.json` lists the Sheriff workbook
+  `654bc869fe0aa465c088528200803e557ab4dfb9cb646cbabf34382cacbd4894` with its
+  unreconciled block (30,928 votes against a printed total of 39,406), the
+  parser has left that block out, so the contest has no row in the analysis.
+  `analysis.json` lists it instead under `coverage_summary.withheld_contests`,
+  one object per contest with `contest_id`, `source_ids`, `workbook_sha256`,
+  `source_url`, `status` (`withheld_unreconciled_source`) and `finding`; the
+  key is absent when nothing is withheld. The Markdown and HTML reports print
+  each `finding` after "Coverage findings:" in their source-coverage
+  paragraph. The block's diagnostic is no longer attached to the other
+  counties' Sheriff rows, whose coverage stays incomplete/unverified.
+
+Election-level lifecycle evidence also follows a replay clock. When
+`[election] information_time` is set and `[election.status] evidence_as_of`
+is later, the report shows the default unknown status (lifecycle and
+tabulation stage `unknown`, no authority URL or evidence time), because that
+evidence had not been observed at the replay time; vote counts are the same
+either way. Without an information time the known status is shown (see the
+election's `STATUS.md`). Tests: `tests/test_election_reporting.py`
+(`YorkSourceAdvisoryTests`), `tests/test_election_reporting_publication.py`
+(`MaineSheriffCoverageTests`) and `tests/test_maine_2026_lifecycle.py`.
+
 Locally:
 
 ```bash

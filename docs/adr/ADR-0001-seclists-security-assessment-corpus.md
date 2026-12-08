@@ -110,5 +110,33 @@ Catalyst-specific one.
   the result is `indeterminate`.
 - Payload samples are deterministic (seeded by list path), so a failure
   reproduces with the same inputs.
-- Recovery: deleting the workflow and `scripts/ci/seclists*` restores the
-  previous state; nothing else depends on them.
+- Recovery: the checks are self-contained, and no ruleset requires them while
+  they are report-only. A rollback removes:
+  - the workflow `.github/workflows/seclists-security.yml`;
+  - the shared tools `scripts/ci/seclists.py`, `scripts/ci/seclists.toml`,
+    `scripts/ci/seclists-allowlist.toml`, `scripts/ci/seclists_run.sh`,
+    `scripts/ci/seclists_commit_scan.sh`, `scripts/ci/commit_secret_scan.py`
+    and `scripts/ci/workflow_security_lint.py`;
+  - their tests `tests/ci/seclists_support.py`,
+    `tests/ci/test_seclists_corpus.py`, `tests/ci/test_commit_secret_scan.py`,
+    `tests/ci/test_workflow_security_lint.py` and
+    `tests/ci/test_ci_hostile_inputs.py`;
+  - the scope entry points and fuzz files `election-analysis/ci/seclists.sh`,
+    `election-analysis/tests/seclists_fuzz_inputs.py`,
+    `crypto_pipeline/ci/seclists.sh`,
+    `crypto_pipeline/tests/seclists_fuzz_binding.py` and
+    `prime-number-suite/tests/seclists_fuzz_dice.py`;
+  - [`docs/engineering/SECLISTS-SECURITY-CHECKS.md`](../engineering/SECLISTS-SECURITY-CHECKS.md);
+  - the SecLists row of the workflow table in `README.md` and the `/.cache/`
+    corpus-cache entry in `.gitignore`.
+
+  This ADR stays as the record, with its status set to Superseded or
+  Rejected here and in `docs/adr/README.md`.
+
+  The SL-1 to SL-6 fixes are independent changes and stay in place: SL-1 and
+  SL-2 in `prime-number-suite/dice/src/dice_cpu.cpp` with
+  `prime-number-suite/dice/tests/limits.sh` and `spec_parsing.sh`; SL-3 to
+  SL-6 in `election-analysis/election_reporting/areas.py`, `ingest.py` and
+  `watch/http.py` with `election-analysis/tests/test_input_hardening.py`.
+  Their regression tests run without SecLists; only the docstring of
+  `test_input_hardening.py` points at the findings document.

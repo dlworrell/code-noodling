@@ -115,9 +115,12 @@ int main(void) {
 
     /* 4. Structural arguments. */
     size_t failed = 5;
+    /* errno is cleared before every call (as in test_mixed.c). */
     errno = 0;
     assert(crypto_pocklington_verify(NULL, 1, 0, 0, &failed) == -1 && errno == EINVAL);
+    errno = 0;
     assert(crypto_pocklington_verify(&node, 0, 0, 0, &failed) == -1 && errno == EINVAL);
+    errno = 0;
     assert(crypto_pocklington_verify(&node, 1, 1, 0, &failed) == -1 && errno == EINVAL);
     assert(failed == 5);
     assert(crypto_pocklington_verify(&node, 1, 0, 0, NULL) == 0);

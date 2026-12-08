@@ -13,10 +13,18 @@ it is not constant time and must only be used on public inputs.
 
 ```sh
 make -C crypto_pipeline check-paper-research
+crypto_pipeline/research_paper_checks aks 4093
 crypto_pipeline/research_paper_checks verify 221 13 17
 crypto_pipeline/research_paper_checks benchmark
 crypto_pipeline/research_paper_checks estimate 2048
 ```
+
+The subcommands are `selftest` (run by `make check-paper-research`),
+`aks N` (prints `prime` or `composite`), `verify N P1 [P2 ... P12]`,
+`benchmark` and `estimate BITS`. `N` and every factor `P` are at most 4096,
+and `verify` takes at most 12 factors, listing a repeated prime once per
+occurrence. `estimate` takes `BITS` from 2 to 1000000. A command outside
+this form prints the usage text and exits 2.
 
 - **Measure:** Process CPU time per batch for the AKS implementation versus a
   simple exact primality predicate on the same six fixed public inputs. Each
@@ -31,5 +39,10 @@ crypto_pipeline/research_paper_checks estimate 2048
   proven finite-input guarantees.
 - **Verify:** Inputs to AKS and the supplied decomposition verifier are
   bounded to 4096. The tool never searches for a decomposition or a discrete log.
-  The self-test compares AKS with a reference sieve and exercises the
-  polynomial congruence step.
+  The self-test compares AKS with a reference sieve. In this input range
+  AKS only reaches the polynomial congruence step (step 5) for primes:
+  every composite is rejected first as a perfect power or by the gcd step,
+  because r exceeds sqrt(n). The self-test therefore also calls the
+  congruence step directly, with the r that AKS would choose, and requires
+  it to reject Fermat pseudoprimes and Carmichael numbers (341, 561, 1105,
+  1729, 2047, 4033) and to accept primes (1021, 4093).

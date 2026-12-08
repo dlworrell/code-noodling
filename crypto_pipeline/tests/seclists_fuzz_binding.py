@@ -15,12 +15,20 @@ wraparound, 2^63, 2^64, signed minima, huge magnitudes) and naughty strings:
 B1 integers are reduced exactly like Python's ``(a * b) % m``, including
    operands and moduli at and around the 64-bit limb edges;
 B2 every non-integer is refused with ``TypeError`` and every out-of-range
-   modulus with ``ValueError``; no other exception and no crash escapes.
+   modulus (at most 1, or wider than the 1024-limb buffer) with
+   ``ValueError``; no other exception and no crash escapes. Each B2 case
+   names the exception it expects, so a case that is accepted, or refused
+   with the other exception, is a violation. ``bool`` is an ``int``
+   subclass, so the binding treats ``True`` and ``False`` as 1 and 0, as
+   Python's ``(a * b) % m`` does; B2 does not list them.
 
 Needs ``make shared``. The corpus is read from ``SECLISTS_DIR``; without it a
-seed set runs unless ``SECLISTS_REQUIRED=1`` (set in CI). Not ``test_*.py``:
-it runs in ``ci/seclists.sh``, outside the required results, until AES adopts
-the checks (Catylist ADR-0007 §2.5). This is a robustness check of the
+seed set runs unless ``SECLISTS_REQUIRED=1`` (set in CI). Without a loadable
+library the tests skip, or fail under ``SECLISTS_REQUIRED=1``;
+``ci/seclists.sh`` first checks that the library loads and reports
+indeterminate (exit 2) if it does not. Not ``test_*.py``: it runs in
+``ci/seclists.sh``, outside the required results, until AES adopts the checks
+(Catylist ADR-0007 §2.5). This is a robustness check of the
 binding, not evidence of constant-time or side-channel resistance.
 """
 
@@ -57,6 +65,13 @@ def corpus(path: str, limit: int | None = None) -> list[str]:
     return lines
 
 
+def show(value: object) -> str:
+    """repr() for a report line; a wide int (repr fails past 4300 digits) shows its width."""
+    if isinstance(value, int) and value.bit_length() > 256:
+        return f"<{'-' if value < 0 else ''}int of {value.bit_length()} bits>"
+    return repr(value)
+
+
 def as_int(text: str) -> int | None:
     for base in (10, 0):
         try:
@@ -72,7 +87,10 @@ class BindingBoundaryTests(unittest.TestCase):
         try:
             from linking_ctypes import secure_multiply_wrapper
         except OSError as exc:
-            raise unittest.SkipTest(f"libcryptomult.so is not built (make shared): {exc}") from exc
+            message = f"libcryptomult.so is not built or does not load (make shared): {exc}"
+            if os.environ.get("SECLISTS_REQUIRED") == "1":
+                raise AssertionError(message) from exc  # a required run never passes by skipping
+            raise unittest.SkipTest(message) from exc
         cls.multiply = staticmethod(secure_multiply_wrapper)
 
     def integers(self) -> list[int]:
@@ -94,20 +112,22 @@ class BindingBoundaryTests(unittest.TestCase):
         self.assertEqual(mismatches, [], f"{len(mismatches)} mismatch(es), first {mismatches[:3]}")
 
     def test_b2_non_integers_and_bad_moduli_are_refused(self):
+        # Every case must be refused with the exception it names; acceptance
+        # is always a violation (the widest modulus has 1025 limbs).
         escaped = []
-        cases = [(t, 3, 7) for t in corpus("Fuzzing/big-list-of-naughty-strings.txt", 250)]
-        cases += [(3, 5, m) for m in (1, 0, -1, -(2**64), 1 << (64 * 1024))]
-        cases += [(1.5, 2, 7), (2, None, 7), (2, 3, 7.0), (b"\x01", 2, 7)]
-        for a, b, m in cases:
+        cases = [(t, 3, 7, TypeError) for t in corpus("Fuzzing/big-list-of-naughty-strings.txt", 250)]
+        cases += [(3, 5, m, ValueError) for m in (1, 0, -1, -(2**64), 1 << (64 * 1024))]
+        cases += [(1.5, 2, 7, TypeError), (2, None, 7, TypeError), (2, 3, 7.0, TypeError), (b"\x01", 2, 7, TypeError)]
+        for a, b, m, expected in cases:
             try:
                 self.multiply(a, b, m)
-            except (TypeError, ValueError):
+            except expected:
                 continue
             except Exception as exc:  # noqa: BLE001 - any other escape is the finding
-                escaped.append(f"({a!r}, {b!r}, {m!r}) -> {type(exc).__name__}: {exc}")
+                escaped.append(f"({show(a)}, {show(b)}, {show(m)}) -> {type(exc).__name__}: {exc},"
+                               f" expected {expected.__name__}")
                 continue
-            if not all(isinstance(x, int) for x in (a, b, m)) or m <= 1:
-                escaped.append(f"({a!r}, {b!r}, {m!r}) was accepted")
+            escaped.append(f"({show(a)}, {show(b)}, {show(m)}) was accepted, expected {expected.__name__}")
         self.assertEqual(escaped, [], "\n".join(escaped[:20]))
 
 

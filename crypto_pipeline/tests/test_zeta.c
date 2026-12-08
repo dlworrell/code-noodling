@@ -16,7 +16,8 @@
  *   A114856: bad Gram points (-1)^n Z(g_n) < 0 begin 126, 134, 195, 211,
  *     232, 254, 288;
  *   A002505: g_126 rounds to 282;
- *   A013629: zeros 6709 and 6710 both have floor 7005 (Lehmer's pair). */
+ *   A013629 (floors of the zeros): zeros 6709 and 6710 both have floor 7005
+ *     (Lehmer's pair); a(341) = 599 and a(342) = 601, so N(600) = 341. */
 
 #include <assert.h>
 #include <math.h>
@@ -358,7 +359,8 @@ static void test_verify(void) {
     p.bad_gram = bad;
     p.bad_gram_cap = 2;
     assert(zz_verify(&p, &r) == ZZ_OK && r.reason == NULL);
-    assert(r.zeros_to_height == 341 && r.checkpoint_counts[0] == 29); /* A013629 */
+    /* N(600) = 341: A013629 a(341) = 599, a(342) = 601. N(100) = 29: A072080. */
+    assert(r.zeros_to_height == 341 && r.checkpoint_counts[0] == 29);
     assert(r.sign_changes_to_t0 == r.turing_bound && r.t0 >= 600.0 && r.t1 > r.t0);
     assert(r.n_brackets > 341 && r.n_bad_gram > 2);
     assert(bad[0] == 126 && bad[1] == 134);
