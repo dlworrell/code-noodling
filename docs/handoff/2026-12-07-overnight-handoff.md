@@ -432,3 +432,39 @@ No problems were found. One note: no CI job runs `make check-paper-research`, so
 **Outside these issues:** the code-noodling worker found that `dice_cpu` accepts an empty `--spec ''` with exit 0, on `dev-daily` as well. CI never hits it because the corpus drops blank lines. It is noted in the #335 body and not fixed.
 
 **In all, 40 issues stay open, fixed in 16 green PRs.** Each PR has one signed commit per issue with its own `Fixes #N` line, and every check passed.
+
+### Done: all 79 closed, 2026-12-08 05:26 UTC
+
+The owner merged all 16 fix PRs between 04:55 and 05:26 UTC. As each merged, `close_after_merge.py --apply` posted its issues' drafted comments, with the merge commit filled in, and closed them as completed.
+
+| PR | Merge commit | Issues closed |
+| --- | --- | --- |
+| AES #37 | `585eff4` | #29, #30, #31 |
+| repo_templates #34 | `38642a8` | #22 |
+| engineering-docs-toolkit #25 | `e7c6cd8` | #18, #22 |
+| openCUDA #63 | `8644a65` | #59 |
+| Catylist #82 | `0f31246` | #61, #62, #67, #68, #69, #70 |
+| Catylist #83 | `6656785` | #57, #58 |
+| Catylist #86 | `c0b7186` | #73, #74 |
+| Catylist #87 | `45da17a` | #77, #78, #79 |
+| Catylist #88 | `c447c60` | #54 |
+| atarix #177 | `b248ab3` | #106, #110 |
+| atarix #178 | `b664b14` | #100, #130 |
+| atarix #179 | `5ed211f` | #145 |
+| code-noodling #334 | `eb0ec58` | #286, #288, #291, #292, #316, #317 |
+| code-noodling #335 | `2a032d8` | #325, #326, #327, #328, #329 |
+| code-noodling #336 | `977e18c` | #318 |
+| code-noodling #337 | `54c51bc` | #287, #290 |
+
+**At 05:26 UTC no repository has an open `fitment` issue.** The safety-net check-in was cancelled, and the PR subscriptions ended with the merges.
+
+**Still for the owner:**
+
+1. **Promote and release AEMS.** PR #231 is merged into AEMS `dev-daily`, but the fitment cycle runs from `main`. Until it is released, the cycle still misses lists and already-released fixes. Until then, write one `Fixes #N` line per issue.
+2. **The 40 agent merges of 2026-12-07** (Law 4; see "Stop" above): accept them, revert some, or record approval on the PRs. The 16 PRs above were merged by the owner, so Law 4 is met for them.
+3. **Catylist's `release` environment:** confirm its settings once, as the new `docs/RELEASING.md` describes. The proxy refused this session's read.
+4. **atarix ADR-0000:** AEMS has to publish the `catylist-code-conformance` workflow, and the owner has to add it to the ruleset.
+5. **atarix #145:** the echo check runs on the real ROM only once the RTL CPU runner exists. That is an owner decision.
+6. **`make check-paper-research`** (code-noodling) runs in no CI job, so the new AKS self-test runs only by hand.
+7. **`dice_cpu --spec ''`** (code-noodling) is accepted with exit 0. This was found while fixing #329, and is not filed or fixed.
+
