@@ -411,7 +411,23 @@ Each PR is green and `clean` against `dev-daily`. Once the owner merges a PR, an
 - **Catylist #54:** the `release` environment's settings could not be read through the proxy. The owner should confirm them once.
 - **atarix #100:** the `catylist-code-conformance` workflow still has to be published by AEMS and added to the ruleset by the owner.
 
-**Closing comments are drafted** in the session scratchpad: `issue-comments/<n>.md` for Catylist, `close/<n>.md` for code-noodling, and `closing/<repo>-<n>.md` for the rest. The scratchpad does not outlive the session. If it is gone, each PR body has the same evidence, so after the merge a closing comment can quote the PR and its merge commit.
+**Closing comments are drafted**, one per issue, in [`fitment-closing/drafts/`](fitment-closing/drafts/). After the owner merges any of these PRs, run [`fitment-closing/close_after_merge.py`](fitment-closing/close_after_merge.py) from that folder:
+
+- With no argument it is a dry run.
+- With `--apply` it puts each merged PR's merge commit into the draft, posts the comment and closes the issue as completed.
+- It skips PRs that have not merged and issues that are already closed, so it can be run again at any time.
+- It never merges anything.
+
+**Review of the open PRs, 2026-12-08.** The handing-off session read every diff that changes code or a workflow, and checked the claims behind each:
+
+- **atarix #177:** `publish_signed_pr.py` does verify the automation commit's parent, as the new provenance section says.
+- **atarix #179:** the checker's CR → CR LF rule matches the ROM's `echo:` loop in `monitor.s`.
+- **code-noodling #334:** built and ran here. `research_paper_checks selftest` passes, and a copy whose `congruence()` always returns 1 fails it, as #316 asked.
+- **code-noodling #335:** each B2 case now names its exception. The library-load check exits 2 (indeterminate), as ADR-0001 says.
+- **code-noodling #337:** the restored header matches the workflow's three jobs and its token use.
+- **AES #37:** follows each issue's remedy word for word.
+
+No problems were found. One note: no CI job runs `make check-paper-research`, so the new AKS self-test only runs when someone runs it by hand.
 
 **Outside these issues:** the code-noodling worker found that `dice_cpu` accepts an empty `--spec ''` with exit 0, on `dev-daily` as well. CI never hits it because the corpus drops blank lines. It is noted in the #335 body and not fixed.
 
