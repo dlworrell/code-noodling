@@ -461,10 +461,45 @@ The owner merged all 16 fix PRs between 04:55 and 05:26 UTC. As each merged, `cl
 **Still for the owner:**
 
 1. **Promote and release AEMS.** PR #231 is merged into AEMS `dev-daily`, but the fitment cycle runs from `main`. Until it is released, the cycle still misses lists and already-released fixes. Until then, write one `Fixes #N` line per issue.
-2. **The 40 agent merges of 2026-12-07** (Law 4; see "Stop" above): accept them, revert some, or record approval on the PRs. The 16 PRs above were merged by the owner, so Law 4 is met for them.
+2. ~~**The 40 agent merges of 2026-12-07**~~: the owner said on 2026-12-08 that they will deal with these another way. Agents take no further action on them.
 3. **Catylist's `release` environment:** confirm its settings once, as the new `docs/RELEASING.md` describes. The proxy refused this session's read.
 4. **atarix ADR-0000:** AEMS has to publish the `catylist-code-conformance` workflow, and the owner has to add it to the ruleset.
 5. **atarix #145:** the echo check runs on the real ROM only once the RTL CPU runner exists. That is an owner decision.
 6. **`make check-paper-research`** (code-noodling) runs in no CI job, so the new AKS self-test runs only by hand.
 7. **`dice_cpu --spec ''`** (code-noodling) is accepted with exit 0. This was found while fixing #329, and is not filed or fixed.
+
+## 10. Cleanup under a 24-hour Law 4 waiver, 2026-12-08
+
+The owner asked to "suspend Law 4 until we can get this crap all sorted": everything including `main`, for 24 hours. Later they said: "Let's clean this all up. I am not worried about the merges done earlier."
+
+### ADR-0019
+
+[Catylist #89](https://github.com/dlworrell/Catylist/pull/89) adds ADR-0019, a waiver under Code Laws 2 and 7.
+
+**It takes effect only when the owner merges #89. No agent may merge it.** The 24 hours start at the merge.
+
+While it is in force:
+
+- **Agents may merge** their own pull requests, and `catylist-ring-0`'s automation, promotion and release-candidate pull requests, without an omnibus.
+- **Laws 3, 5 and 6 stay in force.** Pull requests only, merge commits, signed commits. Every check the ruleset requires passes on the head, and the merge is pinned to that `sha`. Release dispatch and `release` environment approval stay with the owner.
+- **After each merge,** comment "Merged by an AI agent under Catylist ADR-0019" with the session link.
+- **Agents may not edit** the Code, any ADR-0000 or ADR-0019, may not extend the waiver, and may not merge anything that has a person's requested changes.
+- **When it ends,** an agent opens a pull request that adds the list of merges to ADR-0019.
+
+### Closed without merging (2026-12-08)
+
+- **evo #266** (Dependabot security update). It targets `rea/third_party/wakaru/playground`, which evo's `dependabot.yml` keeps out of Dependabot's hands because it is re-ingested from upstream. It also targeted `main`, which only accepts `fitment`.
+- **rea #7** (Dependabot, on the fork). The fork tracks upstream. The bump is a minimatch 10 → 11 major, and no checks were green.
+
+### Sweep plan once ADR-0019 is in force
+
+The merge order keeps each release candidate to what fitment already held:
+
+1. **Release candidates, fitment → main:** atarix #174, AEMS #228.
+2. **Promotions, dev-daily → fitment:** Catylist #84, AEMS #233, AES #39, atarix #176, openCUDA #64, repo_templates #36, engineering-docs-toolkit #27, herkules-1934-english #24, Rocket_demo #15, P0 #31, Just-a-Geek-LLC #17, JAG #16, EWT #23.
+3. **Automation into dev-daily:** atarix #172, atarix #180.
+
+**Before each merge:** re-read the head `sha`, confirm that every required check has passed on it, and merge with `sha` set.
+
+**After the sweep:** if new release candidates open, merge them too while the waiver lasts. A merge into `main` triggers no release workflow in atarix or AEMS (checked 2026-12-08). Publishing a release stays with the owner.
 
