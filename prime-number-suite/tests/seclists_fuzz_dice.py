@@ -14,7 +14,8 @@ Each payload runs under a 10-second timeout and a 1 GiB address-space limit:
 
 D1 every ``--spec`` that is not ``[N]dM[+K|-K]`` with N >= 1 and 2 <= M is
    refused with exit status 2; SecLists command-injection, format-string,
-   metacharacter and naughty strings included;
+   metacharacter and naughty strings included. N, M and K are ASCII digits:
+   a spec written with other Unicode digits (``１d６``) is malformed;
 D2 SecLists numeric edge cases and naughty strings given to ``--faces``,
    ``--count`` and spec counts end with status 0 or 2: never a signal
    (uncaught exception, failed allocation), never a timeout.
@@ -37,7 +38,10 @@ import unittest
 from pathlib import Path
 
 DICE = os.environ.get("DICE_CPU", "")
-GRAMMAR = re.compile(r"(\d*)[dD](\d+)(?:[+-](\d+))?")
+# re.ASCII: without it \d matches every Unicode decimal digit ("１d６", "d٦"),
+# which int() also accepts, so such specs were classed valid and skipped in
+# D1. dice_cpu's parse_spec takes ASCII digits only (std::isdigit).
+GRAMMAR = re.compile(r"(\d*)[dD](\d+)(?:[+-](\d+))?", re.ASCII)
 INT_MAX = 2**31 - 1
 SEEDS = {
     "Fuzzing/command-injection-commix.txt": [";id", "|id", "`id`", "$(id)", "&& id", "3d6;id", "d6|id", "1d6$(id)"],
