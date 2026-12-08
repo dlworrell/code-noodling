@@ -45,7 +45,8 @@ extern "C" {
 
 /** The verification proved its claim. */
 #define ZZ_OK 0
-/** Invalid arguments or allocation failure. */
+/** Invalid arguments, an evaluation point out of range, or an exhausted
+ *  caller workspace (the slice allocates nothing itself). */
 #define ZZ_ERR_ARGS (-1)
 /** A value could not be enclosed tightly enough to decide its sign. */
 #define ZZ_ERR_EVAL (-2)

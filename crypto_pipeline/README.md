@@ -106,7 +106,11 @@ transform order and coefficient bounds.
 
 ## Build and verification
 
-Run from `crypto_pipeline/` on Linux with GCC or Clang and Python 3:
+Run from `crypto_pipeline/` on Linux with GCC or Clang and Python 3. `make all`
+also builds `test_zeta` and `zeta_verify`, which link MPFR and GMP, so it fails
+unless their development headers are installed (on Debian or Ubuntu,
+`libmpfr-dev`, which pulls in `libgmp-dev`). `make bounds-sanitize` needs them
+too, for its zeta step; no other target links them.
 
 ```sh
 make clean
@@ -121,13 +125,21 @@ python3 tests/test_prime.py
 ./test_ecpp
 ./test_mixed
 ./test_mixed_depth
+./test_zeta
 python3 tests/test_pocklington.py
 python3 tests/test_ecpp.py
 python3 tests/test_mixed.py
+python3 tests/test_zeta.py
 python3 benchmark_multiply.py
 bash ci/fuzz.sh exhaustive
 bash ci/fuzz.sh smoke
 ```
+
+`./test_zeta` and `python3 tests/test_zeta.py` need MPFR as above.
+`tests/test_zeta.py` runs `./zeta_verify` to T = 10^4 twice; its
+Euler–Maclaurin run takes several minutes, its Riemann–Siegel run seconds.
+`ci/validate.sh` runs both zeta tests: `./test_zeta` in its `smoke` and
+`memcheck` (Valgrind) steps, `tests/test_zeta.py` in `differential`.
 
 Coverage-guided fuzzing (`bash ci/fuzz.sh libfuzzer`, needs clang and the
 libFuzzer runtime) and what the fuzz and exhaustive checks do and do not show

@@ -103,12 +103,16 @@ int main(void) {
 
     /* 3. Arguments. */
     failed = 5;
+    /* errno is cleared before every call (as in test_mixed.c). */
     errno = 0;
     assert(crypto_ecpp_verify(NULL, 1, 0, &failed) == -1 && errno == EINVAL && failed == 5);
+    errno = 0;
     assert(crypto_ecpp_verify(chain, 0, 0, &failed) == -1 && errno == EINVAL && failed == 5);
     c1[0] = chain[0]; c1[0].y = NULL;
+    errno = 0;
     assert(crypto_ecpp_verify(c1, 1, 0, &failed) == -1 && errno == EINVAL && failed == 0);
     c1[0] = chain[0]; c1[0].limbs = 0;
+    errno = 0;
     assert(crypto_ecpp_verify(c1, 1, 0, NULL) == -1 && errno == EINVAL);
     assert(crypto_ecpp_verify(chain, 2, 0, NULL) == 0);
     printf("[PASS] arguments\n");
