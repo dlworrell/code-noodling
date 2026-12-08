@@ -539,3 +539,24 @@ atarix's `dev-daily` ruleset requires no checks, so for atarix #172 and #180 eve
 
 **Still open.** code-noodling #339 (RC, 2026-12-08) is waiting for `audit-and-test`. A watcher merges it when every required check passes, and picks up any new release candidates.
 
+### 11:20 to 11:40 UTC: a release-gate defect, and a process miss
+
+**The defect.** The fitment reviewer filed major findings herkules-1934-english #26, openCUDA #66 and repo_templates #38, all the same defect. The Dec-7 release-gate fix (the AES #40 class, "exclude own jobs by run id") left out only the *current* Release run's check runs. Jobs of a dispatched Release run report check runs on main's head. So a refused or rejected earlier attempt would block every later release of that commit.
+
+**Where it is:**
+
+- **On fitment and dev-daily:** Catylist, AES, herkules and the five small repos.
+- **Also on main:** engineering-docs-toolkit, openCUDA and repo_templates. Their RCs merged before or as the finding was filed.
+
+AEMS, atarix, evo and code-noodling use a different gate and are not affected.
+
+**The fix.** List the workflow's runs for the commit, by the current run's workflow id, and leave out check runs from any of them. The verify job gets `actions: read`.
+
+- **Shared shell gate** (patch in `adr0019/patch_relgate.py`): herkules #27 (Fixes #26), Catylist #90, AES #41, Rocket_demo #17, P0 #33, Just-a-Geek-LLC #19, JAG #18, EWT #25 and engineering-docs-toolkit #30.
+- **openCUDA #68** (Fixes #66). Python `release_gate.py` gains `--release-runs`, with 4 new tests that fail on the old gate.
+- **repo_templates #40** (Fixes #38), in `release-publish.yml`.
+
+**Process miss (disclosed to the owner).** openCUDA RC #67 and repo_templates RC #39 were merged at 11:22:51 and 11:22:58. That was after the reviewer had filed #66 (11:21:06) and #38 (11:21:48) against them. The merge helper checked only required checks, which were green. It now also refuses a merge into the default branch while a `blocker` or `major` fitment issue is open. No release was published, so the defect reached main but nothing shipped.
+
+**Not affected by the defect:** no repo has published a release since. Each repo's release still needs the owner's dispatch and environment approval.
+

@@ -17,3 +17,14 @@
 2026-12-08T11:20:05Z	atarix	#180	audit(atarix): update document authority census	automation/document-authority-census->dev-daily	6560a10	c183cc9
 2026-12-08T11:21:27Z	evo	#280	Release candidate from fitment (2026-12-08)	fitment->main	8c1705c	b4b549b
 2026-12-08T11:21:34Z	engineering-docs-toolkit	#29	Release candidate from fitment (2026-12-08)	fitment->main	1c088ef	ccf84e3
+2026-12-08T11:22:47Z	openCUDA	#67	Release candidate from fitment (2026-12-08)	fitment->main	15e6416	e29f26c
+2026-12-08T11:22:53Z	repo_templates	#39	Release candidate from fitment (2026-12-08)	fitment->main	deba50f	6d9df99
+2026-12-08T11:29:36Z	code-noodling	#339	Release candidate from fitment (2026-12-08)	fitment->main	141a011	83e4ffd
+2026-12-08T11:34:12Z	Catylist	#90	fix(release): leave out every Release run on the commit, not only this one	fix/release-gate-earlier-runs->dev-daily	ba9cbfe	6c19574
+2026-12-08T11:34:20Z	AES	#41	fix(release): leave out every Release run on the commit, not only this one	fix/release-gate-earlier-runs->dev-daily	eafe537	9181a34
+2026-12-08T11:34:27Z	Rocket_demo	#17	fix(release): leave out every Release run on the commit, not only this one	fix/release-gate-earlier-runs->dev-daily	25b117e	6a2098f
+2026-12-08T11:34:33Z	P0	#33	fix(release): leave out every Release run on the commit, not only this one	fix/release-gate-earlier-runs->dev-daily	a81274d	c0fea30
+2026-12-08T11:34:40Z	Just-a-Geek-LLC	#19	fix(release): leave out every Release run on the commit, not only this one	fix/release-gate-earlier-runs->dev-daily	b8819f0	00171d3
+2026-12-08T11:34:57Z	engineering-docs-toolkit	#30	fix(release): leave out every Release run on the commit, not only this one	fix/release-gate-earlier-runs->dev-daily	eb505a0	9f2a6ca
+2026-12-08T11:35:33Z	JAG	#18	fix(release): leave out every Release run on the commit, not only this one	fix/release-gate-earlier-runs->dev-daily	b74be9c	3d392f8
+2026-12-08T11:35:40Z	EWT	#25	fix(release): leave out every Release run on the commit, not only this one	fix/release-gate-earlier-runs->dev-daily	ac0f3cb	3baf059

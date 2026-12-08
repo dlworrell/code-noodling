@@ -70,6 +70,16 @@ def main():
     blocked = [u for u, s in latest.items() if s == "CHANGES_REQUESTED"]
     if blocked:
         sys.exit(f"HOLD {repo}#{num}: changes requested by {blocked}")
+    # A release candidate must not merge while a blocking fitment finding is
+    # open, even if the posted checks are still green (the fitment cycle can
+    # file a finding against a new RC after its gate check was posted).
+    default = gh(f"repos/{OWNER}/{repo}")["default_branch"]
+    if base == default:
+        issues = gh(f"repos/{OWNER}/{repo}/issues?state=open&labels=fitment&per_page=100")
+        blocking = [f"#{i['number']}" for i in issues
+                    if {l["name"] for l in i["labels"]} & {"blocker", "major"}]
+        if blocking:
+            sys.exit(f"HOLD {repo}#{num}: open blocking fitment issues {blocking}")
     req = required_contexts(repo, base)
     states = check_state(repo, sha)
     bad = {c: states.get(c, ("missing", None)) for c in req if states.get(c) != ("completed", "success")}
