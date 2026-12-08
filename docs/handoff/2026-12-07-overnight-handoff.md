@@ -392,13 +392,16 @@ Each PR is green and `clean` against `dev-daily`. Once the owner merges a PR, an
 | atarix | #177 | `bfc9b26` | #106, #110 | The inventory workflow puts its provenance in the artifact (never committed), and the inventory doc describes it. |
 | atarix | #178 | `847a406` | #100, #130 | The ADR log README says which check ADR-0000 means; the Finding 006 citations link to the in-repo review. |
 | atarix | #179 | `3c182c0` | #145 | The console transcript checker gains `--echo-input`, with 7 tests. Nothing runs the ROM's echo loop until the RTL CPU runner exists, so #145 could stay open until then. |
-| code-noodling | #334 to #337 | (being finished at 22:00 UTC) | #286–#292, #316–#318, #325–#329 | Crypto pipeline docs and tests, SecLists checks, election report docs, release header and packaging tests. |
+| code-noodling | #334 | `31d75e4` | #286, #288, #291, #292, #316, #317 | Crypto pipeline: zeta test docs, the `ZZ_ERR_ARGS` comment, `errno` resets in tests, OEIS citations, an AKS congruence self-test, and usage text. |
+| code-noodling | #335 | `cb3ed97` | #325, #326, #327, #328, #329 | SecLists checks: B2 names its expected refusals, an unloadable library is indeterminate (exit 2), the ADR-0001 rollback note, the findings table in the past tense, and an ASCII-only dice grammar. |
+| code-noodling | #336 | `3a67dc0` | #318 | Election report docs: withheld contests, the pinned advisories, and replay status. |
+| code-noodling | #337 | `a4f50d3` | #287, #290 | The `release.yml` header is restored, and a test covers the packaging refusals. |
 
 **For the owner to judge (Law 4):**
 
-- Catylist #82, #83 and #87 change ADRs.
+- Catylist #82, #83 and #87, and code-noodling #335 (ADR-0001), change ADRs.
 - AES #37 changes the wording of adopted standards.
-- Catylist #88 and atarix #177 and #179 touch workflows: comments only in Catylist's `release.yml`; non-required workflows in atarix.
+- Catylist #88, code-noodling #337, and atarix #177 and #179 touch workflows: comments only in the two `release.yml` files; non-required workflows in atarix.
 
 **Calls the workers made that the owner may want to check:**
 
@@ -408,4 +411,8 @@ Each PR is green and `clean` against `dev-daily`. Once the owner merges a PR, an
 - **Catylist #54:** the `release` environment's settings could not be read through the proxy. The owner should confirm them once.
 - **atarix #100:** the `catylist-code-conformance` workflow still has to be published by AEMS and added to the ruleset by the owner.
 
-**Closing comments are drafted** in the session scratchpad: `issue-comments/<n>.md` for Catylist, and `closing/<repo>-<n>.md` for the rest. The scratchpad does not outlive the session. If it is gone, each PR body has the same evidence, so after the merge a closing comment can quote the PR and its merge commit.
+**Closing comments are drafted** in the session scratchpad: `issue-comments/<n>.md` for Catylist, `close/<n>.md` for code-noodling, and `closing/<repo>-<n>.md` for the rest. The scratchpad does not outlive the session. If it is gone, each PR body has the same evidence, so after the merge a closing comment can quote the PR and its merge commit.
+
+**Outside these issues:** the code-noodling worker found that `dice_cpu` accepts an empty `--spec ''` with exit 0, on `dev-daily` as well. CI never hits it because the corpus drops blank lines. It is noted in the #335 body and not fixed.
+
+**In all, 40 issues stay open, fixed in 16 green PRs.** Each PR has one signed commit per issue with its own `Fixes #N` line, and every check passed.
