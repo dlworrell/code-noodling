@@ -17120,7 +17120,7 @@ Lifecycle: final_tabulation; tabulation stage: unknown. Authority: https://www3.
 
 Latest input label 2026-11-24T16:22; 668 source representations of contests; overlapping jurisdictions may appear separately. Individual source dates may be older; this label is not an authoritative current-count time.
 
-Generated: 2026-12-03T08:41:18+00:00. Per-source vintages and coverage findings are listed in analysis.json (source_summary and coverage_summary).
+Generated: 2026-12-08T10:24:35+00:00. Per-source vintages and coverage findings are listed in analysis.json (source_summary and coverage_summary).
 
 ## Method and limits
 
