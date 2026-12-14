@@ -39365,7 +39365,7 @@ Lifecycle: counting; tabulation stage: unknown. Authority: https://results.votew
 
 Latest input label 2026-12-03T16:48; 1465 source representations of contests; overlapping jurisdictions may appear separately. Individual source dates may be older; this label is not an authoritative current-count time.
 
-Generated: 2026-12-08T10:24:43+00:00. Per-source vintages and coverage findings are listed in analysis.json (source_summary and coverage_summary).
+Generated: 2026-12-13T00:15:20+00:00. Per-source vintages and coverage findings are listed in analysis.json (source_summary and coverage_summary).
 
 ## Method and limits
 
