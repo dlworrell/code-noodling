@@ -87,7 +87,10 @@ jobs:
       - name: Test county and precinct breakdowns
         run: election-analysis/ci/reports.sh test 'test_election_areas.py'
 
-      - name: Generate and validate EDT reports
+      - name: Test report audit
+        run: election-analysis/ci/reports.sh test 'test_audit_reports.py'
+
+      - name: Generate, validate and audit EDT reports
         run: election-analysis/ci/reports.sh generate
 
       - name: Check generated patch formatting

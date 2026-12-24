@@ -27,6 +27,7 @@ h2 { font-size: 1.4rem; margin: 40px 0 8px; padding-bottom: 6px; border-bottom: 
 h3 { font-size: 1.1rem; margin: 28px 0 6px; }
 p, ul { margin: 0 0 12px; }
 .muted, h2 ~ p.edt-note { color: var(--muted); }
+h1, h2, h3, p, li { overflow-wrap: anywhere; }
 .table-wrap { overflow-x: auto; margin: 0 0 16px; }
 table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
 th, td { text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
@@ -72,12 +73,14 @@ def _numeric(value: str) -> bool:
     return True
 
 
-def _table(lines: list[str]) -> str:
+def _table(lines: list[str], heading_id: str = "") -> str:
     header = _cells(lines[0])
     rows = [_cells(line) for line in lines[2:] if line.strip()]
     numeric = [bool(rows) and all(_numeric(row[i]) for row in rows if i < len(row) and row[i] not in {"", "—"})
                for i in range(len(header))]
-    out = ['<div class="table-wrap"><table>', "<thead><tr>"]
+    # The heading above a table names it for a screen reader, without repeating it on the page.
+    name = f' aria-labelledby="{escape(heading_id, quote=True)}"' if heading_id else ""
+    out = [f'<div class="table-wrap"><table{name}>', "<thead><tr>"]
     out += [f'<th{" class=\"num\"" if numeric[i] else ""} scope="col">{escape(cell)}</th>' for i, cell in enumerate(header)]
     out.append("</tr></thead><tbody>")
     for row in rows:
@@ -88,29 +91,36 @@ def _table(lines: list[str]) -> str:
     return "".join(out)
 
 
-def _paragraph(node_id: str, text: str) -> str:
+def _paragraph(node_id: str, text: str, heading_id: str = "") -> str:
     lines = text.splitlines()
     if _is_table(lines):
-        return f'<section id="{escape(node_id, quote=True)}">{_table(lines)}</section>'
+        return f'<section id="{escape(node_id, quote=True)}">{_table(lines, heading_id)}</section>'
     if lines and all(line.startswith("- ") for line in lines):
         items = "".join(f"<li>{escape(line[2:])}</li>" for line in lines)
         return f'<ul id="{escape(node_id, quote=True)}">{items}</ul>'
     return f'<p id="{escape(node_id, quote=True)}">' + "<br>".join(escape(line) for line in lines) + "</p>"
 
 
-def render_node(node: dict) -> str:
+def render_node(node: dict, heading_id: str = "") -> str:
     kind = str(node.get("kind", ""))
     text = str(node.get("text", ""))
     node_id = str(node.get("id", ""))
     if kind == "document":
-        return "\n".join(render_node(child) for child in node.get("children", []) if isinstance(child, dict))
+        out = []
+        for child in node.get("children", []):
+            if not isinstance(child, dict):
+                continue
+            if str(child.get("kind", "")).startswith(("title", "heading")):
+                heading_id = str(child.get("id", ""))
+            out.append(render_node(child, heading_id))
+        return "\n".join(out)
     if kind == "title":
         return f'<h1 id="{escape(node_id, quote=True)}">{escape(text)}</h1>'
     if kind.startswith("heading"):
         level = node.get("metadata", {}).get("level") or (int(kind[7:]) if kind[7:].isdigit() else 2)
         level = max(2, min(6, int(level)))
         return f'<h{level} id="{escape(node_id, quote=True)}">{escape(text)}</h{level}>'
-    return _paragraph(node_id, text)
+    return _paragraph(node_id, text, heading_id)
 
 
 def edom_to_html(edom: dict, title: str) -> str:

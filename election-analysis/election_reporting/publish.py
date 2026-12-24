@@ -70,6 +70,8 @@ def analysis_payload(analysis: ElectionAnalysis) -> dict[str, object]:
     payload = _base_payload(analysis)
     if analysis.areas is not None:
         payload["areas"] = _areas_payload(analysis.areas)
+    if analysis.notices:
+        payload["notices"] = list(analysis.notices)
     return payload
 
 
@@ -206,8 +208,10 @@ def _area_nodes(areas) -> list[dict[str, object]]:
     nodes.append(_node(
         "areas-status", "paragraph",
         f"County snapshots: {len(snapshots.get('county', []))}; precinct snapshots: "
-        f"{len(snapshots.get('precinct', []))}. Every race's per-county votes are in county-breakdown.csv; "
-        "precinct rows are in the election's areas/ directory.",
+        f"{len(snapshots.get('precinct', []))}. "
+        + ("Per-county votes for each reviewed race are in county-breakdown.csv; " if areas.breakdown else
+           "There is no county-breakdown.csv for this report, because no race has reviewed county names yet; ")
+        + "the county and precinct rows are in the election's areas/ directory.",
     ))
     rec = areas.reconciliation
     if rec:
@@ -530,6 +534,8 @@ def _plain_lead(analysis: ElectionAnalysis) -> str:
              "certified": "Certified results.", "final_tabulation": "Final tabulation.",
              "recount_pending": "A recount is pending.", "recount_completed": "Recount completed.",
              "awaiting_results": "No results have been released yet."}.get(lifecycle, "Results status not recorded.")
+    if analysis.notices and lifecycle == "certified":
+        stage = "The election is certified, but some counts below are older than the final ones; see the notes that follow."
     text = (f"{stage} {len(contests):,} contests"
             + (f", latest source update {latest}" if latest else "") + ". ")
     if modeled:
@@ -648,6 +654,8 @@ def facebook_summary(analysis: ElectionAnalysis, report_url: str = PUBLIC_REPORT
         # reinterpret withheld/null probabilities as a table of low-risk races.
         heading = "HISTORICAL ELECTION RESULTS" if analysis.report_mode == "historical" else "ELECTION RESULTS"
         lines = [f"🗳️ {heading} — FORECASTS WITHHELD", "", analysis.title, _plain_lead(analysis), ""]
+        if analysis.notices:
+            lines += ["READ THIS FIRST", *(f"• {notice}" for notice in analysis.notices), ""]
         close = _close_races(analysis, limit=6)
         if close:
             lines += ["CLOSEST RACES (CURRENT COUNT)"]
@@ -942,6 +950,11 @@ def build_edom(analysis: ElectionAnalysis) -> dict[str, object]:
         _node("summary-heading", "heading2", "At a glance", level=2),
         _node("summary-lead", "paragraph", _plain_lead(analysis)),
     ]
+    if analysis.notices:
+        children += [
+            _node("notices-heading", "heading3", "Read this first", level=3),
+            _node("notices", "paragraph", "\n".join(f"- {notice}" for notice in analysis.notices)),
+        ]
     close = _close_races(analysis, limit=10)
     if close:
         children += [

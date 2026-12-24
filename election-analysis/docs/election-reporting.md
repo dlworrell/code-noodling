@@ -695,7 +695,7 @@ election-analysis/reports/<state>/<election day>/
 ├── election-analysis.md
 ├── election-analysis.html
 ├── facebook-summary.txt
-├── county-breakdown.csv          when the election declares [[areas]]
+├── county-breakdown.csv          when a race has reviewed county names
 └── edt/document/
     ├── validation.json
     ├── validation.md
@@ -704,6 +704,26 @@ election-analysis/reports/<state>/<election day>/
     ├── quality.json
     └── quality.md
 ```
+
+### Audit of the generated reports
+
+`ci/reports.sh generate` ends by running `ci/audit_reports.py`, which shares no code
+with the generator. It fails the build when a vote differs from the saved input (or
+from the original download, where that is JSON or Alaska's CSV), when the HTML or
+Markdown leaves out or changes a race, when a table has no name for a screen reader,
+or when a report names a file that is not there. EDT's own quality score checks the
+document's structure only; it cannot see any of these.
+
+It warns, without failing, when an election is still marked as counting after its
+certification date or after every saved county file says the results are official. A
+person then checks the authority and updates `[election.status]`.
+
+### Notices
+
+`[election] notices` is a list of sentences shown at the top of the report and the
+social summary. Use it for something a reader must know that the counts cannot show,
+such as a recount after collection stopped. It needs `[election.status]`, and a replay
+from before that evidence hides both.
 
 ## Known limits
 
