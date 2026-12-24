@@ -37,7 +37,7 @@ Forecasts are switched off for this report (report mode: historical); even a con
 
 ## Geography: county and precinct results
 
-County snapshots: 1; precinct snapshots: 1. Every race's per-county votes are in county-breakdown.csv; precinct rows are in the election's areas/ directory.
+County snapshots: 1; precinct snapshots: 1. Per-county votes for each reviewed race are in county-breakdown.csv; the county and precinct rows are in the election's areas/ directory.
 
 Reconciliation of the 2026-09-11T10:37 county snapshot: 507 contest-choice totals compared with the statewide Summary Results, 0 mismatches. Precincts against counties: 5,874 comparisons, 0 mismatches; 151 contest-county pairs have county votes but no precinct rows in the state file.
 
@@ -7655,7 +7655,7 @@ Lifecycle: certified; tabulation stage: unknown. Authority: https://www.sos.wa.g
 
 Latest input label 2026-10-14T11:00; 298 source representations of contests; overlapping jurisdictions may appear separately. Individual source dates may be older; this label is not an authoritative current-count time.
 
-Generated: 2026-12-13T00:15:12+00:00. Per-source vintages and coverage findings are listed in analysis.json (source_summary and coverage_summary).
+Generated: 2026-12-24T10:23:33+00:00. Per-source vintages and coverage findings are listed in analysis.json (source_summary and coverage_summary).
 
 ## Method and limits
 
