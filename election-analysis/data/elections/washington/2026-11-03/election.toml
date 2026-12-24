@@ -10,16 +10,23 @@ schema_version = 2
 
 [election]
 title = "2026 General (November 3, 2026)"
+# Shown at the top of the report. Sources for the recounts, read December 24, 2026:
+# https://www.columbiagorgenews.com/news/zoller-reelected-to-klickitat-countys-board-of-commissioners-on-razor-thin-margin/article_1ad6f8fa-f31c-44aa-9c25-c330e99d88f8.html
+# https://komonews.com/news/local/hand-recount-of-pierce-county-ballots-confirms-25th-district-democratic-challengers-win
+# https://www.yahoo.com/news/politics/articles/pierce-county-seat-wa-legislature-004619018.html
+notices = [
+  "Collection stopped on December 3, 2026. Two hand recounts reported by local news are not in these counts.",
+  "Klickitat County Commissioner 2: the recount found one more vote for Lori Zoller, who won by 10 votes (5,070 to 5,060). This report still shows 9.",
+  "Legislative District 25, State Representative Pos. 2: the recount took one vote from Jenn Marie Strickling, who won by 79 votes. This report still shows 80.",
+]
 
 
-# Election status (ADR-003). Evidence: every results.votewa.gov capture retrieved at
-# 2026-11-05T21:14:40Z reports "isOfficialResults": false, i.e. unofficial results
-# while counting continues. Update to "certified" (with the certification notice)
-# after the Secretary of State certifies (scheduled 2026-12-03).
+# Election status (ADR-003). The Secretary of State certified the results on
+# December 3, 2026. evidence_as_of is when that notice was read, not the event.
 [election.status]
-lifecycle = "counting"
-authority_url = "https://results.votewa.gov/results/public/washington"
-evidence_as_of = 2026-11-05T21:14:40Z
+lifecycle = "certified"
+authority_url = "https://www.sos.wa.gov/about-office/news/2026/secretary-state-certifies-nov-3-general-election-results"
+evidence_as_of = 2026-12-24T10:30:00Z
 
 [analysis]
 write_in_labels = ["write-in", "write in"]
