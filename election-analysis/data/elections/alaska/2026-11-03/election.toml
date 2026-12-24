@@ -26,7 +26,7 @@ notices = [
 [election.status]
 lifecycle = "certified"
 authority_url = "https://www.elections.alaska.gov/election-results/e/?id=26genr"
-evidence_as_of = 2026-12-24T10:30:00Z
+evidence_as_of = 2026-12-24T10:05:00Z
 
 [analysis]
 write_in_labels = ["write-in", "write in"]
