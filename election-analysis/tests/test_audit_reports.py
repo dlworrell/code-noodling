@@ -10,10 +10,12 @@ from __future__ import annotations
 import gzip
 import importlib.util
 import json
+import re
 import shutil
 import tempfile
 import unittest
 from dataclasses import replace
+from collections import Counter
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -21,6 +23,8 @@ from election_reporting.analysis import analyze_election
 from election_reporting.config import load_config
 from election_reporting.model import ElectionReportError
 from election_reporting.publish import build_edom, facebook_summary, publish
+
+from test_election_reporting import counting_config, result_rows, write_summary_xlsx
 
 SCOPE = Path(__file__).resolve().parents[1]
 SPEC = importlib.util.spec_from_file_location("audit_reports", SCOPE / "ci" / "audit_reports.py")
@@ -101,6 +105,71 @@ class AuditTests(unittest.TestCase):
         self.save_raw()
         self.assertIn("original download", " ".join(self.run_audit()[0]))
 
+    def add_second_race(self) -> None:
+        text = ROWS + "2.00,Clerk,c2,1,Cy,90,50,0,0\n2.00,Clerk,c2,2,Di,90,30,0,0\n"
+        (self.data / "input/test-county/2026-11-24-1200.csv").write_text(text, encoding="utf-8")
+        shutil.rmtree(self.data / "raw/test-county")
+
+    def test_a_race_missing_from_every_output_is_found(self) -> None:
+        # The report is built from one race; the saved file really has two.
+        self.build()
+        self.add_second_race()
+        self.assertEqual(self.run_audit()[0],
+                         ["test-county: contest c2 (clerk) from 2026-11-24T12:00 is not in the analysis"])
+
+    def test_an_empty_report_is_found(self) -> None:
+        self.build()
+        path = self.report / "analysis.json"
+        analysis = json.loads(path.read_text(encoding="utf-8"))
+        analysis["races"] = []
+        path.write_text(json.dumps(analysis), encoding="utf-8")
+        self.assertIn("contest c1 (mayor)", " ".join(self.run_audit()[0]))
+
+    def test_older_or_unread_files_are_found(self) -> None:
+        self.build()
+        newer = self.data / "input/test-county/2026-11-25-1200.csv"
+        newer.write_text(ROWS, encoding="utf-8")
+        self.assertIn("2026-11-25-1200.csv was not read", " ".join(self.run_audit()[0]))
+        path = self.report / "analysis.json"
+        analysis = json.loads(path.read_text(encoding="utf-8"))
+        analysis["inputs"].append({**analysis["inputs"][0], "path": newer.name, "timestamp": "2026-11-25T12:00"})
+        path.write_text(json.dumps(analysis), encoding="utf-8")
+        self.assertIn("reported from the older 2026-11-24T12:00", " ".join(self.run_audit()[0]))
+
+    def test_tables_swapped_between_races_are_found(self) -> None:
+        self.add_second_race()
+        self.build()
+        self.assertEqual(self.run_audit()[0], [])
+        for name, form in (("election-analysis.html", "HTML"), ("election-analysis.md", "Markdown")):
+            with self.subTest(form=form):
+                path = self.report / name
+                original = path.read_text(encoding="utf-8")
+                pattern = (r"<thead><tr><th[^>]*>Choice</th>.*?</tbody>" if form == "HTML"
+                           else r"\| Choice \| Votes \| Share \|\n(?:\|.*\n)+")
+                first, second = re.findall(pattern, original)
+                swapped = original.replace(first, "@@").replace(second, first).replace("@@", second)
+                path.write_text(swapped, encoding="utf-8")
+                self.assertEqual(self.run_audit()[0],
+                                 [f"{form} report: 2 races missing or wrong, 2 not in the analysis"])
+                path.write_text(original, encoding="utf-8")
+
+    def test_workbook_input_is_read(self) -> None:
+        (self.data / "input/test-county/2026-11-24-1200.csv").unlink()
+        shutil.rmtree(self.data / "raw/test-county")
+        workbook = self.data / "input/test-county/2026-11-24-1200.xlsx"
+        write_summary_xlsx(workbook)
+        self.build()
+        errors, _, summary = self.run_audit()
+        self.assertEqual(errors, [])
+        self.assertIn("1 contests in the saved files, 3 vote totals", summary)
+        self.assertIn("votes differ from 2026-11-24-1200.xlsx",
+                      self.damage("analysis.json", '"votes": 50', '"votes": 51'))
+
+    def test_workbook_shared_strings_are_read(self) -> None:
+        saved = SCOPE / "data/elections/washington/2026-11-03/raw/washington/2026-12-03-1648.xlsx"
+        votes = AUDIT.workbook_votes(saved)
+        self.assertEqual(votes["7325", "initiativemeasurenoip26645"], Counter(yes=1348772, no=1864302))
+
     def test_unnamed_table_and_false_file_mention_are_found(self) -> None:
         self.build()
         self.assertIn("no name for a screen reader", self.damage("election-analysis.html", "aria-labelledby", "data-x"))
@@ -124,6 +193,30 @@ class AuditTests(unittest.TestCase):
         early = replace(config, report_mode="historical",
                         information_time=config.election_status.evidence_as_of - timedelta(seconds=1))
         self.assertNotIn("A recount changed", json.dumps(build_edom(analyze_election(early))))
+
+    def test_current_mode_social_summary_keeps_the_notices(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "inputs").mkdir()
+            (root / "inputs/2026-08-06.csv").write_text(
+                result_rows("Local Proposition 1 (Vote for 1)", "9", 100, [("Yes", 51), ("No", 48)]), encoding="utf-8")
+            path = root / "election.toml"
+            path.write_text("""schema_version = 1
+[election]
+title = "Synthetic"
+[[sources]]
+id = "s"
+path = "inputs"
+jurisdiction = "Synthetic County"
+scope = "state"
+expected_final_ballots = 200
+forecast_reliability = 75
+forecast_basis = "Synthetic"
+""", encoding="utf-8")
+            analysis = analyze_election(replace(counting_config(path), notices=("Read me.",)))
+        text = facebook_summary(analysis)
+        self.assertIn("WHAT COULD STILL CHANGE", text)
+        self.assertLess(text.index("• Read me."), text.index("HIGHEST-PROBABILITY"))
 
     def test_bad_notices_are_refused(self) -> None:
         for notices in ('notices = "text"', "notices = [1]", 'notices = [" "]'):
