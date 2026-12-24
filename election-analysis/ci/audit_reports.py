@@ -237,11 +237,11 @@ def audit(data: Path, report: Path, today: date) -> tuple[list[str], list[str], 
     inputs: dict[Path, dict[tuple[str, str], Counter]] = {}
     contests = 0
     for source_id, folder in folders.items():
-        # Newest snapshot reported for each contest, by its ID and by its name.
-        newest: dict[tuple[str, str], str] = {}
+        reported: dict[tuple[str, str], str] = {}
         for race in races_by_source[source_id]:
-            for name in (("id", race["contest_id"]), ("name", key(race["contest"]))):
-                newest[name] = max(newest.get(name, ""), race["snapshot"])
+            pair = (race["contest_id"], key(race["contest"]))
+            reported[pair] = max(reported.get(pair, ""), race["snapshot"])
+        together: list[set[tuple[str, str]]] = []
         wanted: dict[tuple[str, str], str] = {}
         for path in sorted(folder.glob("*")):
             if path.name.startswith(".") or not path.name.casefold().endswith(INPUT_SUFFIXES):
@@ -250,14 +250,22 @@ def audit(data: Path, report: Path, today: date) -> tuple[list[str], list[str], 
                 errors.append(f"{source_id}: the saved file {path.name} was not read")
                 continue
             inputs[path] = input_votes(path)
+            together.append(set(inputs[path]))
             for contest in inputs[path]:
                 wanted[contest] = max(wanted.get(contest, ""), stamps[path])
         contests += len(wanted)
-        for (contest_id, name), stamp in wanted.items():
-            reported = max(newest.get(("id", contest_id), ""), newest.get(("name", name), ""))
-            if reported < stamp:
-                errors.append(f"{source_id}: contest {contest_id} ({name}) from {stamp} is "
-                              + (f"reported from the older {reported}" if reported else "not in the analysis"))
+        for contest, stamp in wanted.items():
+            newest = reported.get(contest, "")
+            if newest < stamp:
+                # A source may rename a contest or change its ID, but two contests in
+                # one file are different ones, even when they share an ID or a name.
+                newest = max([newest, *(
+                    other_stamp for other, other_stamp in reported.items()
+                    if (other[0] == contest[0]) != (other[1] == contest[1])
+                    and not any(contest in file and other in file for file in together))])
+            if newest < stamp:
+                errors.append(f"{source_id}: contest {contest[0]} ({contest[1]}) from {stamp} is "
+                              + (f"reported from the older {newest}" if newest else "not in the analysis"))
 
     checked = originals = 0
     cache: dict[Path, dict[tuple[str, str], Counter]] = {}

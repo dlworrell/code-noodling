@@ -117,6 +117,26 @@ class AuditTests(unittest.TestCase):
         self.assertEqual(self.run_audit()[0],
                          ["test-county: contest c2 (clerk) from 2026-11-24T12:00 is not in the analysis"])
 
+    def test_a_missing_race_cannot_hide_behind_a_shared_id_or_name(self) -> None:
+        for contest_id, name in (("c1", "Clerk"), ("c2", "Mayor")):
+            with self.subTest(contest_id=contest_id, name=name):
+                path = self.data / "input/test-county/2026-11-24-1200.csv"
+                path.write_text(ROWS, encoding="utf-8")
+                self.build()
+                path.write_text(ROWS + f"2.00,{name},{contest_id},1,Cy,90,50,0,0\n", encoding="utf-8")
+                self.assertIn(f"contest {contest_id} ({name.casefold()}) from 2026-11-24T12:00 is not in the analysis",
+                              " ".join(self.run_audit()[0]))
+
+    def test_a_renamed_contest_is_not_called_missing(self) -> None:
+        older = self.data / "input/test-county/2026-11-23-1200.csv"
+        older.write_text(ROWS.replace("Mayor", "City Mayor"), encoding="utf-8")
+        self.build()
+        path = self.report / "analysis.json"
+        analysis = json.loads(path.read_text(encoding="utf-8"))
+        analysis["races"] = [r for r in analysis["races"] if r["contest"] == "Mayor"]
+        path.write_text(json.dumps(analysis), encoding="utf-8")
+        self.assertNotIn("not in the analysis\n", "\n".join(e for e in self.run_audit()[0] if "contest c1" in e) + "\n")
+
     def test_an_empty_report_is_found(self) -> None:
         self.build()
         path = self.report / "analysis.json"
