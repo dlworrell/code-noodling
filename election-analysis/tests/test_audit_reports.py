@@ -14,6 +14,7 @@ import re
 import shutil
 import tempfile
 import unittest
+import zipfile
 from dataclasses import replace
 from collections import Counter
 from datetime import date, timedelta
@@ -23,6 +24,7 @@ from election_reporting.analysis import analyze_election
 from election_reporting.config import load_config
 from election_reporting.model import ElectionReportError
 from election_reporting.publish import build_edom, facebook_summary, publish
+from election_reporting.watch.csvformat import from_votewa_data
 
 from test_election_reporting import counting_config, result_rows, write_summary_xlsx
 
@@ -64,7 +66,8 @@ class AuditTests(unittest.TestCase):
         (self.data / "input/test-county/2026-11-24-1200.csv").write_text(ROWS, encoding="utf-8")
         options = [{"name": [{"languageId": "en", "text": n}], "voteCount": v} for n, v in (("Ann | Lee", 60), ("Bo & Co", 40))]
         self.raw = {"election": {"isOfficialResults": True},
-                    "ballotItems": [{"id": "c1", "summaryResults": {"ballotOptions": options}}]}
+                    "ballotItems": [{"id": "c1", "name": [{"languageId": "en", "text": "Mayor"}],
+                                     "summaryResults": {"ballotOptions": options}}]}
         self.save_raw()
 
     def save_raw(self) -> None:
@@ -185,10 +188,92 @@ class AuditTests(unittest.TestCase):
         self.assertIn("votes differ from 2026-11-24-1200.xlsx",
                       self.damage("analysis.json", '"votes": 50', '"votes": 51'))
 
+    def test_workbook_is_compared_with_its_original_download(self) -> None:
+        shutil.rmtree(self.data / "raw/test-county")
+        (self.data / "input/test-county/2026-11-24-1200.csv").unlink()
+        workbook = self.data / "input/test-county/2026-11-24-1200.xlsx"
+        write_summary_xlsx(workbook)
+        original = self.data / "raw/test-county/2026-11-24-1200.xlsx"
+        original.parent.mkdir()
+        shutil.copy(workbook, original)
+        self.build()
+        errors, _, summary = self.run_audit()
+        self.assertEqual(errors, [])
+        self.assertIn("3 vote totals checked against inputs, 3 against original downloads", summary)
+        with zipfile.ZipFile(original) as book:
+            members = {name: book.read(name) for name in book.namelist()}
+        sheet = "xl/worksheets/sheet1.xml"
+        self.assertEqual(members[sheet].count(b"<v>50</v>"), 1)
+        members[sheet] = members[sheet].replace(b"<v>50</v>", b"<v>51</v>")
+        with zipfile.ZipFile(original, "w") as book:
+            for name, content in members.items():
+                book.writestr(name, content)
+        errors, _, _ = self.run_audit()
+        self.assertEqual(len(errors), 1)
+        self.assertIn("votes differ from the original download 2026-11-24-1200.xlsx", errors[0])
+
+    def test_originals_keep_contests_that_share_an_id_apart(self) -> None:
+        (self.data / "input/test-county/2026-11-24-1200.csv").write_text(
+            ROWS + "2.00,Clerk,c1,1,Cy,90,50,0,0\n2.00,Clerk,c1,2,Di,90,30,0,0\n", encoding="utf-8")
+        options = [{"name": [{"languageId": "en", "text": n}], "voteCount": v} for n, v in (("Cy", 50), ("Di", 30))]
+        self.raw["ballotItems"].append({"id": "c1", "name": [{"languageId": "en", "text": "Clerk"}],
+                                        "summaryResults": {"ballotOptions": options}})
+        raw_json = self.data / "raw/test-county/2026-11-24-1200.json.gz"
+        raw_csv = raw_json.with_name("2026-11-24-1200.csv.gz")
+        table = ("Contest_Id,Contest_title,candidate_name,total_votes\n"
+                 "c1,Mayor,Ann | Lee,60\nc1,Mayor,Bo & Co,40\nc1,Clerk,Cy,50\nc1,Clerk,Di,30\n")
+        for form, wrong in (("json", None), ("csv", table.replace("Di,30", "Di,31"))):
+            with self.subTest(form=form):
+                raw_json.unlink(missing_ok=True)
+                if form == "json":
+                    self.save_raw()
+                else:
+                    raw_csv.write_bytes(gzip.compress(table.encode()))
+                self.build()
+                errors, _, summary = self.run_audit()
+                self.assertEqual(errors, [])
+                self.assertIn("4 vote totals checked against inputs, 4 against original downloads", summary)
+                if form == "json":
+                    options[1]["voteCount"] = 31
+                    self.save_raw()
+                else:
+                    raw_csv.write_bytes(gzip.compress(wrong.encode()))
+                errors, _, _ = self.run_audit()
+                self.assertEqual(len(errors), 1)
+                self.assertIn("Clerk: votes differ from the original download", errors[0])
+
+    def test_original_with_repeated_names_and_an_empty_entry_matches_its_input(self) -> None:
+        options = [{"name": [{"languageId": "en", "text": n}], "voteCount": v} for n, v in (("Cy", 50), ("Di", 30))]
+        self.raw["ballotItems"] += [
+            {"id": "c2", "name": [{"languageId": "en", "text": "Mayor"}], "summaryResults": {"ballotOptions": options}},
+            {"id": "c3", "name": [], "summaryResults": None}]
+        self.save_raw()
+        (self.data / "input/test-county/2026-11-24-1200.csv").write_text(
+            from_votewa_data(self.raw, jurisdiction="Test County"), encoding="utf-8")
+        self.build()
+        errors, _, summary = self.run_audit()
+        self.assertEqual(errors, [])
+        self.assertIn("4 vote totals checked against inputs, 4 against original downloads", summary)
+        options[1]["voteCount"] = 31
+        self.save_raw()
+        errors, _, _ = self.run_audit()
+        self.assertEqual(len(errors), 1)
+        self.assertIn("Mayor [c2]: votes differ from the original download", errors[0])
+
     def test_workbook_shared_strings_are_read(self) -> None:
-        saved = SCOPE / "data/elections/washington/2026-11-03/raw/washington/2026-12-03-1648.xlsx"
-        votes = AUDIT.workbook_votes(saved)
-        self.assertEqual(votes["7325", "initiativemeasurenoip26645"], Counter(yes=1348772, no=1864302))
+        path = self.root / "shared.xlsx"
+        write_summary_xlsx(path, shared_strings=True)
+        with zipfile.ZipFile(path) as book:
+            self.assertIn(b't="s"', book.read("xl/worksheets/sheet1.xml"))
+        self.assertEqual(AUDIT.workbook_votes(path),
+                         {("180108", "usrepresentativecongressionaldistrict8"): Counter(first=50, second=25, third=24)})
+
+    def test_paragraphs_and_headings_inside_a_table_stay_in_it(self) -> None:
+        page = AUDIT.Page()
+        page.feed("<h2>Mayor</h2><table><caption><p>Votes</p></caption><tr><th><h3>Choice</h3></th><th>Votes</th></tr>"
+                  "<tr><td><p>Ann</p></td><td>60</td></tr></table><p>After</p>")
+        self.assertEqual(page.parts, [("heading", "Mayor"), ("table", [["Choice", "Votes"], ["Ann", "60"]]),
+                                      ("text", "After")])
 
     def test_unnamed_table_and_false_file_mention_are_found(self) -> None:
         self.build()
@@ -213,6 +298,17 @@ class AuditTests(unittest.TestCase):
         early = replace(config, report_mode="historical",
                         information_time=config.election_status.evidence_as_of - timedelta(seconds=1))
         self.assertNotIn("A recount changed", json.dumps(build_edom(analyze_election(early))))
+
+    def test_certified_lead_with_and_without_notices(self) -> None:
+        plain = "Certified results. "
+        noted = "The election is certified; the notes that follow say what these counts do not show. "
+        for notices, shown, hidden in (("", plain, noted), ('notices = ["First choices only."]', noted, plain)):
+            with self.subTest(notices=notices):
+                self.build(notices=notices)
+                for name in ("election-analysis.md", "facebook-summary.txt"):
+                    text = (self.report / name).read_text(encoding="utf-8")
+                    self.assertIn(shown, text)
+                    self.assertNotIn(hidden, text)
 
     def test_current_mode_social_summary_keeps_the_notices(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
@@ -242,6 +338,14 @@ forecast_basis = "Synthetic"
         for notices in ('notices = "text"', "notices = [1]", 'notices = [" "]'):
             with self.subTest(notices=notices), self.assertRaises(ElectionReportError):
                 self.build(notices=notices)
+
+    def test_notices_without_an_election_status_are_refused(self) -> None:
+        text = CONFIG.format(lifecycle="certified", notices='notices = ["A recount."]')
+        status = text[text.index("[election.status]"):text.index("[analysis]")]
+        path = self.data / "election.toml"
+        path.write_text(text.replace(status, ""), encoding="utf-8")
+        with self.assertRaisesRegex(ElectionReportError, "needs \\[election.status\\]"):
+            load_config(path)
 
 
 if __name__ == "__main__":

@@ -25,7 +25,7 @@
         "kind": "paragraph",
         "metadata": {},
         "source_regions": [],
-        "text": "The election is certified, but some counts below are older than the final ones; see the notes that follow. 571 contests, latest source update 2026-12-04T00:48:34+00:00. No forecasts are published for this report; the margins below are counts, not predictions."
+        "text": "The election is certified; the notes that follow say what these counts do not show. 571 contests, latest source update 2026-12-04T00:48:34+00:00. No forecasts are published for this report; the margins below are counts, not predictions."
       },
       {
         "children": [],
@@ -141797,7 +141797,7 @@
         "kind": "paragraph",
         "metadata": {},
         "source_regions": [],
-        "text": "Generated: 2026-12-24T10:23:39+00:00. Per-source vintages and coverage findings are listed in analysis.json (source_summary and coverage_summary)."
+        "text": "Generated: 2026-12-25T04:04:49+00:00. Per-source vintages and coverage findings are listed in analysis.json (source_summary and coverage_summary)."
       },
       {
         "children": [],

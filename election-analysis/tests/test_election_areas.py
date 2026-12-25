@@ -22,7 +22,7 @@ from election_reporting.analysis import analyze_election
 from election_reporting.config import load_config
 from election_reporting.ingest import iter_xlsx_sheet_rows
 from election_reporting.model import ElectionReportError
-from election_reporting.publish import build_edom, county_breakdown_csv
+from election_reporting.publish import build_edom, county_breakdown_csv, publish
 
 HEAD = ["Precinct", "County", "Office Name", "Contest ID", "Ballot Name", "Choice ID", "Party", "Total"]
 GOV = ("U.S. Representative - Congressional District 3", "179111")
@@ -275,6 +275,19 @@ class AnalysisTests(unittest.TestCase):
         texts = [child["text"] for child in edom["root"]["children"]]
         self.assertIn("Geography: county and precinct results", texts)
         self.assertTrue(any("0 mismatches" in t for t in texts))
+
+    def test_report_says_whether_there_is_a_county_breakdown(self) -> None:
+        path = self.election() / "election.toml"
+        output = path.parent / "report"
+        present, absent = "are in county-breakdown.csv", "There is no county-breakdown.csv for this report"
+        # The second report reuses the folder, so the first one's file must go too.
+        for config, exists in ((self.reviewed(path), True), (load_config(path), False)):
+            with self.subTest(exists=exists):
+                publish(analyze_election(config), output)
+                self.assertEqual((output / "county-breakdown.csv").is_file(), exists)
+                for name in ("election-analysis.md", "election-analysis.html"):
+                    text = (output / name).read_text(encoding="utf-8")
+                    self.assertEqual((present in text, absent in text), (exists, not exists))
 
     def test_remaining_ballot_flags(self) -> None:
         remaining = (
