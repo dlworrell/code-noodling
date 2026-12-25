@@ -166,6 +166,7 @@ def write_summary_xlsx(
     path: Path,
     reported_ballots: int = 100,
     extra_members: dict[str, str] | None = None,
+    shared_strings: bool = False,
 ) -> None:
     rows = [
         ["Office Name", "Contest ID", "Ballot Name", "Choice ID", "Party", "Total"],
@@ -184,9 +185,15 @@ def write_summary_xlsx(
         ["U.S. Representative - Congressional District 8", "180108", "Under Votes", "", "", 0],
     ]
 
+    shared: list[str] = []
+
     def cell(reference: str, value: object) -> str:
         if isinstance(value, int):
             return f'<c r="{reference}"><v>{value}</v></c>'
+        if shared_strings:
+            if value not in shared:
+                shared.append(str(value))
+            return f'<c r="{reference}" t="s"><v>{shared.index(str(value))}</v></c>'
         return (
             f'<c r="{reference}" t="inlineStr"><is><t>{escape(str(value))}'
             "</t></is></c>"
@@ -222,6 +229,14 @@ def write_summary_xlsx(
         archive.writestr(fixed_zip_entry("xl/workbook.xml"), workbook)
         archive.writestr(fixed_zip_entry("xl/_rels/workbook.xml.rels"), relationships)
         archive.writestr(fixed_zip_entry("xl/worksheets/sheet1.xml"), worksheet)
+        if shared_strings:
+            items = "".join(f"<si><t>{escape(text)}</t></si>" for text in shared)
+            archive.writestr(
+                fixed_zip_entry("xl/sharedStrings.xml"),
+                '<?xml version="1.0" encoding="UTF-8"?>'
+                '<sst xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">'
+                f"{items}</sst>",
+            )
         for name, payload in (extra_members or {}).items():
             archive.writestr(fixed_zip_entry(name), payload)
 

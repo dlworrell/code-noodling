@@ -242,9 +242,12 @@ class AuditTests(unittest.TestCase):
                 self.assertIn("Clerk: votes differ from the original download", errors[0])
 
     def test_workbook_shared_strings_are_read(self) -> None:
-        saved = SCOPE / "data/elections/washington/2026-11-03/raw/washington/2026-12-03-1648.xlsx"
-        votes = AUDIT.workbook_votes(saved)
-        self.assertEqual(votes["7325", "initiativemeasurenoip26645"], Counter(yes=1348772, no=1864302))
+        path = self.root / "shared.xlsx"
+        write_summary_xlsx(path, shared_strings=True)
+        with zipfile.ZipFile(path) as book:
+            self.assertIn(b't="s"', book.read("xl/worksheets/sheet1.xml"))
+        self.assertEqual(AUDIT.workbook_votes(path),
+                         {("180108", "usrepresentativecongressionaldistrict8"): Counter(first=50, second=25, third=24)})
 
     def test_paragraphs_and_headings_inside_a_table_stay_in_it(self) -> None:
         page = AUDIT.Page()
