@@ -78,7 +78,7 @@ class ReadableReportTests(unittest.TestCase):
     def test_r5_html_headings_tables_and_escaping(self) -> None:
         html = edom_to_html(build_edom(analysis(race("<script>alert(1)</script>", {"A": 2, "B": 1}))), "T")
         self.assertIn("<h2", html)
-        self.assertIn("<table>", html)
+        self.assertRegex(html, r'<table aria-labelledby="[^"]+">')
         self.assertIn("<style>", html)
         self.assertNotIn("<script>", html)
         self.assertIn("&lt;script&gt;", html)

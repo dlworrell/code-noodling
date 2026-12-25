@@ -906,6 +906,8 @@ def analyze_election(config: ElectionConfig) -> ElectionAnalysis:
         generated_at=datetime.now(timezone.utc).isoformat(timespec="seconds"),
         source_summary=summarize_sources(race_tuple),
         coverage_summary=coverage_summary,
+        # Notices rest on the election status evidence, so a replay hides both together.
+        notices=config.notices if _election_status_for_report(config).lifecycle != "unknown" else (),
     )
 
 

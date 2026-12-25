@@ -75,7 +75,7 @@ artifacts, and call the scripts in [`ci/`](ci/).
 | [`election_reporting/`](election_reporting/) | Python package: analyzer, EDT publisher, source watcher (`watch/`) and CI publisher (`ci/`) |
 | [`data/`](data/) | Watcher settings (`watch.toml`), the Alaska crosswalk, and one directory per state and election with its configuration, snapshots and `SOURCES.json` ([details](data/README.md)) |
 | [`reports/`](reports/) | Generated reports, one directory per state and election |
-| [`ci/`](ci/) | Workflow logic: `reports.sh` (tests, report generation, change detection, publishing), `watch.sh` (tests, carry-forward, fetch, publishing) and `provenance.sh`/`provenance.py`/`test_results.py` (report-only REUSE, File-ID and scope-manifest checks, test results, attestation verification) |
+| [`ci/`](ci/) | Workflow logic: `reports.sh` (tests, report generation, change detection, publishing), `audit_reports.py` (checks each generated report against its source files), `watch.sh` (tests, carry-forward, fetch, publishing) and `provenance.sh`/`provenance.py`/`test_results.py` (report-only REUSE, File-ID and scope-manifest checks, test results, attestation verification) |
 | [`tests/`](tests/) | Offline tests for every part |
 | [`tools/`](tools/) | One-off tools (the Alaska crosswalk generator) |
 | [`LICENSES/`](LICENSES/), [`REUSE.toml`](REUSE.toml) | License texts, and REUSE licensing for files that cannot carry a header (data, reports, provenance records); authored files carry SPDX headers and a `Catalyst-File-ID` |

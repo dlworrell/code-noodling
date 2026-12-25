@@ -117,6 +117,7 @@ class ElectionConfig:
     result_statuses: tuple[ResultStatusRecord, ...] = ()
     directory: Path | None = None
     audit_contract: dict[str, object] = field(default_factory=dict)
+    notices: tuple[str, ...] = ()
 
 
 @dataclass(frozen=True)
@@ -195,6 +196,7 @@ class ElectionAnalysis:
     generated_at: str = ""
     source_summary: dict[str, object] = field(default_factory=dict)
     coverage_summary: dict[str, object] = field(default_factory=dict)
+    notices: tuple[str, ...] = ()
 
 
 def format_probability(value: float | None) -> str:
