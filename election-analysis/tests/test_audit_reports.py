@@ -14,6 +14,7 @@ import re
 import shutil
 import tempfile
 import unittest
+import zipfile
 from dataclasses import replace
 from collections import Counter
 from datetime import date, timedelta
@@ -185,6 +186,30 @@ class AuditTests(unittest.TestCase):
         self.assertIn("1 contests in the saved files, 3 vote totals", summary)
         self.assertIn("votes differ from 2026-11-24-1200.xlsx",
                       self.damage("analysis.json", '"votes": 50', '"votes": 51'))
+
+    def test_workbook_is_compared_with_its_original_download(self) -> None:
+        shutil.rmtree(self.data / "raw/test-county")
+        (self.data / "input/test-county/2026-11-24-1200.csv").unlink()
+        workbook = self.data / "input/test-county/2026-11-24-1200.xlsx"
+        write_summary_xlsx(workbook)
+        original = self.data / "raw/test-county/2026-11-24-1200.xlsx"
+        original.parent.mkdir()
+        shutil.copy(workbook, original)
+        self.build()
+        errors, _, summary = self.run_audit()
+        self.assertEqual(errors, [])
+        self.assertIn("3 vote totals checked against inputs, 3 against original downloads", summary)
+        with zipfile.ZipFile(original) as book:
+            members = {name: book.read(name) for name in book.namelist()}
+        sheet = "xl/worksheets/sheet1.xml"
+        self.assertEqual(members[sheet].count(b"<v>50</v>"), 1)
+        members[sheet] = members[sheet].replace(b"<v>50</v>", b"<v>51</v>")
+        with zipfile.ZipFile(original, "w") as book:
+            for name, content in members.items():
+                book.writestr(name, content)
+        errors, _, _ = self.run_audit()
+        self.assertEqual(len(errors), 1)
+        self.assertIn("votes differ from the original download 2026-11-24-1200.xlsx", errors[0])
 
     def test_originals_keep_contests_that_share_an_id_apart(self) -> None:
         (self.data / "input/test-county/2026-11-24-1200.csv").write_text(
