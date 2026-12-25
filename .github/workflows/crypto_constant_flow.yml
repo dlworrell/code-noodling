@@ -49,6 +49,8 @@ jobs:
         optimization: [O2, O3]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       # Logic lives in the crypto_pipeline scope (Catylist ADR-0004).
       - name: Install validation tools
         run: crypto_pipeline/ci/constant_flow.sh install-tools
@@ -78,11 +80,14 @@ jobs:
         limbs: [4, 16, 32]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: oreparaz/dudect
           ref: dc269651fb2567e46755cfb2a13d3875592968b5
           path: crypto_pipeline/vendor/dudect
+          persist-credentials: false
       - name: Diagnose timing with a fixed control matrix
         run: crypto_pipeline/ci/constant_flow.sh timing --optimization ${{ matrix.optimization }} --limbs ${{ matrix.limbs }} --output build/ct-timing
       - name: Retain timing evidence
