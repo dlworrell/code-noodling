@@ -2,7 +2,7 @@
 
 ## At a glance
 
-The election is certified, but some counts below are older than the final ones; see the notes that follow. 571 contests, latest source update 2026-12-04T00:48:34+00:00. No forecasts are published for this report; the margins below are counts, not predictions.
+The election is certified; the notes that follow say what these counts do not show. 571 contests, latest source update 2026-12-04T00:48:34+00:00. No forecasts are published for this report; the margins below are counts, not predictions.
 
 ### Read this first
 
@@ -39371,7 +39371,7 @@ Lifecycle: certified; tabulation stage: unknown. Authority: https://www.sos.wa.g
 
 Latest input label 2026-12-03T16:48; 1465 source representations of contests; overlapping jurisdictions may appear separately. Individual source dates may be older; this label is not an authoritative current-count time.
 
-Generated: 2026-12-24T10:23:39+00:00. Per-source vintages and coverage findings are listed in analysis.json (source_summary and coverage_summary).
+Generated: 2026-12-25T04:04:49+00:00. Per-source vintages and coverage findings are listed in analysis.json (source_summary and coverage_summary).
 
 ## Method and limits
 
