@@ -708,11 +708,16 @@ election-analysis/reports/<state>/<election day>/
 ### Audit of the generated reports
 
 `ci/reports.sh generate` ends by running `ci/audit_reports.py`, which shares no code
-with the generator. It fails the build when a vote differs from the saved input (or
-from the original download, where that is JSON or Alaska's CSV), when the HTML or
-Markdown leaves out or changes a race, when a table has no name for a screen reader,
-or when a report names a file that is not there. EDT's own quality score checks the
-document's structure only; it cannot see any of these.
+with the generator. It lists the contests in the saved files itself and fails the build
+when a file was not read, or a contest is missing or comes from an older file. It also
+fails when a vote differs from the saved input (or from the original download, where
+that is JSON, Alaska's CSV or Washington's workbook), when the HTML or Markdown leaves
+out a race or prints its votes under another race or source, when a table has no name
+for a screen reader, or when the HTML's number of headings or tables differs from
+`canonical-document.edom.json`. The report and its folder must also agree about
+`county-breakdown.csv`: the audit fails when the report names it and it is not there,
+and when it is there and the report does not mention it. EDT's own quality score
+checks the document's structure only; it cannot see any of these.
 
 It warns, without failing, when an election is still marked as counting after its
 certification date or after every saved county file says the results are official. A
@@ -724,6 +729,10 @@ person then checks the authority and updates `[election.status]`.
 social summary. Use it for something a reader must know that the counts cannot show,
 such as a recount after collection stopped. It needs `[election.status]`, and a replay
 from before that evidence hides both.
+
+When a certified election has notices, the opening sentence says the election is
+certified and points to them instead of saying "Certified results". It does not say
+what the notices are about, so a notice about older counts must say so itself.
 
 ## Known limits
 

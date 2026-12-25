@@ -2,7 +2,14 @@
 
 ## At a glance
 
-Unofficial results; ballots are still being counted. 76 contests, latest source update 2026-11-23T21:01:34+00:00. No forecasts are published for this report; the margins below are counts, not predictions.
+The election is certified; the notes that follow say what these counts do not show. 76 contests, latest source update 2026-11-23T21:01:34+00:00. No forecasts are published for this report; the margins below are counts, not predictions.
+
+### Read this first
+
+- Alaska uses ranked-choice voting. This report shows first choices only, so the person listed as leading may not have won.
+- House District 30: Doug Massie won by 3 votes after ranked choices and a recount (3,196 to 3,193). Kevin J. McCabe led in first choices.
+- House District 29: Gerald "Garret" Nelson won by 3 votes after ranked choices and a recount (3,135 to 3,132).
+- The counts were saved on November 23, 2026 and are slightly older than the final official ones.
 
 ### Closest races in the current count
 
@@ -15815,13 +15822,13 @@ Margin history: 2026-11-14T15:46 +126.
 
 ## About this data
 
-Report mode: descriptive. Forecast target: none. Information time: unknown. Election lifecycle: counting. Experimental and uncalibrated. A versioned evidence gate checks lifecycle, source freshness, coverage, provenance, contest identity, rules and remaining-pool basis. No held-out calibration has validated predictive accuracy. Source publication range: 2026-11-04T08:50:21+00:00 to 2026-11-23T21:01:34+00:00; known source-age range: unknown. Unknown source age: 539 contest record(s); unknown count-update time: 539; incomplete/unverified coverage: 539. Configured sources without snapshots: none. Retrieval and report generation times do not advance a source's count clock.
+Report mode: descriptive. Forecast target: none. Information time: unknown. Election lifecycle: certified. Experimental and uncalibrated. A versioned evidence gate checks lifecycle, source freshness, coverage, provenance, contest identity, rules and remaining-pool basis. No held-out calibration has validated predictive accuracy. Source publication range: 2026-11-04T08:50:21+00:00 to 2026-11-23T21:01:34+00:00; known source-age range: unknown. Unknown source age: 539 contest record(s); unknown count-update time: 539; incomplete/unverified coverage: 539. Configured sources without snapshots: none. Retrieval and report generation times do not advance a source's count clock.
 
-Lifecycle: counting; tabulation stage: unknown. Authority: https://www.elections.alaska.gov/enr/26GENR/results/GA_ENR_Precinct_State_of_Alaska.csv; evidence as of 2026-11-05T18:14:43+00:00.
+Lifecycle: certified; tabulation stage: unknown. Authority: https://www.elections.alaska.gov/election-results/e/?id=26genr; evidence as of 2026-12-24T10:05:00+00:00.
 
 Latest input label 2026-11-23T12:01; 539 source representations of contests; overlapping jurisdictions may appear separately. Individual source dates may be older; this label is not an authoritative current-count time.
 
-Generated: 2026-12-13T00:15:09+00:00. Per-source vintages and coverage findings are listed in analysis.json (source_summary and coverage_summary).
+Generated: 2026-12-25T04:04:39+00:00. Per-source vintages and coverage findings are listed in analysis.json (source_summary and coverage_summary).
 
 ## Method and limits
 

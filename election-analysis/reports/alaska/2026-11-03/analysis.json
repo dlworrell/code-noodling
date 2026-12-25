@@ -7,15 +7,15 @@
     "watcher_coverage": {}
   },
   "election_status": {
-    "authority_url": "https://www.elections.alaska.gov/enr/26GENR/results/GA_ENR_Precinct_State_of_Alaska.csv",
-    "evidence_as_of": "2026-11-05T18:14:43+00:00",
-    "lifecycle": "counting",
+    "authority_url": "https://www.elections.alaska.gov/election-results/e/?id=26genr",
+    "evidence_as_of": "2026-12-24T10:05:00+00:00",
+    "lifecycle": "certified",
     "result_version": null,
     "round_id": null,
     "tabulation_stage": "unknown"
   },
   "forecast_target": "none",
-  "generated_at": "2026-12-13T00:15:09+00:00",
+  "generated_at": "2026-12-25T04:04:39+00:00",
   "information_time": null,
   "inputs": [
     {
@@ -22987,6 +22987,12 @@
     "validation_status": "experimental_uncalibrated",
     "xlsx_ballot_denominator": "maximum of reported Ballots Cast and valid votes plus overvotes plus undervotes"
   },
+  "notices": [
+    "Alaska uses ranked-choice voting. This report shows first choices only, so the person listed as leading may not have won.",
+    "House District 30: Doug Massie won by 3 votes after ranked choices and a recount (3,196 to 3,193). Kevin J. McCabe led in first choices.",
+    "House District 29: Gerald \"Garret\" Nelson won by 3 votes after ranked choices and a recount (3,135 to 3,132).",
+    "The counts were saved on November 23, 2026 and are slightly older than the final official ones."
+  ],
   "official_result_versions": [],
   "races": [
     {

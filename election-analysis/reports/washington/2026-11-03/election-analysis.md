@@ -2,7 +2,13 @@
 
 ## At a glance
 
-Unofficial results; ballots are still being counted. 571 contests, latest source update 2026-12-04T00:48:34+00:00. No forecasts are published for this report; the margins below are counts, not predictions.
+The election is certified; the notes that follow say what these counts do not show. 571 contests, latest source update 2026-12-04T00:48:34+00:00. No forecasts are published for this report; the margins below are counts, not predictions.
+
+### Read this first
+
+- Collection stopped on December 3, 2026. Two hand recounts reported by local news are not in these counts.
+- Klickitat County Commissioner 2: the recount found one more vote for Lori Zoller, who won by 10 votes (5,070 to 5,060). This report still shows 9.
+- Legislative District 25, State Representative Pos. 2: the recount took one vote from Jenn Marie Strickling, who won by 79 votes. This report still shows 80.
 
 ### Closest races in the current count
 
@@ -36,7 +42,7 @@ Forecasts are switched off for this report (report mode: descriptive); even a co
 
 ## Geography: county and precinct results
 
-County snapshots: 25; precinct snapshots: 25. Every race's per-county votes are in county-breakdown.csv; precinct rows are in the election's areas/ directory.
+County snapshots: 25; precinct snapshots: 25. There is no county-breakdown.csv for this report, because no race has reviewed county names yet; the county and precinct rows are in the election's areas/ directory.
 
 Reconciliation of the 2026-12-03T16:50 county snapshot: 987 contest-choice totals compared with the statewide Summary Results, 0 mismatches. Precincts against counties: 4,818 comparisons, 957 mismatches; 416 contest-county pairs have county votes but no precinct rows in the state file.
 
@@ -39359,13 +39365,13 @@ Margin history: 2026-11-24T16:06 +2,986.
 
 ## About this data
 
-Report mode: descriptive. Forecast target: none. Information time: unknown. Election lifecycle: counting. Experimental and uncalibrated. A versioned evidence gate checks lifecycle, source freshness, coverage, provenance, contest identity, rules and remaining-pool basis. No held-out calibration has validated predictive accuracy. Source publication range: 2026-11-25T00:06:48+00:00 to 2026-12-04T00:48:34+00:00; known source-age range: unknown. Unknown source age: 1465 contest record(s); unknown count-update time: 288; incomplete/unverified coverage: 1465. Configured sources without snapshots: none. Retrieval and report generation times do not advance a source's count clock.
+Report mode: descriptive. Forecast target: none. Information time: unknown. Election lifecycle: certified. Experimental and uncalibrated. A versioned evidence gate checks lifecycle, source freshness, coverage, provenance, contest identity, rules and remaining-pool basis. No held-out calibration has validated predictive accuracy. Source publication range: 2026-11-25T00:06:48+00:00 to 2026-12-04T00:48:34+00:00; known source-age range: unknown. Unknown source age: 1465 contest record(s); unknown count-update time: 288; incomplete/unverified coverage: 1465. Configured sources without snapshots: none. Retrieval and report generation times do not advance a source's count clock.
 
-Lifecycle: counting; tabulation stage: unknown. Authority: https://results.votewa.gov/results/public/washington; evidence as of 2026-11-05T21:14:40+00:00.
+Lifecycle: certified; tabulation stage: unknown. Authority: https://www.sos.wa.gov/about-office/news/2026/secretary-state-certifies-nov-3-general-election-results; evidence as of 2026-12-24T10:05:00+00:00.
 
 Latest input label 2026-12-03T16:48; 1465 source representations of contests; overlapping jurisdictions may appear separately. Individual source dates may be older; this label is not an authoritative current-count time.
 
-Generated: 2026-12-13T00:15:20+00:00. Per-source vintages and coverage findings are listed in analysis.json (source_summary and coverage_summary).
+Generated: 2026-12-25T04:04:49+00:00. Per-source vintages and coverage findings are listed in analysis.json (source_summary and coverage_summary).
 
 ## Method and limits
 

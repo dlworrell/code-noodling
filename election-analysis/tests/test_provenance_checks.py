@@ -220,7 +220,7 @@ class VerifyScriptTests(ScopeTest):
         stub.parent.mkdir()
         rule = (
             'case "$3" in */out/scope-manifest.json|*/out/test-results.json) '
-            '[[ "$*" == *"--source-digest aaaa "* ]] && exit 0;; esac; exit 1'
+            '[[ "$*" == *"--source-digest aaaa "* && "$*" == *"/election_provenance.yml "* ]] && exit 0;; esac; exit 1'
             if honest else "exit 0"
         )
         stub.write_text("#!/usr/bin/env bash\n" + rule + "\n")
@@ -239,11 +239,13 @@ class VerifyScriptTests(ScopeTest):
         self.assertEqual(run.returncode, 0, run.stdout + run.stderr)
         self.assertIn("one byte changed | expected fail | fail", run.stdout)
         self.assertIn("commit bbbb | expected fail | fail", run.stdout)
+        self.assertIn("workflow crypto_provenance.yml | expected fail | fail", run.stdout)
 
     def test_a_verifier_that_accepts_everything_is_caught(self) -> None:
         run = self.run_verify(honest=False)
         self.assertEqual(run.returncode, 1)
         self.assertIn("one byte changed | expected fail | pass", run.stdout)
+        self.assertIn("workflow crypto_provenance.yml | expected fail | pass", run.stdout)
 
 
 if __name__ == "__main__":

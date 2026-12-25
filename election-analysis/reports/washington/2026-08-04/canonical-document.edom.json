@@ -95,7 +95,7 @@
         "kind": "paragraph",
         "metadata": {},
         "source_regions": [],
-        "text": "County snapshots: 1; precinct snapshots: 1. Every race's per-county votes are in county-breakdown.csv; precinct rows are in the election's areas/ directory."
+        "text": "County snapshots: 1; precinct snapshots: 1. Per-county votes for each reviewed race are in county-breakdown.csv; the county and precinct rows are in the election's areas/ directory."
       },
       {
         "children": [],
@@ -26591,7 +26591,7 @@
         "kind": "paragraph",
         "metadata": {},
         "source_regions": [],
-        "text": "Generated: 2026-12-13T00:15:12+00:00. Per-source vintages and coverage findings are listed in analysis.json (source_summary and coverage_summary)."
+        "text": "Generated: 2026-12-25T04:04:42+00:00. Per-source vintages and coverage findings are listed in analysis.json (source_summary and coverage_summary)."
       },
       {
         "children": [],

@@ -28,17 +28,19 @@ case "${1:-}" in
   verify)
     # Step 4 evidence, run by the attest job: each attestation verifies for
     # the exact artifact, workflow, commit and ref, and verification fails for
-    # a copy with one byte changed and for any other commit.
+    # a copy with one byte changed, for any other commit and for any other
+    # workflow in this repository.
     output=${2:?usage: provenance.sh verify OUTPUT}
     repo=${GITHUB_REPOSITORY:?}; sha=${GITHUB_SHA:?}; ref=${GITHUB_REF:?}
     other=${OTHER_SHA:-}
     if [[ -z "$other" || "$other" =~ ^0+$ || "$other" == "$sha" ]]; then other=$(printf '%040d' 1); fi
     workflow="$repo/.github/workflows/election_provenance.yml"
+    other_workflow="$repo/.github/workflows/crypto_provenance.yml"
     base=https://catalyst.dlworrell.dev/attestation
     # shellcheck disable=SC2317  # called indirectly, through expect
     check() {
       gh attestation verify "$1" --repo "$repo" --predicate-type "$2" \
-        --signer-workflow "$workflow" --source-digest "$3" --source-ref "$ref" \
+        --signer-workflow "${4:-$workflow}" --source-digest "$3" --source-ref "$ref" \
         --deny-self-hosted-runners >/dev/null 2>&1
     }
     expect() {  # expect pass|fail DESCRIPTION -- command...
@@ -64,6 +66,7 @@ PY
       expect pass "test-results.json, test/v1, commit $sha" -- check "$output/test-results.json" "$base/test/v1" "$sha" || true
       expect fail "scope-manifest.json with one byte changed" -- check "$tampered" "$base/check/v1" "$sha" || true
       expect fail "scope-manifest.json claimed for commit $other" -- check "$output/scope-manifest.json" "$base/check/v1" "$other" || true
+      expect fail "scope-manifest.json claimed for workflow ${other_workflow##*/}" -- check "$output/scope-manifest.json" "$base/check/v1" "$sha" "$other_workflow" || true
     } | tee "$output/verification.md"
     if [[ -n "${GITHUB_STEP_SUMMARY:-}" ]]; then cat "$output/verification.md" >> "$GITHUB_STEP_SUMMARY"; fi
     grep -q "expected pass | fail\|expected fail | pass" "$output/verification.md" && failed=1
