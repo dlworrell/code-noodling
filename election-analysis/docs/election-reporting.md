@@ -713,8 +713,11 @@ when a file was not read, or a contest is missing or comes from an older file. I
 fails when a vote differs from the saved input (or from the original download, where
 that is JSON, Alaska's CSV or Washington's workbook), when the HTML or Markdown leaves
 out a race or prints its votes under another race or source, when a table has no name
-for a screen reader, or when a report names a file that is not there. EDT's own quality score checks the
-document's structure only; it cannot see any of these.
+for a screen reader, or when the HTML's number of headings or tables differs from
+`canonical-document.edom.json`. The report and its folder must also agree about
+`county-breakdown.csv`: the audit fails when the report names it and it is not there,
+and when it is there and the report does not mention it. EDT's own quality score
+checks the document's structure only; it cannot see any of these.
 
 It warns, without failing, when an election is still marked as counting after its
 certification date or after every saved county file says the results are official. A
