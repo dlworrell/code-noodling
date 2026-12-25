@@ -727,6 +727,10 @@ social summary. Use it for something a reader must know that the counts cannot s
 such as a recount after collection stopped. It needs `[election.status]`, and a replay
 from before that evidence hides both.
 
+When a certified election has notices, the opening sentence says the election is
+certified and points to them instead of saying "Certified results". It does not say
+what the notices are about, so a notice about older counts must say so itself.
+
 ## Known limits
 
 - The expected final ballot count is a planning forecast and must be updated if the
