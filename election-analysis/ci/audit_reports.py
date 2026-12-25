@@ -103,19 +103,28 @@ def input_votes(path: Path) -> dict[tuple[str, str], Counter]:
     return votes
 
 
-def english(texts: list[dict]) -> str:
-    return next((t["text"] for t in texts if t.get("languageId") == "en"), texts[0]["text"])
+def english(texts: list[dict] | None) -> str:
+    return next((t.get("text") or "" for t in texts or [] if t.get("languageId") in ("en", None)), "")
 
 
 def original_votes(path: Path) -> dict[tuple[str, str], Counter]:
-    """Votes in an original download, by the contest ID and name it gives itself."""
+    """Votes in an original download, by the contest ID and name it gives itself.
+
+    Where a download repeats a name, the saved input adds the contest ID to it.
+    """
     if path.name.endswith(".xlsx"):
         return workbook_votes(path)
     votes: dict[tuple[str, str], Counter] = defaultdict(Counter)
     if path.name.endswith(".json.gz"):
-        for item in json.loads(gzip.decompress(path.read_bytes()))["ballotItems"]:
-            contest = (item["id"], key(english(item["name"])))
-            for option in (item.get("summaryResults") or {}).get("ballotOptions") or []:
+        items = json.loads(gzip.decompress(path.read_bytes()))["ballotItems"]
+        names = [key(english(item.get("name"))) for item in items]
+        repeats = Counter(names)
+        for item, name in zip(items, names):
+            options = (item.get("summaryResults") or {}).get("ballotOptions") or []
+            if not name or not options:
+                continue
+            contest = (item["id"], name + key(item["id"]) if repeats[name] > 1 else name)
+            for option in options:
                 votes[contest][key(english(option["name"]))] += option.get("voteCount") or 0
         return votes
     text = gzip.decompress(path.read_bytes()).decode("utf-8-sig")

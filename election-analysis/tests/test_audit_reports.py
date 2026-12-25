@@ -24,6 +24,7 @@ from election_reporting.analysis import analyze_election
 from election_reporting.config import load_config
 from election_reporting.model import ElectionReportError
 from election_reporting.publish import build_edom, facebook_summary, publish
+from election_reporting.watch.csvformat import from_votewa_data
 
 from test_election_reporting import counting_config, result_rows, write_summary_xlsx
 
@@ -240,6 +241,24 @@ class AuditTests(unittest.TestCase):
                 errors, _, _ = self.run_audit()
                 self.assertEqual(len(errors), 1)
                 self.assertIn("Clerk: votes differ from the original download", errors[0])
+
+    def test_original_with_repeated_names_and_an_empty_entry_matches_its_input(self) -> None:
+        options = [{"name": [{"languageId": "en", "text": n}], "voteCount": v} for n, v in (("Cy", 50), ("Di", 30))]
+        self.raw["ballotItems"] += [
+            {"id": "c2", "name": [{"languageId": "en", "text": "Mayor"}], "summaryResults": {"ballotOptions": options}},
+            {"id": "c3", "name": [], "summaryResults": None}]
+        self.save_raw()
+        (self.data / "input/test-county/2026-11-24-1200.csv").write_text(
+            from_votewa_data(self.raw, jurisdiction="Test County"), encoding="utf-8")
+        self.build()
+        errors, _, summary = self.run_audit()
+        self.assertEqual(errors, [])
+        self.assertIn("4 vote totals checked against inputs, 4 against original downloads", summary)
+        options[1]["voteCount"] = 31
+        self.save_raw()
+        errors, _, _ = self.run_audit()
+        self.assertEqual(len(errors), 1)
+        self.assertIn("Mayor [c2]: votes differ from the original download", errors[0])
 
     def test_workbook_shared_strings_are_read(self) -> None:
         path = self.root / "shared.xlsx"
