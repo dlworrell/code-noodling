@@ -2,7 +2,7 @@
 
 ## At a glance
 
-The election is certified, but some counts below are older than the final ones; see the notes that follow. 76 contests, latest source update 2026-11-23T21:01:34+00:00. No forecasts are published for this report; the margins below are counts, not predictions.
+The election is certified; the notes that follow say what these counts do not show. 76 contests, latest source update 2026-11-23T21:01:34+00:00. No forecasts are published for this report; the margins below are counts, not predictions.
 
 ### Read this first
 
@@ -15828,7 +15828,7 @@ Lifecycle: certified; tabulation stage: unknown. Authority: https://www.election
 
 Latest input label 2026-11-23T12:01; 539 source representations of contests; overlapping jurisdictions may appear separately. Individual source dates may be older; this label is not an authoritative current-count time.
 
-Generated: 2026-12-24T10:23:31+00:00. Per-source vintages and coverage findings are listed in analysis.json (source_summary and coverage_summary).
+Generated: 2026-12-25T04:04:39+00:00. Per-source vintages and coverage findings are listed in analysis.json (source_summary and coverage_summary).
 
 ## Method and limits
 
