@@ -637,6 +637,13 @@ def _facebook_decision_item(
     )
 
 
+def _notice_lines(analysis: ElectionAnalysis) -> list[str]:
+    """The notices for either form of the social summary, before any figures."""
+    if not analysis.notices:
+        return []
+    return ["READ THIS FIRST", *(f"• {notice}" for notice in analysis.notices), ""]
+
+
 def facebook_summary(analysis: ElectionAnalysis, report_url: str = PUBLIC_REPORT_URL) -> str:
     """Build a compact, plain-text report suitable for a Facebook post."""
     counts = risk_counts(analysis)
@@ -654,8 +661,7 @@ def facebook_summary(analysis: ElectionAnalysis, report_url: str = PUBLIC_REPORT
         # reinterpret withheld/null probabilities as a table of low-risk races.
         heading = "HISTORICAL ELECTION RESULTS" if analysis.report_mode == "historical" else "ELECTION RESULTS"
         lines = [f"🗳️ {heading} — FORECASTS WITHHELD", "", analysis.title, _plain_lead(analysis), ""]
-        if analysis.notices:
-            lines += ["READ THIS FIRST", *(f"• {notice}" for notice in analysis.notices), ""]
+        lines += _notice_lines(analysis)
         close = _close_races(analysis, limit=6)
         if close:
             lines += ["CLOSEST RACES (CURRENT COUNT)"]
@@ -712,6 +718,7 @@ def facebook_summary(analysis: ElectionAnalysis, report_url: str = PUBLIC_REPORT
         _report_status(analysis),
         f"Latest filename label: {analysis.as_of.replace('T', ' ')}; individual source times and coverage vary",
         "",
+        *_notice_lines(analysis),
         (
             f"The analysis reviewed {len(analysis.races)} source representations of contests; overlapping jurisdictions may appear separately. "
             f"It modeled {len(modeled_decisions)} controlling decision boundaries "
