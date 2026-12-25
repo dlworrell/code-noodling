@@ -246,6 +246,13 @@ class AuditTests(unittest.TestCase):
         votes = AUDIT.workbook_votes(saved)
         self.assertEqual(votes["7325", "initiativemeasurenoip26645"], Counter(yes=1348772, no=1864302))
 
+    def test_paragraphs_and_headings_inside_a_table_stay_in_it(self) -> None:
+        page = AUDIT.Page()
+        page.feed("<h2>Mayor</h2><table><caption><p>Votes</p></caption><tr><th><h3>Choice</h3></th><th>Votes</th></tr>"
+                  "<tr><td><p>Ann</p></td><td>60</td></tr></table><p>After</p>")
+        self.assertEqual(page.parts, [("heading", "Mayor"), ("table", [["Choice", "Votes"], ["Ann", "60"]]),
+                                      ("text", "After")])
+
     def test_unnamed_table_and_false_file_mention_are_found(self) -> None:
         self.build()
         self.assertIn("no name for a screen reader", self.damage("election-analysis.html", "aria-labelledby", "data-x"))

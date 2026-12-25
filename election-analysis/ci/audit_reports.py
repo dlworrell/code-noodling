@@ -125,7 +125,10 @@ def original_votes(path: Path) -> dict[tuple[str, str], Counter]:
 
 
 class Page(HTMLParser):
-    """The page in reading order: ("heading" or "text", words) and ("table", rows)."""
+    """The page in reading order: ("heading" or "text", words) and ("table", rows).
+
+    Inside a table only its cells are read; a paragraph in a cell is part of it.
+    """
 
     def __init__(self) -> None:
         super().__init__()
@@ -133,25 +136,34 @@ class Page(HTMLParser):
         self.ids: set[str] = set()
         self.labels: list[str] = []
         self.words: list[str] | None = None
+        self.table: list[list[str]] | None = None
 
     def handle_starttag(self, tag, attrs):
         values = dict(attrs)
         if values.get("id"):
             self.ids.add(values["id"])
         if tag == "table":
-            self.parts.append(("table", []))
+            self.table = []
+            self.parts.append(("table", self.table))
             self.labels.append(values.get("aria-labelledby") or "")
-        elif tag == "tr":
-            self.parts[-1][1].append([])
-        elif tag in ("td", "th", "p") or re.fullmatch("h[1-6]", tag):
+        elif self.table is not None:
+            if tag == "tr":
+                self.table.append([])
+            elif tag in ("td", "th"):
+                self.words = []
+        elif tag == "p" or re.fullmatch("h[1-6]", tag):
             self.words = []
 
     def handle_endtag(self, tag):
+        if tag == "table":
+            self.table = self.words = None
         if self.words is None:
             return
         text = "".join(self.words)
-        if tag in ("td", "th"):
-            self.parts[-1][1][-1].append(text)
+        if self.table is not None:
+            if tag not in ("td", "th"):
+                return
+            self.table[-1].append(text)
         elif re.fullmatch("h[1-6]", tag):
             self.parts.append(("heading", text))
         elif tag == "p":
