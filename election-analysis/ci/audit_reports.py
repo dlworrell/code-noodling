@@ -8,9 +8,12 @@
 It shares no code with the report generator, so a mistake there is not repeated
 here. For each election it checks that:
 
+- every saved input file was read, and every contest in those files is in
+  analysis.json from the newest file that has it;
 - every vote in analysis.json equals the saved input file, and the original
-  download where that is JSON or Alaska's CSV;
-- the HTML and Markdown reports print every one of those votes, and no others;
+  download where that is JSON, Alaska's CSV or Washington's workbook;
+- the HTML and Markdown reports print each race's votes under that race's own
+  heading and source, and nothing else;
 - the HTML has every heading and table of the canonical document, and each table
   has a name;
 - a report mentions county-breakdown.csv as present only when it is.
@@ -30,10 +33,12 @@ import json
 import re
 import sys
 import tomllib
+import zipfile
 from collections import Counter, defaultdict
 from datetime import date
 from html.parser import HTMLParser
 from pathlib import Path
+from xml.etree import ElementTree
 
 
 def key(name: object) -> str:
@@ -41,86 +46,170 @@ def key(name: object) -> str:
     return "".join(c for c in str(name).casefold() if c.isalnum())
 
 
-def input_votes(path: Path) -> dict[str, Counter]:
-    votes: dict[str, Counter] = defaultdict(Counter)
-    with path.open(encoding="utf-8-sig", newline="") as stream:
-        for row in csv.DictReader(stream):
-            votes[row["Contest ID"]][key(row["Choice"])] += int(row["Votes"].replace(",", "") or 0)
+INPUT_SUFFIXES = (".csv", ".csv.xls", ".xls", ".txt", ".xlsx")
+SHEET = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
+LINK = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id"
+
+
+def workbook_votes(path: Path) -> dict[tuple[str, str], Counter]:
+    """Votes in the Summary Results sheet of a Washington workbook.
+
+    The generator reads the same input first and enforces its size limits, so an
+    oversized or malformed input stops the build before this runs.
+    """
+    with zipfile.ZipFile(path) as book:
+        shared = []
+        if "xl/sharedStrings.xml" in book.namelist():
+            for item in ElementTree.fromstring(book.read("xl/sharedStrings.xml")).iter(SHEET + "si"):
+                shared.append("".join(node.text or "" for node in item.iter(SHEET + "t")))
+        sheets = ElementTree.fromstring(book.read("xl/workbook.xml")).iter(SHEET + "sheet")
+        link = next(sheet.get(LINK) for sheet in sheets if sheet.get("name") == "Summary Results")
+        links = ElementTree.fromstring(book.read("xl/_rels/workbook.xml.rels"))
+        target = next(item.get("Target") for item in links if item.get("Id") == link)
+        member = target.lstrip("/") if target.startswith("/") else "xl/" + target
+        rows = []
+        for row in ElementTree.fromstring(book.read(member)).iter(SHEET + "row"):
+            cells = {}
+            for cell in row.iter(SHEET + "c"):
+                column = re.match("[A-Z]+", cell.get("r", ""))
+                value = cell.findtext(SHEET + "v") or ""
+                if cell.get("t") == "s":
+                    value = shared[int(value)]
+                elif cell.get("t") == "inlineStr":
+                    value = "".join(node.text or "" for node in cell.iter(SHEET + "t"))
+                cells[column.group() if column else ""] = value.strip()
+            rows.append(cells)
+    columns = {key(name): column for column, name in rows[0].items()}
+    votes: dict[tuple[str, str], Counter] = defaultdict(Counter)
+    for cells in rows[1:]:
+        value = {name: cells.get(column, "") for name, column in columns.items()}
+        # Only choices have a choice ID; ballot, overvote and undervote rows do not.
+        if value["officename"] and value["choiceid"]:
+            contest = (value["contestid"], key(value["officename"]))
+            votes[contest][key(value["ballotname"])] += int(float(value["total"].replace(",", "") or 0))
     return votes
 
 
-def original_votes(path: Path) -> dict[str, Counter] | None:
-    votes: dict[str, Counter] = defaultdict(Counter)
+def input_votes(path: Path) -> dict[tuple[str, str], Counter]:
+    """Votes by (contest ID, contest name); local contest IDs can repeat."""
+    raw = path.read_bytes()
+    if raw.startswith(b"PK"):
+        return workbook_votes(path)
+    votes: dict[tuple[str, str], Counter] = defaultdict(Counter)
+    for row in csv.DictReader(io.StringIO(raw.decode("utf-8-sig"), newline="")):
+        value = {key(name): text or "" for name, text in row.items() if name}
+        contest = (" ".join(value["contestid"].split()), key(value["contest"]))
+        votes[contest][key(value["choice"])] += int(value["votes"].replace(",", "").strip() or 0)
+    return votes
+
+
+def original_votes(path: Path, names: dict[str, str]) -> dict[tuple[str, str], Counter]:
+    """Votes in an original download, with contest names from the saved input."""
+    if path.name.endswith(".xlsx"):
+        return workbook_votes(path)
+    votes: dict[tuple[str, str], Counter] = defaultdict(Counter)
     if path.name.endswith(".json.gz"):
         for item in json.loads(gzip.decompress(path.read_bytes()))["ballotItems"]:
             for option in (item.get("summaryResults") or {}).get("ballotOptions") or []:
-                names = option["name"]
-                name = next((n["text"] for n in names if n.get("languageId") == "en"), names[0]["text"])
-                votes[item["id"]][key(name)] += option.get("voteCount") or 0
+                texts = option["name"]
+                name = next((n["text"] for n in texts if n.get("languageId") == "en"), texts[0]["text"])
+                votes[item["id"], names.get(item["id"], "")][key(name)] += option.get("voteCount") or 0
         return votes
-    if path.name.endswith(".csv.gz"):
-        text = gzip.decompress(path.read_bytes()).decode("utf-8-sig")
-        for row in csv.DictReader(io.StringIO(text)):
-            votes[row["Contest_Id"]][key(row["candidate_name"])] += int(row["total_votes"])
-        return votes
-    return None
+    text = gzip.decompress(path.read_bytes()).decode("utf-8-sig")
+    for row in csv.DictReader(io.StringIO(text)):
+        contest = row["Contest_Id"]
+        votes[contest, names.get(contest, "")][key(row["candidate_name"])] += int(row["total_votes"])
+    return votes
 
 
 class Page(HTMLParser):
-    """Headings, tables (rows of cell text) and unnamed tables."""
+    """The page in reading order: ("heading" or "text", words) and ("table", rows)."""
 
     def __init__(self) -> None:
         super().__init__()
-        self.headings = 0
-        self.tables: list[list[list[str]]] = []
-        self.unnamed = 0
+        self.parts: list[tuple[str, object]] = []
         self.ids: set[str] = set()
         self.labels: list[str] = []
-        self.cell: list[str] | None = None
+        self.words: list[str] | None = None
 
     def handle_starttag(self, tag, attrs):
         values = dict(attrs)
         if values.get("id"):
             self.ids.add(values["id"])
-        if re.fullmatch("h[1-6]", tag):
-            self.headings += 1
-        elif tag == "table":
-            self.tables.append([])
+        if tag == "table":
+            self.parts.append(("table", []))
             self.labels.append(values.get("aria-labelledby") or "")
         elif tag == "tr":
-            self.tables[-1].append([])
-        elif tag in ("td", "th"):
-            self.cell = []
+            self.parts[-1][1].append([])
+        elif tag in ("td", "th", "p") or re.fullmatch("h[1-6]", tag):
+            self.words = []
 
     def handle_endtag(self, tag):
-        if tag in ("td", "th") and self.cell is not None:
-            self.tables[-1][-1].append("".join(self.cell))
-            self.cell = None
+        if self.words is None:
+            return
+        text = "".join(self.words)
+        if tag in ("td", "th"):
+            self.parts[-1][1][-1].append(text)
+        elif re.fullmatch("h[1-6]", tag):
+            self.parts.append(("heading", text))
+        elif tag == "p":
+            self.parts.append(("text", text))
+        else:
+            return
+        self.words = None
 
     def handle_data(self, data):
-        if self.cell is not None:
-            self.cell.append(data)
+        if self.words is not None:
+            self.words.append(data)
 
 
-def markdown_tables(text: str) -> list[list[list[str]]]:
-    tables, previous = [], ""
+def markdown_parts(text: str) -> list[tuple[str, object]]:
+    parts: list[tuple[str, object]] = []
+    previous = ""
     for line in text.splitlines():
         if line.startswith("|"):
             if not previous.startswith("|"):
-                tables.append([])
+                parts.append(("table", []))
             cells = [html.unescape(c.strip().replace("\\|", "|")) for c in re.split(r"(?<!\\)\|", line)[1:-1]]
             if not all(re.fullmatch(":?-+:?", c) for c in cells):
-                tables[-1].append(cells)
+                parts[-1][1].append(cells)
+        elif re.match("#{1,6} ", line):
+            parts.append(("heading", html.unescape(line.lstrip("#"))))
+        elif line:
+            parts.append(("text", html.unescape(line)))
         previous = line
-    return tables
+    return parts
 
 
-def vote_tables(tables: list[list[list[str]]]) -> Counter:
-    """Each printed race as a set of (choice, votes)."""
+def standings(votes: Counter) -> frozenset:
+    return frozenset(votes.items())
+
+
+SOURCE = re.compile(r"Source: .*? \(([^()]+)\), snapshot (\S+?)\. Ballots with contest")
+
+
+def printed_races(parts: list[tuple[str, object]]) -> Counter:
+    """Each printed race as (heading, source, snapshot, votes).
+
+    A votes table belongs to the heading before it and the source line after it.
+    A table without that source line is kept, so it cannot go unnoticed.
+    """
     found: Counter = Counter()
-    for table in tables:
-        if table and table[0][:2] == ["Choice", "Votes"]:
-            found[frozenset(Counter((key(r[0]), int(r[1].replace(",", ""))) for r in table[1:]).items())] += 1
+    heading, table = "", None
+    for kind, value in [*parts, ("heading", "")]:
+        if kind == "heading":
+            if table is not None:
+                found[heading, "", "", standings(table)] += 1
+            heading, table = key(value), None
+        elif kind == "table" and value and value[0][:2] == ["Choice", "Votes"]:
+            if table is not None:
+                found[heading, "", "", standings(table)] += 1
+            table = Counter()
+            for row in value[1:]:
+                table[key(row[0])] += int(row[1].replace(",", ""))
+        elif kind == "text" and (match := SOURCE.match(value)):
+            found[heading, match[1], match[2], standings(table or Counter())] += 1
+            table = None
     return found
 
 
@@ -134,53 +223,96 @@ def audit(data: Path, report: Path, today: date) -> tuple[list[str], list[str], 
     errors: list[str] = []
     warnings: list[str] = []
     analysis = json.loads((report / "analysis.json").read_text(encoding="utf-8"))
-    files = {(i["source_id"], i["timestamp"]): Path(i["path"]).name for i in analysis["inputs"]}
-    cache: dict[Path, dict[str, Counter] | None] = {}
+    with (data / "election.toml").open("rb") as stream:
+        sources = tomllib.load(stream).get("sources", [])
+    folders = {source["id"]: data / source["path"] for source in sources}
+    files = {(i["source_id"], i["timestamp"]): folders[i["source_id"]] / Path(i["path"]).name
+             for i in analysis["inputs"] if i["source_id"] in folders}
+    stamps = {path: stamp for (_, stamp), path in files.items()}
+    races_by_source = defaultdict(list)
+    for race in analysis["races"]:
+        races_by_source[race["source_id"]].append(race)
+
+    # What should be there comes from the folders, not from the analysis.
+    inputs: dict[Path, dict[tuple[str, str], Counter]] = {}
+    contests = 0
+    for source_id, folder in folders.items():
+        reported: dict[tuple[str, str], str] = {}
+        for race in races_by_source[source_id]:
+            pair = (race["contest_id"], key(race["contest"]))
+            reported[pair] = max(reported.get(pair, ""), race["snapshot"])
+        together: list[set[tuple[str, str]]] = []
+        wanted: dict[tuple[str, str], str] = {}
+        for path in sorted(folder.glob("*")):
+            if path.name.startswith(".") or not path.name.casefold().endswith(INPUT_SUFFIXES):
+                continue
+            if path not in stamps:
+                errors.append(f"{source_id}: the saved file {path.name} was not read")
+                continue
+            inputs[path] = input_votes(path)
+            together.append(set(inputs[path]))
+            for contest in inputs[path]:
+                wanted[contest] = max(wanted.get(contest, ""), stamps[path])
+        contests += len(wanted)
+        for contest, stamp in wanted.items():
+            newest = reported.get(contest, "")
+            if newest < stamp:
+                # A source may rename a contest or change its ID, but two contests in
+                # one file are different ones, even when they share an ID or a name.
+                newest = max([newest, *(
+                    other_stamp for other, other_stamp in reported.items()
+                    if (other[0] == contest[0]) != (other[1] == contest[1])
+                    and not any(contest in file and other in file for file in together))])
+            if newest < stamp:
+                errors.append(f"{source_id}: contest {contest[0]} ({contest[1]}) from {stamp} is "
+                              + (f"reported from the older {newest}" if newest else "not in the analysis"))
+
     checked = originals = 0
+    cache: dict[Path, dict[tuple[str, str], Counter]] = {}
+    expected: Counter = Counter()
     for race in analysis["races"]:
         label = f"{race['source_id']}: {race['contest']}"
         shown = Counter()
         for choice in race["choices"]:
             shown[key(choice["name"])] += choice["votes"]
-        name = files.get((race["source_id"], race["snapshot"]))
-        path = data / "input" / race["source_id"] / (name or "missing")
-        if not path.is_file():
+        title = race["contest"] if race["controlling"] else f"{race['contest']} ({race['jurisdiction']} portion)"
+        expected[key(title), race["source_id"], race["snapshot"], standings(shown)] += 1
+        path = files.get((race["source_id"], race["snapshot"]))
+        if path not in inputs:
             errors.append(f"{label}: the input file for {race['snapshot']} is missing")
             continue
-        if path not in cache:
-            cache[path] = input_votes(path)
-        if cache[path].get(race["contest_id"]) != shown:
+        contest = (race["contest_id"], key(race["contest"]))
+        if inputs[path].get(contest) != shown:
             errors.append(f"{label}: votes differ from {path.name}")
         checked += len(shown)
-        for suffix in (".json.gz", ".csv.gz"):
+        for suffix in (".json.gz", ".csv.gz", ".xlsx"):
             raw = data / "raw" / race["source_id"] / (path.stem + suffix)
             if not raw.is_file():
                 continue
             if raw not in cache:
-                cache[raw] = original_votes(raw)
-            if cache[raw].get(race["contest_id"]) != shown:
+                cache[raw] = original_votes(raw, dict(inputs[path].keys()))
+            if cache[raw].get(contest) != shown:
                 errors.append(f"{label}: votes differ from the original download {raw.name}")
             originals += len(shown)
 
-    expected = Counter(
-        frozenset(Counter((key(c["name"]), c["votes"]) for c in race["choices"]).items())
-        for race in analysis["races"] if race["choices"])
     page_text = (report / "election-analysis.html").read_text(encoding="utf-8")
     page = Page()
     page.feed(page_text)
     markdown = (report / "election-analysis.md").read_text(encoding="utf-8")
-    for form, tables in (("HTML", page.tables), ("Markdown", markdown_tables(markdown))):
-        printed = vote_tables(tables)
+    for form, parts in (("HTML", page.parts), ("Markdown", markdown_parts(markdown))):
+        printed = printed_races(parts)
         if printed != expected:
             errors.append(f"{form} report: {sum((expected - printed).values())} races missing or wrong, "
                           f"{sum((printed - expected).values())} not in the analysis")
+    page_headings = sum(kind == "heading" for kind, _ in page.parts)
+    page_tables = sum(kind == "table" for kind, _ in page.parts)
 
     document = json.loads((report / "canonical-document.edom.json").read_text(encoding="utf-8"))
     nodes = list(walk(document.get("root", document)))
     headings = sum(str(n.get("kind", "")).startswith(("title", "heading")) for n in nodes)
     tables = sum(str(n.get("text", "")).startswith("|") for n in nodes)
-    if (page.headings, len(page.tables)) != (headings, tables):
-        errors.append(f"HTML report has {page.headings} headings and {len(page.tables)} tables; "
+    if (page_headings, page_tables) != (headings, tables):
+        errors.append(f"HTML report has {page_headings} headings and {page_tables} tables; "
                       f"the document has {headings} and {tables}")
     unnamed = sum(label not in page.ids for label in page.labels)
     if unnamed:
@@ -192,8 +324,6 @@ def audit(data: Path, report: Path, today: date) -> tuple[list[str], list[str], 
 
     lifecycle = analysis["election_status"]["lifecycle"]
     if lifecycle in ("counting", "awaiting_results", "unknown"):
-        with (data / "election.toml").open("rb") as stream:
-            sources = tomllib.load(stream).get("sources", [])
         dates = [s["certification_date"] for s in sources if s.get("certification_date")]
         if dates and today > max(dates):
             warnings.append(f"status is '{lifecycle}', but certification was due by {max(dates)}")
@@ -205,8 +335,8 @@ def audit(data: Path, report: Path, today: date) -> tuple[list[str], list[str], 
                 official.append(election.get("isOfficialResults") is True)
         if official and all(official):
             warnings.append(f"status is '{lifecycle}', but all {len(official)} saved county files say the results are official")
-    summary = (f"{len(analysis['races'])} races, {checked} vote totals checked against inputs, "
-               f"{originals} against original downloads, {len(page.tables)} tables")
+    summary = (f"{len(analysis['races'])} races for {contests} contests in the saved files, {checked} vote totals checked against inputs, "
+               f"{originals} against original downloads, {page_tables} tables")
     return errors, warnings, summary
 
 

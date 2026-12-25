@@ -1,6 +1,6 @@
 {
   "summary": {
-    "nodes": 6976,
+    "nodes": 6978,
     "edges": 0,
     "broken": 0,
     "orphans": 0
@@ -35,6 +35,24 @@
     },
     {
       "node_id": "summary-lead",
+      "kind": "paragraph",
+      "page": null,
+      "incoming": [],
+      "outgoing": [],
+      "broken": [],
+      "orphan": false
+    },
+    {
+      "node_id": "notices-heading",
+      "kind": "heading3",
+      "page": null,
+      "incoming": [],
+      "outgoing": [],
+      "broken": [],
+      "orphan": false
+    },
+    {
+      "node_id": "notices",
       "kind": "paragraph",
       "page": null,
       "incoming": [],

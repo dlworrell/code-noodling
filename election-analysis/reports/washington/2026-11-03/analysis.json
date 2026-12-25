@@ -11292,15 +11292,15 @@
     "watcher_coverage": {}
   },
   "election_status": {
-    "authority_url": "https://results.votewa.gov/results/public/washington",
-    "evidence_as_of": "2026-11-05T21:14:40+00:00",
-    "lifecycle": "counting",
+    "authority_url": "https://www.sos.wa.gov/about-office/news/2026/secretary-state-certifies-nov-3-general-election-results",
+    "evidence_as_of": "2026-12-24T10:05:00+00:00",
+    "lifecycle": "certified",
     "result_version": null,
     "round_id": null,
     "tabulation_stage": "unknown"
   },
   "forecast_target": "none",
-  "generated_at": "2026-12-13T00:15:20+00:00",
+  "generated_at": "2026-12-24T10:23:39+00:00",
   "information_time": null,
   "inputs": [
     {
@@ -400574,6 +400574,11 @@
     "validation_status": "experimental_uncalibrated",
     "xlsx_ballot_denominator": "maximum of reported Ballots Cast and valid votes plus overvotes plus undervotes"
   },
+  "notices": [
+    "Collection stopped on December 3, 2026. Two hand recounts reported by local news are not in these counts.",
+    "Klickitat County Commissioner 2: the recount found one more vote for Lori Zoller, who won by 10 votes (5,070 to 5,060). This report still shows 9.",
+    "Legislative District 25, State Representative Pos. 2: the recount took one vote from Jenn Marie Strickling, who won by 79 votes. This report still shows 80."
+  ],
   "official_result_versions": [],
   "races": [
     {
