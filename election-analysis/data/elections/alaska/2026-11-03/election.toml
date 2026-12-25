@@ -10,16 +10,23 @@ schema_version = 2
 
 [election]
 title = "2026 General Election (November 3, 2026)"
+# Shown at the top of the report. Sources, read December 24, 2026:
+# https://www.elections.alaska.gov/enr/26GENR/results/HD30%20Recount.pdf
+# https://www.elections.alaska.gov/enr/26GENR/results/RCV-HD29%20Recount.pdf
+notices = [
+  "Alaska uses ranked-choice voting. This report shows first choices only, so the person listed as leading may not have won.",
+  "House District 30: Doug Massie won by 3 votes after ranked choices and a recount (3,196 to 3,193). Kevin J. McCabe led in first choices.",
+  "House District 29: Gerald \"Garret\" Nelson won by 3 votes after ranked choices and a recount (3,135 to 3,132).",
+  "The counts were saved on November 23, 2026 and are slightly older than the final official ones.",
+]
 
 
-# Election status (ADR-003). Evidence: the Division of Elections' unofficial
-# election-night results file (GA_ENR) retrieved at 2026-11-05T18:14:43Z; Alaska
-# counts absentee and questioned ballots after election day. Update to "certified"
-# with the certification notice once the Division certifies.
+# Election status (ADR-003). The Division of Elections' results page marks the
+# results official. evidence_as_of is when that page was read, not the event.
 [election.status]
-lifecycle = "counting"
-authority_url = "https://www.elections.alaska.gov/enr/26GENR/results/GA_ENR_Precinct_State_of_Alaska.csv"
-evidence_as_of = 2026-11-05T18:14:43Z
+lifecycle = "certified"
+authority_url = "https://www.elections.alaska.gov/election-results/e/?id=26genr"
+evidence_as_of = 2026-12-24T10:05:00Z
 
 [analysis]
 write_in_labels = ["write-in", "write in"]

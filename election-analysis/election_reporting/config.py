@@ -155,6 +155,11 @@ def load_config(path: Path) -> ElectionConfig:
         raise ElectionReportError("election.forecast_target is unsupported")
     information_time = aware_time(election.get("information_time"), "election.information_time")
     election_status = parse_status(election.get("status", {}), "election.status")
+    notices = election.get("notices", [])
+    if not isinstance(notices, list) or not all(isinstance(n, str) and n.strip() for n in notices):
+        raise ElectionReportError("election.notices must be a string array")
+    if notices and election_status.lifecycle == "unknown":
+        raise ElectionReportError("election.notices needs [election.status], which dates its evidence")
 
     source_rows = raw.get("sources")
     if not isinstance(source_rows, list) or not source_rows:
@@ -268,4 +273,5 @@ def load_config(path: Path) -> ElectionConfig:
         result_statuses=parse_status_records(raw.get("result_status", []), source_ids),
         directory=base,
         audit_contract=audit_contract,
+        notices=tuple(" ".join(n.split()) for n in notices),
     )

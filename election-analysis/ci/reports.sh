@@ -45,6 +45,8 @@ case "${1:-}" in
       echo "::error::No election has snapshots to report on."
       exit 1
     fi
+    # Check what was just written against the files it was made from.
+    python3 "$rel/ci/audit_reports.py" "$rel/data/elections" "$rel/reports"
     ;;
   detect)
     # Writes changed=true|false to $GITHUB_OUTPUT.
