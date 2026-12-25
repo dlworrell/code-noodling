@@ -535,7 +535,7 @@ def _plain_lead(analysis: ElectionAnalysis) -> str:
              "recount_pending": "A recount is pending.", "recount_completed": "Recount completed.",
              "awaiting_results": "No results have been released yet."}.get(lifecycle, "Results status not recorded.")
     if analysis.notices and lifecycle == "certified":
-        stage = "The election is certified, but some counts below are older than the final ones; see the notes that follow."
+        stage = "The election is certified; the notes that follow say what these counts do not show."
     text = (f"{stage} {len(contests):,} contests"
             + (f", latest source update {latest}" if latest else "") + ". ")
     if modeled:

@@ -214,6 +214,17 @@ class AuditTests(unittest.TestCase):
                         information_time=config.election_status.evidence_as_of - timedelta(seconds=1))
         self.assertNotIn("A recount changed", json.dumps(build_edom(analyze_election(early))))
 
+    def test_certified_lead_with_and_without_notices(self) -> None:
+        plain = "Certified results. "
+        noted = "The election is certified; the notes that follow say what these counts do not show. "
+        for notices, shown, hidden in (("", plain, noted), ('notices = ["First choices only."]', noted, plain)):
+            with self.subTest(notices=notices):
+                self.build(notices=notices)
+                for name in ("election-analysis.md", "facebook-summary.txt"):
+                    text = (self.report / name).read_text(encoding="utf-8")
+                    self.assertIn(shown, text)
+                    self.assertNotIn(hidden, text)
+
     def test_current_mode_social_summary_keeps_the_notices(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
@@ -242,6 +253,14 @@ forecast_basis = "Synthetic"
         for notices in ('notices = "text"', "notices = [1]", 'notices = [" "]'):
             with self.subTest(notices=notices), self.assertRaises(ElectionReportError):
                 self.build(notices=notices)
+
+    def test_notices_without_an_election_status_are_refused(self) -> None:
+        text = CONFIG.format(lifecycle="certified", notices='notices = ["A recount."]')
+        status = text[text.index("[election.status]"):text.index("[analysis]")]
+        path = self.data / "election.toml"
+        path.write_text(text.replace(status, ""), encoding="utf-8")
+        with self.assertRaisesRegex(ElectionReportError, "needs \\[election.status\\]"):
+            load_config(path)
 
 
 if __name__ == "__main__":
