@@ -254,6 +254,14 @@ forecast_basis = "Synthetic"
             with self.subTest(notices=notices), self.assertRaises(ElectionReportError):
                 self.build(notices=notices)
 
+    def test_notices_without_an_election_status_are_refused(self) -> None:
+        text = CONFIG.format(lifecycle="certified", notices='notices = ["A recount."]')
+        status = text[text.index("[election.status]"):text.index("[analysis]")]
+        path = self.data / "election.toml"
+        path.write_text(text.replace(status, ""), encoding="utf-8")
+        with self.assertRaisesRegex(ElectionReportError, "needs \\[election.status\\]"):
+            load_config(path)
+
 
 if __name__ == "__main__":
     unittest.main()
