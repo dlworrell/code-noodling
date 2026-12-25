@@ -1,6 +1,6 @@
 # EDT Reference Index
 
-Nodes: 17094
+Nodes: 17096
 Edges: 0
 Broken references: 0
 Orphans: 0
@@ -11,6 +11,8 @@ Orphans: 0
 | report-title | title |  | 0 | 0 | 0 | False |
 | summary-heading | heading2 |  | 0 | 0 | 0 | False |
 | summary-lead | paragraph |  | 0 | 0 | 0 | False |
+| notices-heading | heading3 |  | 0 | 0 | 0 | False |
+| notices | paragraph |  | 0 | 0 | 0 | False |
 | close-races-heading | heading3 |  | 0 | 0 | 0 | False |
 | close-races-guide | paragraph |  | 0 | 0 | 0 | False |
 | close-races-table | paragraph |  | 0 | 0 | 0 | False |
