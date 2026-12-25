@@ -64,7 +64,8 @@ class AuditTests(unittest.TestCase):
         (self.data / "input/test-county/2026-11-24-1200.csv").write_text(ROWS, encoding="utf-8")
         options = [{"name": [{"languageId": "en", "text": n}], "voteCount": v} for n, v in (("Ann | Lee", 60), ("Bo & Co", 40))]
         self.raw = {"election": {"isOfficialResults": True},
-                    "ballotItems": [{"id": "c1", "summaryResults": {"ballotOptions": options}}]}
+                    "ballotItems": [{"id": "c1", "name": [{"languageId": "en", "text": "Mayor"}],
+                                     "summaryResults": {"ballotOptions": options}}]}
         self.save_raw()
 
     def save_raw(self) -> None:
@@ -184,6 +185,36 @@ class AuditTests(unittest.TestCase):
         self.assertIn("1 contests in the saved files, 3 vote totals", summary)
         self.assertIn("votes differ from 2026-11-24-1200.xlsx",
                       self.damage("analysis.json", '"votes": 50', '"votes": 51'))
+
+    def test_originals_keep_contests_that_share_an_id_apart(self) -> None:
+        (self.data / "input/test-county/2026-11-24-1200.csv").write_text(
+            ROWS + "2.00,Clerk,c1,1,Cy,90,50,0,0\n2.00,Clerk,c1,2,Di,90,30,0,0\n", encoding="utf-8")
+        options = [{"name": [{"languageId": "en", "text": n}], "voteCount": v} for n, v in (("Cy", 50), ("Di", 30))]
+        self.raw["ballotItems"].append({"id": "c1", "name": [{"languageId": "en", "text": "Clerk"}],
+                                        "summaryResults": {"ballotOptions": options}})
+        raw_json = self.data / "raw/test-county/2026-11-24-1200.json.gz"
+        raw_csv = raw_json.with_name("2026-11-24-1200.csv.gz")
+        table = ("Contest_Id,Contest_title,candidate_name,total_votes\n"
+                 "c1,Mayor,Ann | Lee,60\nc1,Mayor,Bo & Co,40\nc1,Clerk,Cy,50\nc1,Clerk,Di,30\n")
+        for form, wrong in (("json", None), ("csv", table.replace("Di,30", "Di,31"))):
+            with self.subTest(form=form):
+                raw_json.unlink(missing_ok=True)
+                if form == "json":
+                    self.save_raw()
+                else:
+                    raw_csv.write_bytes(gzip.compress(table.encode()))
+                self.build()
+                errors, _, summary = self.run_audit()
+                self.assertEqual(errors, [])
+                self.assertIn("4 vote totals checked against inputs, 4 against original downloads", summary)
+                if form == "json":
+                    options[1]["voteCount"] = 31
+                    self.save_raw()
+                else:
+                    raw_csv.write_bytes(gzip.compress(wrong.encode()))
+                errors, _, _ = self.run_audit()
+                self.assertEqual(len(errors), 1)
+                self.assertIn("Clerk: votes differ from the original download", errors[0])
 
     def test_workbook_shared_strings_are_read(self) -> None:
         saved = SCOPE / "data/elections/washington/2026-11-03/raw/washington/2026-12-03-1648.xlsx"

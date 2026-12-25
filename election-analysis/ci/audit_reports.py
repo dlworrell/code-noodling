@@ -103,22 +103,24 @@ def input_votes(path: Path) -> dict[tuple[str, str], Counter]:
     return votes
 
 
-def original_votes(path: Path, names: dict[str, str]) -> dict[tuple[str, str], Counter]:
-    """Votes in an original download, with contest names from the saved input."""
+def english(texts: list[dict]) -> str:
+    return next((t["text"] for t in texts if t.get("languageId") == "en"), texts[0]["text"])
+
+
+def original_votes(path: Path) -> dict[tuple[str, str], Counter]:
+    """Votes in an original download, by the contest ID and name it gives itself."""
     if path.name.endswith(".xlsx"):
         return workbook_votes(path)
     votes: dict[tuple[str, str], Counter] = defaultdict(Counter)
     if path.name.endswith(".json.gz"):
         for item in json.loads(gzip.decompress(path.read_bytes()))["ballotItems"]:
+            contest = (item["id"], key(english(item["name"])))
             for option in (item.get("summaryResults") or {}).get("ballotOptions") or []:
-                texts = option["name"]
-                name = next((n["text"] for n in texts if n.get("languageId") == "en"), texts[0]["text"])
-                votes[item["id"], names.get(item["id"], "")][key(name)] += option.get("voteCount") or 0
+                votes[contest][key(english(option["name"]))] += option.get("voteCount") or 0
         return votes
     text = gzip.decompress(path.read_bytes()).decode("utf-8-sig")
     for row in csv.DictReader(io.StringIO(text)):
-        contest = row["Contest_Id"]
-        votes[contest, names.get(contest, "")][key(row["candidate_name"])] += int(row["total_votes"])
+        votes[row["Contest_Id"], key(row["Contest_title"])][key(row["candidate_name"])] += int(row["total_votes"])
     return votes
 
 
@@ -290,7 +292,7 @@ def audit(data: Path, report: Path, today: date) -> tuple[list[str], list[str], 
             if not raw.is_file():
                 continue
             if raw not in cache:
-                cache[raw] = original_votes(raw, dict(inputs[path].keys()))
+                cache[raw] = original_votes(raw)
             if cache[raw].get(contest) != shown:
                 errors.append(f"{label}: votes differ from the original download {raw.name}")
             originals += len(shown)
