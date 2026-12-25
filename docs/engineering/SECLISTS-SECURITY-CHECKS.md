@@ -88,6 +88,7 @@ Clean results:
   `persisted-credentials`: `crypto_ci`, `crypto_constant_flow` (3),
   `crypto_formal`, `dice-autotools` and `prime-suite` (2) check out without
   `persist-credentials: false`.
+  **Fixed:** all eight now set it, and the lint reports no advisories of this kind.
 - The report renderer escaped every payload in the full XSS and polyglot lists.
 - No XXE payload read a local file.
 - The ctypes binding matched Python on every numeric edge case and refused

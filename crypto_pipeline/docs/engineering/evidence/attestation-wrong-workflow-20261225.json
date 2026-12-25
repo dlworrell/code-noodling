@@ -1,0 +1,76 @@
+{
+  "schema": "catalyst-attestation-evidence/draft-1",
+  "prompt": "Issue #75 item 2: the wrong-workflow and real-fork evidence cases left open by attestation-verification-20261023.json",
+  "captured": "2026-12-25",
+  "tool": "gh 2.89.0 attestation verify, run outside Actions by each scope's ci/provenance.sh verify on the artifacts of the named main runs",
+  "runs": [
+    {
+      "workflow": ".github/workflows/crypto_provenance.yml",
+      "run": 48050283943,
+      "commit": "83e4ffde1f9384ba7d302da4e25b2c2a44637101",
+      "scope_manifest_sha256": "1d10af669b84ee8dc9cb2967c38191660521543f7301f42ff4164d663fd8b801",
+      "cases": [
+        {
+          "case": "scope-manifest.json, check/v1",
+          "expected": "pass",
+          "result": "pass"
+        },
+        {
+          "case": "test-results.json, test/v1",
+          "expected": "pass",
+          "result": "pass"
+        },
+        {
+          "case": "scope-manifest.json with one byte changed",
+          "expected": "fail",
+          "result": "fail"
+        },
+        {
+          "case": "scope-manifest.json claimed for another commit",
+          "expected": "fail",
+          "result": "fail"
+        },
+        {
+          "case": "scope-manifest.json claimed for workflow election_provenance.yml",
+          "expected": "fail",
+          "result": "fail"
+        }
+      ]
+    },
+    {
+      "workflow": ".github/workflows/election_provenance.yml",
+      "run": 51702405494,
+      "commit": "45af372dd900025efeb41bd0068a6640ccbbdfd1",
+      "scope_manifest_sha256": "a088cde4ea070c51d74afe74530f783ab18c0bc7351f0c3ffb45b908c1469618",
+      "cases": [
+        {
+          "case": "scope-manifest.json, check/v1",
+          "expected": "pass",
+          "result": "pass"
+        },
+        {
+          "case": "test-results.json, test/v1",
+          "expected": "pass",
+          "result": "pass"
+        },
+        {
+          "case": "scope-manifest.json with one byte changed",
+          "expected": "fail",
+          "result": "fail"
+        },
+        {
+          "case": "scope-manifest.json claimed for another commit",
+          "expected": "fail",
+          "result": "fail"
+        },
+        {
+          "case": "scope-manifest.json claimed for workflow crypto_provenance.yml",
+          "expected": "fail",
+          "result": "fail"
+        }
+      ]
+    }
+  ],
+  "wrong_workflow": "Rejected. The same file, commit and ref verify under the workflow that signed them, so the workflow is the only difference. Both attest jobs now run this case on every signing push to main.",
+  "fork_pull_request": "Still not exercised: it needs a second GitHub account, and on 2026-12-25 the repository had no forks and no pull request from one. The protections listed in attestation-verification-20261023.json are unchanged."
+}

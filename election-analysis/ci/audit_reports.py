@@ -103,27 +103,41 @@ def input_votes(path: Path) -> dict[tuple[str, str], Counter]:
     return votes
 
 
-def original_votes(path: Path, names: dict[str, str]) -> dict[tuple[str, str], Counter]:
-    """Votes in an original download, with contest names from the saved input."""
+def english(texts: list[dict] | None) -> str:
+    return next((t.get("text") or "" for t in texts or [] if t.get("languageId") in ("en", None)), "")
+
+
+def original_votes(path: Path) -> dict[tuple[str, str], Counter]:
+    """Votes in an original download, by the contest ID and name it gives itself.
+
+    Where a download repeats a name, the saved input adds the contest ID to it.
+    """
     if path.name.endswith(".xlsx"):
         return workbook_votes(path)
     votes: dict[tuple[str, str], Counter] = defaultdict(Counter)
     if path.name.endswith(".json.gz"):
-        for item in json.loads(gzip.decompress(path.read_bytes()))["ballotItems"]:
-            for option in (item.get("summaryResults") or {}).get("ballotOptions") or []:
-                texts = option["name"]
-                name = next((n["text"] for n in texts if n.get("languageId") == "en"), texts[0]["text"])
-                votes[item["id"], names.get(item["id"], "")][key(name)] += option.get("voteCount") or 0
+        items = json.loads(gzip.decompress(path.read_bytes()))["ballotItems"]
+        names = [key(english(item.get("name"))) for item in items]
+        repeats = Counter(names)
+        for item, name in zip(items, names):
+            options = (item.get("summaryResults") or {}).get("ballotOptions") or []
+            if not name or not options:
+                continue
+            contest = (item["id"], name + key(item["id"]) if repeats[name] > 1 else name)
+            for option in options:
+                votes[contest][key(english(option["name"]))] += option.get("voteCount") or 0
         return votes
     text = gzip.decompress(path.read_bytes()).decode("utf-8-sig")
     for row in csv.DictReader(io.StringIO(text)):
-        contest = row["Contest_Id"]
-        votes[contest, names.get(contest, "")][key(row["candidate_name"])] += int(row["total_votes"])
+        votes[row["Contest_Id"], key(row["Contest_title"])][key(row["candidate_name"])] += int(row["total_votes"])
     return votes
 
 
 class Page(HTMLParser):
-    """The page in reading order: ("heading" or "text", words) and ("table", rows)."""
+    """The page in reading order: ("heading" or "text", words) and ("table", rows).
+
+    Inside a table only its cells are read; a paragraph in a cell is part of it.
+    """
 
     def __init__(self) -> None:
         super().__init__()
@@ -131,25 +145,34 @@ class Page(HTMLParser):
         self.ids: set[str] = set()
         self.labels: list[str] = []
         self.words: list[str] | None = None
+        self.table: list[list[str]] | None = None
 
     def handle_starttag(self, tag, attrs):
         values = dict(attrs)
         if values.get("id"):
             self.ids.add(values["id"])
         if tag == "table":
-            self.parts.append(("table", []))
+            self.table = []
+            self.parts.append(("table", self.table))
             self.labels.append(values.get("aria-labelledby") or "")
-        elif tag == "tr":
-            self.parts[-1][1].append([])
-        elif tag in ("td", "th", "p") or re.fullmatch("h[1-6]", tag):
+        elif self.table is not None:
+            if tag == "tr":
+                self.table.append([])
+            elif tag in ("td", "th"):
+                self.words = []
+        elif tag == "p" or re.fullmatch("h[1-6]", tag):
             self.words = []
 
     def handle_endtag(self, tag):
+        if tag == "table":
+            self.table = self.words = None
         if self.words is None:
             return
         text = "".join(self.words)
-        if tag in ("td", "th"):
-            self.parts[-1][1][-1].append(text)
+        if self.table is not None:
+            if tag not in ("td", "th"):
+                return
+            self.table[-1].append(text)
         elif re.fullmatch("h[1-6]", tag):
             self.parts.append(("heading", text))
         elif tag == "p":
@@ -290,7 +313,7 @@ def audit(data: Path, report: Path, today: date) -> tuple[list[str], list[str], 
             if not raw.is_file():
                 continue
             if raw not in cache:
-                cache[raw] = original_votes(raw, dict(inputs[path].keys()))
+                cache[raw] = original_votes(raw)
             if cache[raw].get(contest) != shown:
                 errors.append(f"{label}: votes differ from the original download {raw.name}")
             originals += len(shown)
