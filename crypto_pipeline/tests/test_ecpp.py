@@ -344,6 +344,37 @@ def next_prime_above(v):
     return v
 
 
+class PariCrossCheckTests(unittest.TestCase):
+    """Certificates that PARI/GP 2.15.4's primecertisvalid accepts although N
+    is composite. Its check adds points with incomplete Jacobian formulas and
+    takes any point with Z = 0 mod N, including (0 : 0 : 0), as infinity. This
+    checker's complete addition law and its Y check must refuse every one."""
+
+    REJECTED = FIXTURES.parent / 'ecpp-rejected'
+    P = 324141746348151647316901374413123531663
+    R = 340268326830093603910954904385068659721
+    # One-step certificates [N, t, s, a, [x, y]] PARI accepts; q = (N + 1 - t) / s.
+    SMALL = [(35, 2, 2, 30, 11, 16), (35, 2, 2, 4, 13, 24), (115, 10, 2, 34, 98, 98),
+             (121, 0, 2, 44, 39, 69), (203, 10, 2, 29, 76, 122)]
+
+    def test_composite_256_bit_chain_rejected(self):
+        steps = ec.from_pari((self.REJECTED / 'pari-accepts-composite.txt').read_text())
+        self.assertEqual(steps[0].n, self.P * self.R)
+        self.assertTrue(ec.probable_prime(self.P) and ec.probable_prime(self.R))
+        self.assertEqual(len(steps), 9)
+        # The rest of the chain is sound: only the first step is false.
+        self.assertEqual(verify(steps[1:])[:2], (0, 0))
+        rc, err, failed = verify(steps)
+        self.assertEqual((rc, err, failed), (-1, errno.EDOM, 0))
+
+    def test_small_composites_rejected(self):
+        for n, t, s, a, x, y in self.SMALL:
+            with self.subTest(n=n):
+                self.assertFalse(ec.probable_prime(n))
+                step = ec.from_pari(f'{n} {t} {s} {a} {x} {y}')
+                self.assertEqual(verify(step)[:2], (-1, errno.EDOM))
+
+
 class PariFixtureTests(unittest.TestCase):
     """Certificates for chosen primes from PARI/GP's primecert, converted with
     ecpp_cert.from_pari. Several are primes the class-number-1 generator in

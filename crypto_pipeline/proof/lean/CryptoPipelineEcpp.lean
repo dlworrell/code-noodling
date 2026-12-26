@@ -400,25 +400,28 @@ theorem Step.prime (hasse : HasseUpperBound) {N : ℕ} {a x y : ZMod N} {k q : �
   push_cast at h2
   linarith
 
-/-- The conditions can be met: `N = 7`, `y² = x³ + 3`, the point `(1, 2)` of
-order `q = 13`. So the theorem is not vacuous. -/
-theorem step_example : Step 7 0 1 2 1 13 := by
-  have hb : (2 : ZMod 7) ^ 2 - 1 ^ 3 - 0 * 1 = 3 := by decide
-  have p1 : smul (0 : ZMod 7) 3 (1, 2, 1) 1 = (2, 4, 2) := by
+/-- The conditions can be met: `N = 23`, `y² = x³ + x + 19`, the point `(2, 11)`
+of order `q = 19`. So the theorem is not vacuous. The C checker accepts this step
+too: it also needs a, x, y, k and q below N, which holds here (`q = 19 < 23`). -/
+theorem step_example : Step 23 1 2 11 1 19 := by
+  have hb : (11 : ZMod 23) ^ 2 - 2 ^ 3 - 1 * 2 = 19 := by decide
+  have p1 : smul (1 : ZMod 23) 19 (2, 11, 1) 1 = (22, 6, 11) := by
     rw [smul_of_ne_zero _ _ _ (by norm_num), show 1 / 2 = 0 from rfl, smul_zero]; decide
-  have q1 : smul (0 : ZMod 7) 3 (2, 4, 2) 1 = (1, 2, 1) := by
+  have q1 : smul (1 : ZMod 23) 19 (22, 6, 11) 1 = (17, 13, 20) := by
     rw [smul_of_ne_zero _ _ _ (by norm_num), show 1 / 2 = 0 from rfl, smul_zero]; decide
-  have q3 : smul (0 : ZMod 7) 3 (2, 4, 2) 3 = (2, 2, 1) := by
-    rw [smul_of_ne_zero _ _ _ (by norm_num), show 3 / 2 = 1 from rfl, q1]; decide
-  have q6 : smul (0 : ZMod 7) 3 (2, 4, 2) 6 = (5, 3, 1) := by
-    rw [smul_of_ne_zero _ _ _ (by norm_num), show 6 / 2 = 3 from rfl, q3]; decide
-  have q13 : smul (0 : ZMod 7) 3 (2, 4, 2) 13 = (0, 5, 0) := by
-    rw [smul_of_ne_zero _ _ _ (by norm_num), show 13 / 2 = 6 from rfl, q6]; decide
-  have hr : (7 : ℕ).sqrt.sqrt = 1 := by norm_num [Nat.sqrt, Nat.sqrt.iter]
+  have q2 : smul (1 : ZMod 23) 19 (22, 6, 11) 2 = (21, 4, 11) := by
+    rw [smul_of_ne_zero _ _ _ (by norm_num), show 2 / 2 = 1 from rfl, q1]; decide
+  have q4 : smul (1 : ZMod 23) 19 (22, 6, 11) 4 = (15, 17, 20) := by
+    rw [smul_of_ne_zero _ _ _ (by norm_num), show 4 / 2 = 2 from rfl, q2]; decide
+  have q9 : smul (1 : ZMod 23) 19 (22, 6, 11) 9 = (2, 15, 19) := by
+    rw [smul_of_ne_zero _ _ _ (by norm_num), show 9 / 2 = 4 from rfl, q4]; decide
+  have q19 : smul (1 : ZMod 23) 19 (22, 6, 11) 19 = (0, 13, 0) := by
+    rw [smul_of_ne_zero _ _ _ (by norm_num), show 19 / 2 = 9 from rfl, q9]; decide
+  have hr : (23 : ℕ).sqrt.sqrt = 2 := by norm_num [Nat.sqrt, Nat.sqrt.iter]
   refine ⟨by norm_num, by norm_num, by rw [hr]; norm_num, ?_, ?_, ?_, ?_⟩
   · rw [hb]; decide
   · rw [hb, p1]; decide
-  · rw [hb, p1, q13]
-  · rw [hb, p1, q13]; decide
+  · rw [hb, p1, q19]
+  · rw [hb, p1, q19]; decide
 
 end CryptoPipeline.Ecpp

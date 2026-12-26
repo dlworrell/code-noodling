@@ -69,7 +69,7 @@ The hypotheses are:
 | `Ecpp.add_rep` | Over a field where 2 ≠ 0, those formulas give the sum of the two points whenever the result is not (0 : 0 : 0). | No |
 | `Ecpp.smul_rep` | The double-and-add loop gives `kP` whenever it does not end at (0 : 0 : 0). | No |
 | `Ecpp.Step.prime` | A step that passes the checks in `check_step`, with `q` prime, proves `N` prime. | Yes: assumes `HasseUpperBound` |
-| `Ecpp.step_example` | The step conditions can be met (`N = 7`), so the theorem is not vacuous. | No |
+| `Ecpp.step_example` | The step conditions can be met (`N = 23`, `q = 19`), so the theorem is not vacuous. The C checker accepts the same step. | No |
 | `Cert.PocklingtonProven.prime` | A whole Pocklington certificate proves its number prime. | Yes: assumes `hleaf` |
 | `Cert.Proven.prime` | A whole ECPP or mixed certificate proves its number prime. | Yes: assumes `HasseUpperBound` and `hleaf` |
 

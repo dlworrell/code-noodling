@@ -154,6 +154,47 @@ CI checks only the committed fixtures and does not need PARI;
 installed. PARI is the prover only: a wrong certificate from it would be
 rejected, never accepted.
 
+## Cross-check with PARI/GP
+
+On 2026-12-26 this checker and PARI/GP 2.15.4's `primecertisvalid` were given
+the same certificates: 20,000 random one-step certificates with N below 200,
+3,000 built from true point orders, and every committed fixture.
+
+- **Both accept:** every committed fixture, and 478 small steps. No composite N
+  was accepted by both.
+- **Only this checker accepts (451):** all have t² ≥ 4N. PARI requires the curve
+  order m = N + 1 − t to lie in the Hasse interval of N; this checker accepts any
+  m = kq, which the proof does not need to bound. All 451 N are prime.
+- **Only PARI accepts (269):** 14 of them have a composite N, such as 35, 121 and
+  203. The other 255 have a prime N and fail a condition that only this checker
+  has: q < N (184), the integer size bound (⌊√⌊√N⌋⌋ + 2)² ≤ q, which is a little
+  stricter than PARI's q > (N^(1/4) + 1)² (68), or a nonsingular curve (3).
+
+**PARI's check is not sound for composites, at any size.** In PARI 2.15.4's
+`src/basemath/ecpp.c`, `primecertisvalid_ecpp_worker` computes mP with the
+Jacobian formulas in `FpE.c` and accepts if Z = 0 mod N. Those formulas are
+incomplete: when two points that are equal modulo a prime factor p are added
+with the general formula, the result is (0 : 0 : 0) modulo p, and it stays
+(0 : 0 : 0) in every later step. If that happens for each prime factor while
+computing mP, but not while computing sP, PARI reports mP as infinity.
+`tests/fixtures/ecpp-rejected/pari-accepts-composite.txt` shows this for a
+256-bit N that is the product of two 128-bit primes: PARI accepts the whole
+9-step chain. Its first step was built by choosing a point whose order is a
+prime near 200 to 400 modulo each factor, then searching cofactors s until
+PARI's own windowed multiplication hit the coincidence for m = sq but not for s.
+Steps 2 to 9 are PARI's own certificate for the prime q.
+
+This checker refuses that certificate at step 0, and the five small ones, in
+`PariCrossCheckTests` (`tests/test_ecpp.py`). It uses the complete
+Renes–Costello–Batina addition law, whose degenerate output (0 : 0 : 0) can
+never pass, because the last step requires Z = 0 with Y coprime to N. The Lean
+model's `Step` (`proof/lean/CryptoPipelineEcpp.lean`) includes the same
+condition as `unit_y`.
+
+PARI's certificates are still useful as input here: PARI is only the prover,
+and every certificate it makes is checked by this checker. The finding has not
+been reported to the PARI developers.
+
 ## Mixed certificates (slice 3)
 
 `crypto_mixed_verify` (`crypto_mixed.h`) checks one graph that holds both kinds

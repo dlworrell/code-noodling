@@ -40,9 +40,11 @@ Legacy `secure_`, `ct_`, and `is_constant_time` names do not establish those pro
   checking rules have machine-checked proofs ([Lean proofs](proof/lean/README.md);
   the ECPP rule assumes Hasse's theorem), and the checkers are fuzzed and
   tested exhaustively on small numbers
-  ([fuzzing notes](docs/engineering/CRYPTO-FUZZING.md)). Cross-checks against a
-  checker from another project and an independent review are still to do. Until
-  then they remain experimental too.
+  ([fuzzing notes](docs/engineering/CRYPTO-FUZZING.md)). A cross-check
+  against PARI/GP found no certificate for a composite that this checker
+  accepts, and found that PARI's own checker accepts some
+  ([notes](docs/engineering/CRYPTO-ECPP.md#cross-check-with-parigp)). An
+  independent review is still to do. Until then they remain experimental too.
 
 ## Scope layout
 
