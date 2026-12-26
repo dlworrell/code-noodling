@@ -5,14 +5,19 @@ SPDX-License-Identifier: Apache-2.0
 Catalyst-File-ID: urn:uuid:8c770721-500e-4668-b558-1220a59e68a2
 -->
 
-# Lean proofs: GRH primality link and zeta-zeros Turing step
+# Lean proofs: GRH primality link, zeta-zeros Turing step and primality certificates
 
-Lean 4 proofs, using Mathlib, about two parts of this scope:
+Lean 4 proofs, using Mathlib, about three parts of this scope:
 
 - `CryptoPipelineGrh.lean`: the GRH-conditional primality test in
   `crypto_prime.c`. See [`CRYPTO-PRIMALITY-GRH.md`](../../docs/engineering/CRYPTO-PRIMALITY-GRH.md).
 - `CryptoPipelineTuring.lean`: the Turing step of the zeta-zeros verification
   in `crypto_zeta.c`. See [`CRYPTO-ZETA-ZEROS.md`](../../docs/engineering/CRYPTO-ZETA-ZEROS.md), §6.
+- `CryptoPipelinePocklington.lean`, `CryptoPipelineEcpp.lean` and
+  `CryptoPipelineCert.lean`: the rules checked by `crypto_cert.c`,
+  `crypto_ecpp.c` and `crypto_mixed.c`. See
+  [`CRYPTO-POCKLINGTON.md`](../../docs/engineering/CRYPTO-POCKLINGTON.md) and
+  [`CRYPTO-ECPP.md`](../../docs/engineering/CRYPTO-ECPP.md).
 
 ## What is proved: GRH primality link
 
@@ -54,6 +59,28 @@ The hypotheses are:
 - `hIθ`: `∫_{t₀}^{t₁} θ ≤ Iθ`, which the C code bounds by evaluating θ on
   balls.
 
+## What is proved: primality certificates
+
+| Theorem | Statement | Conditional? |
+|---|---|---|
+| `Pocklington.Node.prime` | A node that passes the checks in `check_node`, with every listed `q` prime, proves `N` prime. The listed `q` need not be distinct. | No |
+| `Pocklington.size_condition_needed` | `N = 49` meets every condition except `F² > N`, so that condition cannot be dropped. | No |
+| `Ecpp.addSteps_eq` | The step-by-step addition in `point_add` equals the closed formulas, over any commutative ring. | No |
+| `Ecpp.add_rep` | Over a field where 2 ≠ 0, those formulas give the sum of the two points whenever the result is not (0 : 0 : 0). | No |
+| `Ecpp.smul_rep` | The double-and-add loop gives `kP` whenever it does not end at (0 : 0 : 0). | No |
+| `Ecpp.Step.prime` | A step that passes the checks in `check_step`, with `q` prime, proves `N` prime. | Yes: assumes `HasseUpperBound` |
+| `Ecpp.step_example` | The step conditions can be met (`N = 7`), so the theorem is not vacuous. | No |
+| `Cert.PocklingtonProven.prime` | A whole Pocklington certificate proves its number prime. | Yes: assumes `hleaf` |
+| `Cert.Proven.prime` | A whole ECPP or mixed certificate proves its number prime. | Yes: assumes `HasseUpperBound` and `hleaf` |
+
+The hypotheses are:
+
+- `HasseUpperBound`: a nonsingular curve `y² = x³ + ax + b` over F_p has at
+  most (√p + 1)² points. This is half of Hasse's theorem. Mathlib does not
+  contain it.
+- `hleaf`: every number the 64-bit leaf test accepts is prime. This rests on
+  a published computation (see `CRYPTO-POCKLINGTON.md`).
+
 ## What is not proved
 
 - **Trudgian's theorem, the identity `N = θ/π + 1 + S`, and the
@@ -69,6 +96,10 @@ The hypotheses are:
   transcribed by hand, and `StrongProbablePrime` describes the check the C
   loop performs. Agreement is tested (`tests/test_prime.c`, `tests/test_prime.py`
   check the same bound values), not proved; there is no Lean model of C here.
+  The same holds for the certificate checkers: `Node`, `Step` and `addSteps`
+  are transcribed by hand from `crypto_cert.c` and `crypto_ecpp.c`, and the
+  Montgomery and limb arithmetic is not modelled.
+- **Hasse's theorem and the 64-bit leaf test**, the hypotheses above.
 
 ## Checking
 

@@ -16,8 +16,8 @@ Catalyst-File-ID: urn:uuid:0532e320-8625-4304-bdbc-cfb2b7f3f3ff
   change-probability reports.
 
 Each codebase keeps its source, build configuration, tests, and detailed
-documentation in its own directory. The crypto and election codebases are
-governed scopes: REUSE-licensed, with Sigstore-attested provenance.
+documentation in its own directory. All three are governed scopes. The crypto
+and election scopes are also REUSE-licensed, with Sigstore-attested provenance.
 
 ## Codebases
 
@@ -38,7 +38,7 @@ code-noodling/
 ├── crypto_pipeline/         integer multiplication experiments (governed scope)
 ├── docs/                    repository engineering standards
 ├── election-analysis/       election result reporting (governed scope)
-├── prime-number-suite/      prime generators and dice programs
+├── prime-number-suite/      prime generators and dice programs (governed scope)
 ├── scripts/, tests/         repository CI checks and their tests
 ```
 
@@ -94,10 +94,11 @@ workflows only choose triggers and call the scope's `ci/` scripts.
 |---|---|---|
 | crypto-pipeline | [`crypto_pipeline/`](crypto_pipeline/) | [`crypto_pipeline/docs/engineering/`](crypto_pipeline/docs/engineering/) |
 | election-analysis | [`election-analysis/`](election-analysis/) | None needed: AES-SEC-001 is declared not applicable (no C or C++) |
+| prime-number-suite | [`prime-number-suite/`](prime-number-suite/) | [`prime-number-suite/docs/engineering/`](prime-number-suite/docs/engineering/) |
 
 Everything else is the repository-level remainder until it is migrated.
-The pinned AEMS governance workflow scans crypto with its own profile and
-ledger, verifies the election scope remains non-native, and scans the remainder
+The pinned AEMS governance workflow scans the crypto and prime-number scopes,
+each with its own profile and ledger, verifies the election scope remains non-native, and scans the remainder
 with declared scopes excluded. It retains the tracked-file coverage plan.
 
 ---
@@ -137,10 +138,13 @@ sanitizer bounds tests and the Python oracle. The **AES-SEC-001 Governance**
 workflow scans for review-required memory primitives. Each one needs a recorded
 disposition in `docs/engineering/AES-SEC-001-review-dispositions.json`.
 
-A separate Montgomery constant-flow candidate is under review in PR #9. It is
-**not cleared for secret use**, because a local timing test crossed the dudect
+A separate Montgomery constant-flow candidate is in `crypto_montgomery_ct.c`. It
+is **not cleared for secret use**, because a local timing test crossed the dudect
 threshold. The scoped formal-verification scripts in `crypto_pipeline/proof/`
-target that candidate. They become runnable once PR #9 lands.
+check that candidate.
+
+The primality certificate checkers handle public values only. Their checking
+rules are proved in Lean in [`crypto_pipeline/proof/lean/`](crypto_pipeline/proof/lean/).
 
 See the [crypto pipeline README](crypto_pipeline/README.md),
 [mathematical notes](crypto_pipeline/docs/engineering/CRYPTO-ARITHMETIC.md) and

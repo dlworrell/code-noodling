@@ -9,7 +9,8 @@
 # .github/workflows/crypto_fuzz.yml. See docs/engineering/CRYPTO-FUZZING.md.
 # Usage: ci/fuzz.sh <step>
 #   install-tools  clang and the libFuzzer runtime (CI only)
-#   exhaustive     every small Pocklington certificate (N < 512): only primes accepted
+#   exhaustive     every small Pocklington certificate (N < 512), ECPP step (N < 56)
+#                  and three-node link pattern: only primes accepted
 #   smoke          ASan/UBSan build with any C compiler: replay the seeds (all must be
 #                  accepted), then FUZZ_ITERATIONS deterministic mutations (default 20000)
 #   libfuzzer      coverage-guided run with clang for FUZZ_SECONDS (default 60)
@@ -37,6 +38,9 @@ case "${1:-}" in
     "${CC:-cc}" -std=c11 -O2 -Wall -Wextra -Werror -I. tests/test_cert_exhaustive.c \
       crypto_multiplier.c crypto_prime.c crypto_bigint.c crypto_cert.c -o "$work/exhaustive"
     "$work/exhaustive" | tee "$out/exhaustive.log"
+    "${CC:-cc}" -std=c11 -O2 -Wall -Wextra -Werror -I. tests/test_mixed_exhaustive.c \
+      "${SRCS[@]}" -o "$work/mixed_exhaustive"
+    "$work/mixed_exhaustive" | tee "$out/mixed_exhaustive.log"
     ;;
   smoke)
     corpus
