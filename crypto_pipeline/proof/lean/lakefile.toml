@@ -3,11 +3,17 @@
 # SPDX-License-Identifier: Apache-2.0
 # Catalyst-File-ID: urn:uuid:a89b862a-a1aa-457c-9fb9-eccdebfb4aac
 
-# Lean proofs for crypto_pipeline: the GRH-conditional primality test and the
-# Turing step of the zeta-zeros verification.
+# Lean proofs for crypto_pipeline: the GRH-conditional primality test, the
+# Turing step of the zeta-zeros verification, and the primality certificates.
 # Checked by .github/workflows/crypto_lean.yml; see README.md here.
 name = "crypto_pipeline_grh"
-defaultTargets = ["CryptoPipelineGrh", "CryptoPipelineTuring"]
+defaultTargets = [
+  "CryptoPipelineGrh",
+  "CryptoPipelineTuring",
+  "CryptoPipelinePocklington",
+  "CryptoPipelineEcpp",
+  "CryptoPipelineCert",
+]
 
 [[require]]
 name = "mathlib"
@@ -19,3 +25,12 @@ name = "CryptoPipelineGrh"
 
 [[lean_lib]]
 name = "CryptoPipelineTuring"
+
+[[lean_lib]]
+name = "CryptoPipelinePocklington"
+
+[[lean_lib]]
+name = "CryptoPipelineEcpp"
+
+[[lean_lib]]
+name = "CryptoPipelineCert"

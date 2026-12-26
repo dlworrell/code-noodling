@@ -116,10 +116,10 @@ division.
   checker is in [CRYPTO-ECPP.md](CRYPTO-ECPP.md). Mixed certificates
   (`crypto_mixed.h`) let a Pocklington factor be proven by ECPP and the
   reverse, using this checker's node check unchanged.
-- Mathlib has the Lucas primality test (`lucas_primality`), the F = N − 1
-  special case. Proving the general Pocklington statement in `proof/lean/` and
-  matching it to the conditions above would tie the C checks to a checked
-  theorem.
+- The theorem is proved in Lean for the exact conditions the checker tests
+  (`Node.prime` in `proof/lean/CryptoPipelinePocklington.lean`), and for whole
+  certificates in `CryptoPipelineCert.lean`. That the C code implements those
+  conditions is by inspection and tests, not proved.
 - The 64-bit leaf test rests on a published computation, not a proof in this
   repository.
 

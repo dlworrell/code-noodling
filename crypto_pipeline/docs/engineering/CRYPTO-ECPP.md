@@ -7,12 +7,13 @@ Catalyst-File-ID: urn:uuid:705d3f55-92dc-4e75-adc2-6e49677682c9
 
 # ECPP primality certificates
 
-Status: Experimental (slices 1 to 3 of 4)
+Status: Experimental (all 4 slices done; see "Limits")
 Scope: `crypto_pipeline/` (governed project scope, Catylist ADR-0004)
 Files: `crypto_ecpp.h`, `crypto_ecpp.c`, `crypto_bigint.h`, `crypto_bigint.c`,
 `ecpp_cert.py`, `tests/test_ecpp.c`, `tests/test_ecpp.py`, `tests/fixtures/ecpp/`;
 mixed certificates: `crypto_mixed.h`, `crypto_mixed.c`, `crypto_checks_internal.h`,
-`mixed_cert.py`, `tests/test_mixed.c`, `tests/test_mixed_depth.c`, `tests/test_mixed.py`
+`mixed_cert.py`, `tests/test_mixed.c`, `tests/test_mixed_depth.c`, `tests/test_mixed.py`,
+`tests/test_mixed_exhaustive.c`
 
 ## Why
 
@@ -225,14 +226,18 @@ second.
 - Not exercised: the production limit of 4096 itself (it needs 4097 genuinely
   nested primes). The same code is tested at a limit of 2.
 
-## Limits and next slices
+## Limits
 
-- Soundness rests on Hasse's theorem and the Bosma–Lenstra property of the
-  addition law (both proven, not machine-checked here; the law's property is
-  also tested exhaustively above) and on the published 64-bit Miller–Rabin
-  computation.
-- Slice 3 (mixed certificates) is done; see above.
-- Slice 4: the theorem in Lean with Hasse's bound as a hypothesis.
+- Soundness rests on Hasse's theorem (proven, not machine-checked here) and on
+  the published 64-bit Miller–Rabin computation.
+- The rest of the argument is machine-checked in
+  `proof/lean/CryptoPipelineEcpp.lean`, with Hasse's bound as a hypothesis:
+  the addition formulas give the group law unless they collapse to (0:0:0),
+  a collapse survives to the end of a scalar multiplication, and the step
+  conditions then make N prime. `CryptoPipelineCert.lean` extends this to
+  whole ECPP and mixed certificates.
+- That the C code implements those formulas and conditions is by inspection
+  and tests, not proved.
 - Variable-time, public values only; research prototype.
 
 ## References

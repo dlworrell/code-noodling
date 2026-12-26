@@ -36,10 +36,13 @@ Legacy `secure_`, `ct_`, and `is_constant_time` names do not establish those pro
 - **The primality certificate checkers handle only public values.** These are
   Pocklington, ECPP and mixed certificates. A certificate and the prime it
   proves are public, so their variable-time behaviour leaks nothing secret.
-  What matters is that an accepted certificate always proves a prime. They are
-  being hardened toward that use, through machine-checked proofs of the
-  checking rules, fuzzing, cross-checks against an independent checker, and
-  review. Until that work is complete they remain experimental too.
+  What matters is that an accepted certificate always proves a prime. The
+  checking rules have machine-checked proofs ([Lean proofs](proof/lean/README.md);
+  the ECPP rule assumes Hasse's theorem), and the checkers are fuzzed and
+  tested exhaustively on small numbers
+  ([fuzzing notes](docs/engineering/CRYPTO-FUZZING.md)). Cross-checks against a
+  checker from another project and an independent review are still to do. Until
+  then they remain experimental too.
 
 ## Scope layout
 
