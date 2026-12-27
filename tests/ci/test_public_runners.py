@@ -40,7 +40,7 @@ class PublicRunnerPolicyTests(unittest.TestCase):
     def test_pinned_aems_delegation(self):
         body = ("jobs:\n  crypto:\n    uses: "
                 "dlworrell/AEMS/.github/workflows/aes-sec-001-distributed.yml"
-                "@4df3a37418536d97865c9774701d910eb6f11bdb\n")
+                "@0e924dec2c89a5cfe2616ab928f3d4c7ac087ec1\n")
         self.assertFalse(self.check(body))
         # A reusable call must not override runner selection, even with a hosted label.
         self.assertTrue(self.check(body + "    runs-on: ubuntu-latest\n"))
