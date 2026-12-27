@@ -21,7 +21,9 @@ HOSTED = re.compile(
 REUSABLE = {
     "dlworrell/AEMS/.github/workflows/aes-sec-001-distributed.yml@main",
     # Immutable scope engine; called workflow uses ubuntu-24.04.
-    "dlworrell/AEMS/.github/workflows/aes-sec-001-distributed.yml@4df3a37418536d97865c9774701d910eb6f11bdb",
+    "dlworrell/AEMS/.github/workflows/aes-sec-001-distributed.yml@0e924dec2c89a5cfe2616ab928f3d4c7ac087ec1",
+    # Report-only Catylist conformance check; called workflow uses ubuntu-24.04.
+    "dlworrell/AEMS/.github/workflows/catylist-conformance-distributed.yml@0e924dec2c89a5cfe2616ab928f3d4c7ac087ec1",
 }
 
 
