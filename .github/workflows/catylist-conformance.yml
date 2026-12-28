@@ -1,0 +1,24 @@
+name: Catylist Conformance
+
+# Compares this repository with its Catylist inventory entry: manifest, scopes,
+# live rulesets and commit signatures (Catylist ADR-0022). Report-only: it never
+# blocks a merge. Keep both commits the same when you update the pin.
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+      - dev-daily
+      - fitment
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  conformance:
+    uses: dlworrell/AEMS/.github/workflows/catylist-conformance-distributed.yml@0e924dec2c89a5cfe2616ab928f3d4c7ac087ec1
+    with:
+      aems_ref: 0e924dec2c89a5cfe2616ab928f3d4c7ac087ec1
