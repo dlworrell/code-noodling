@@ -170,7 +170,7 @@ the same certificates: 20,000 random one-step certificates with N below 200,
   has: q < N (184), the integer size bound (⌊√⌊√N⌋⌋ + 2)² ≤ q, which is a little
   stricter than PARI's q > (N^(1/4) + 1)² (68), or a nonsingular curve (3).
 
-**PARI's check is not sound for composites, at any size.** In PARI 2.15.4's
+**PARI 2.15.4's check is not sound for composites, at any size.** In PARI 2.15.4's
 `src/basemath/ecpp.c`, `primecertisvalid_ecpp_worker` computes mP with the
 Jacobian formulas in `FpE.c` and accepts if Z = 0 mod N. Those formulas are
 incomplete: when two points that are equal modulo a prime factor p are added
@@ -192,8 +192,16 @@ model's `Step` (`proof/lean/CryptoPipelineEcpp.lean`) includes the same
 condition as `unit_y`.
 
 PARI's certificates are still useful as input here: PARI is only the prover,
-and every certificate it makes is checked by this checker. The finding has not
-been reported to the PARI developers.
+and every certificate it makes is checked by this checker.
+
+**Fixed in PARI 2.19.1.** The PARI developers already had this as
+[bug 2723](https://pari.math.u-bordeaux.fr/cgi-bin/bugreport.cgi?bug=2723),
+reported on 2026-10-25 for 2.17.2 and 2.19.0, and fixed it in PARI 2.19.1
+(released 2026-11-15). On 2026-12-31, a PARI 2.19.1 built from its release
+source rejected the 256-bit chain and all five small certificates, and still
+accepted a certificate from `primecert`. Older versions, such as the 2.15.4 in
+Ubuntu 24.04, still accept them, so do not rely on `primecertisvalid` from a
+version before 2.19.1.
 
 ## Mixed certificates (slice 3)
 

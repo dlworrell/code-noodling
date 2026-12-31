@@ -6,6 +6,7 @@
 # NOT a primality certificate. N on the first line is composite:
 #   324141746348151647316901374413123531663 * 340268326830093603910954904385068659721
 # PARI/GP 2.15.4 primecertisvalid() returns 1 for this chain (checked 2026-12-26).
+# PARI/GP 2.19.1, which fixes PARI bug 2723, returns 0 (checked 2026-12-31).
 # The first step was built for this test (see docs/engineering/CRYPTO-ECPP.md,
 # "Cross-check with PARI/GP"); steps 2 onward are PARI's own primecert(q) for that
 # step's q, which is prime. crypto_ecpp_verify must reject it at step 0.

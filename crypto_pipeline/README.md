@@ -42,7 +42,7 @@ Legacy `secure_`, `ct_`, and `is_constant_time` names do not establish those pro
   tested exhaustively on small numbers
   ([fuzzing notes](docs/engineering/CRYPTO-FUZZING.md)). A cross-check
   against PARI/GP found no certificate for a composite that this checker
-  accepts, and found that PARI's own checker accepts some
+  accepts, and found that PARI's own checker before version 2.19.1 accepts some
   ([notes](docs/engineering/CRYPTO-ECPP.md#cross-check-with-parigp)). An
   independent review is still to do. Until then they remain experimental too.
 

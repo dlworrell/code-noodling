@@ -348,7 +348,8 @@ class PariCrossCheckTests(unittest.TestCase):
     """Certificates that PARI/GP 2.15.4's primecertisvalid accepts although N
     is composite. Its check adds points with incomplete Jacobian formulas and
     takes any point with Z = 0 mod N, including (0 : 0 : 0), as infinity. This
-    checker's complete addition law and its Y check must refuse every one."""
+    checker's complete addition law and its Y check must refuse every one.
+    PARI 2.19.1 fixes this (PARI bug 2723) and rejects them too."""
 
     REJECTED = FIXTURES.parent / 'ecpp-rejected'
     P = 324141746348151647316901374413123531663
